@@ -1,0 +1,8 @@
+# Temperature sensor can only publish temperature readings.
+user temp_sensor
+topic write home/livingroom/temp
+
+# Controller can receive temperature readings and send door commands.
+user home_controller
+topic read home/livingroom/temp
+topic write home/frontdoor/command
