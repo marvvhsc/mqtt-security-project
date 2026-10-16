@@ -145,3 +145,108 @@
 1792070178: Sending PINGRESP to forbidden_sub_test
 1792070183: Client forbidden_sub_test [127.0.0.1:51711] disconnected: connection closed by client.
 1792070188: mosquitto version 2.1.2 terminating
+1792159347: mosquitto version 2.1.2 starting
+1792159347: Config loaded from .\broker\config\mosquitto.conf.
+1792159347: Bridge support available.
+1792159347: Persistence support available.
+1792159347: TLS support available.
+1792159347: TLS-PSK support available.
+1792159347: Websockets support available.
+1792159347: Plugin builtin-security has registered to receive 'basic-auth' events.
+1792159347: Plugin builtin-security has registered to receive 'acl-check' events.
+1792159347: Opening ipv4 listen socket on port 1884.
+1792159347: mosquitto version 2.1.2 running
+1792159596: New connection from 127.0.0.1:52682 on port 1884.
+1792159596: Client 127.0.0.1 [127.0.0.1:52682] disconnected: connection closed by client.
+1792160059: New connection from 127.0.0.1:56055 on port 1884.
+1792160059: Sending CONNACK to controller_01 (0, 135)
+1792160059: Client controller_01 [127.0.0.1:56055] disconnected: not authorised.
+1792160067: New connection from 127.0.0.1:56058 on port 1884.
+1792160067: New client connected from 127.0.0.1:56058 as controller_01 (p5, c1, k60, u'home_controller').
+1792160067: No will message specified.
+1792160067: Sending CONNACK to controller_01 (0, 0)
+1792160067: Received SUBSCRIBE from controller_01
+1792160067: 	home/livingroom/temp (QoS 1)
+1792160067: controller_01 1 home/livingroom/temp
+1792160067: Sending SUBACK to controller_01
+1792160127: Received PINGREQ from controller_01
+1792160127: Sending PINGRESP to controller_01
+1792160129: New connection from 127.0.0.1:64510 on port 1884.
+1792160129: New client connected from 127.0.0.1:64510 as temp_sensor_01 (p5, c1, k60, u'temp_sensor').
+1792160129: No will message specified.
+1792160129: Sending CONNACK to temp_sensor_01 (0, 0)
+1792160129: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792160129: Sending PUBLISH to controller_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792160129: Sending PUBACK to temp_sensor_01 (m1, rc0)
+1792160129: Received PUBACK from controller_01 (Mid: 1, RC:0)
+1792160129: Client temp_sensor_01 [127.0.0.1:64510] disconnected: connection closed by client.
+1792160189: Received PINGREQ from controller_01
+1792160189: Sending PINGRESP to controller_01
+1792160249: Received PINGREQ from controller_01
+1792160249: Sending PINGRESP to controller_01
+1792160309: Received PINGREQ from controller_01
+1792160309: Sending PINGRESP to controller_01
+1792160370: Received PINGREQ from controller_01
+1792160370: Sending PINGRESP to controller_01
+1792160429: Received PINGREQ from controller_01
+1792160429: Sending PINGRESP to controller_01
+1792160447: New connection from 127.0.0.1:52433 on port 1884.
+1792160447: New client connected from 127.0.0.1:52433 as temp_sensor_01 (p5, c1, k60, u'temp_sensor').
+1792160447: No will message specified.
+1792160447: Sending CONNACK to temp_sensor_01 (0, 0)
+1792160447: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792160447: Sending PUBLISH to controller_01 (d0, q1, r0, m2, 'home/livingroom/temp', ... (4 bytes))
+1792160447: Sending PUBACK to temp_sensor_01 (m1, rc0)
+1792160447: Received PUBACK from controller_01 (Mid: 2, RC:0)
+1792160452: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m2, 'home/livingroom/temp', ... (4 bytes))
+1792160452: Sending PUBLISH to controller_01 (d0, q1, r0, m3, 'home/livingroom/temp', ... (4 bytes))
+1792160452: Sending PUBACK to temp_sensor_01 (m2, rc0)
+1792160452: Received PUBACK from controller_01 (Mid: 3, RC:0)
+1792160457: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m3, 'home/livingroom/temp', ... (4 bytes))
+1792160457: Sending PUBLISH to controller_01 (d0, q1, r0, m4, 'home/livingroom/temp', ... (4 bytes))
+1792160457: Sending PUBACK to temp_sensor_01 (m3, rc0)
+1792160457: Received PUBACK from controller_01 (Mid: 4, RC:0)
+1792160462: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m4, 'home/livingroom/temp', ... (4 bytes))
+1792160462: Sending PUBLISH to controller_01 (d0, q1, r0, m5, 'home/livingroom/temp', ... (4 bytes))
+1792160462: Sending PUBACK to temp_sensor_01 (m4, rc0)
+1792160462: Received PUBACK from controller_01 (Mid: 5, RC:0)
+1792160467: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m5, 'home/livingroom/temp', ... (4 bytes))
+1792160467: Sending PUBLISH to controller_01 (d0, q1, r0, m6, 'home/livingroom/temp', ... (4 bytes))
+1792160467: Sending PUBACK to temp_sensor_01 (m5, rc0)
+1792160467: Received PUBACK from controller_01 (Mid: 6, RC:0)
+1792160472: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m6, 'home/livingroom/temp', ... (4 bytes))
+1792160472: Sending PUBLISH to controller_01 (d0, q1, r0, m7, 'home/livingroom/temp', ... (4 bytes))
+1792160472: Sending PUBACK to temp_sensor_01 (m6, rc0)
+1792160472: Received PUBACK from controller_01 (Mid: 7, RC:0)
+1792160477: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m7, 'home/livingroom/temp', ... (4 bytes))
+1792160477: Sending PUBLISH to controller_01 (d0, q1, r0, m8, 'home/livingroom/temp', ... (4 bytes))
+1792160477: Sending PUBACK to temp_sensor_01 (m7, rc0)
+1792160477: Received PUBACK from controller_01 (Mid: 8, RC:0)
+1792160482: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m8, 'home/livingroom/temp', ... (4 bytes))
+1792160482: Sending PUBLISH to controller_01 (d0, q1, r0, m9, 'home/livingroom/temp', ... (4 bytes))
+1792160482: Sending PUBACK to temp_sensor_01 (m8, rc0)
+1792160482: Received PUBACK from controller_01 (Mid: 9, RC:0)
+1792160487: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m9, 'home/livingroom/temp', ... (4 bytes))
+1792160487: Sending PUBLISH to controller_01 (d0, q1, r0, m10, 'home/livingroom/temp', ... (4 bytes))
+1792160487: Sending PUBACK to temp_sensor_01 (m9, rc0)
+1792160487: Received PUBACK from controller_01 (Mid: 10, RC:0)
+1792160492: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m10, 'home/livingroom/temp', ... (4 bytes))
+1792160492: Sending PUBLISH to controller_01 (d0, q1, r0, m11, 'home/livingroom/temp', ... (4 bytes))
+1792160492: Sending PUBACK to temp_sensor_01 (m10, rc0)
+1792160492: Received PUBACK from controller_01 (Mid: 11, RC:0)
+1792160497: Received DISCONNECT from temp_sensor_01
+1792160497: Client temp_sensor_01 [127.0.0.1:52433] disconnected.
+1792160552: Received PINGREQ from controller_01
+1792160552: Sending PINGRESP to controller_01
+1792160612: Received PINGREQ from controller_01
+1792160612: Sending PINGRESP to controller_01
+1792160672: Received PINGREQ from controller_01
+1792160672: Sending PINGRESP to controller_01
+1792160733: Received PINGREQ from controller_01
+1792160733: Sending PINGRESP to controller_01
+1792160792: Received PINGREQ from controller_01
+1792160792: Sending PINGRESP to controller_01
+1792160852: Received PINGREQ from controller_01
+1792160852: Sending PINGRESP to controller_01
+1792160858: Client controller_01 [127.0.0.1:56058] disconnected: connection closed by client.
+1792160864: mosquitto version 2.1.2 terminating
