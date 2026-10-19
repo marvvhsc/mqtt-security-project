@@ -35,7 +35,7 @@ Configured Mosquitto 2.1.2 locally and tested:
 - Topic read permissions: a sensor's door-topic subscription was accepted, but the test door message was not delivered to it.
 - Direct broker logging: ten messages sent, ten received and ten incoming publish records counted.
 
-These are initial manual checks, not completed performance/security evaluation. There is no automated detection or restriction yet.
+These original checks used port 1884. The main setup now uses Dynamic Security on 1885, with working Python event collection and account enforcement tested using fabricated alerts. AI detection is not integrated; full performance/security evaluation is pending. See the main-broker instructions below.
 
 ## Member 2: “I need somewhere to send my devices’ messages.”
 
@@ -55,13 +55,13 @@ Python sensor → Mosquitto broker → Python subscriber/controller
 
 Replace the `mosquitto_pub` command with a Python device that:
 
-1. Connects to `127.0.0.1`, port `1884`, using MQTT v5.
-2. Logs in as `temp_sensor` using your local test password.
+1. Connects to `127.0.0.1`, port `1885`, using MQTT v5.
+2. Logs in as `test_sensor` using your local Dynamic Security test password.
 3. Uses a client ID such as `temp_sensor_01`.
 4. Publishes a temperature reading to `home/livingroom/temp` every five seconds.
 5. Keeps its connection open between readings.
 
-Use the command-line controller subscriber below to confirm the Python readings arrive. You do not need to build a Python receiving application first.
+Use the broker log and live CSV to confirm Python readings arrive. A receiving controller account must still be provisioned on the main broker; the original controller account does not transfer automatically.
 
 Make the broker host, port, username, password, client ID and interval configurable. Agree any payload format changes with Members 3 and 4. A plain temperature value is enough for the first connection test; a device simulator and labeled attacks come afterward.
 
@@ -85,7 +85,7 @@ Member 2's devices → broker → raw log → Member 1's event adapter
                               Member 1's enforcement controller
 ```
 
-The event adapter and enforcement controller are future work. The raw sample below is available now so you can agree required fields and start developing feature logic with sample data.
+The event adapter and enforcement controller now exist and have been tested together on port 1885. The raw sample below is historical output from the original broker on 1884; current integration uses dynsec.log and dynsec-live.csv, described below.
 
 ### Actual sample logs from our working broker
 
@@ -131,9 +131,9 @@ The rejection is visible, but these lines alone do not establish the precise cre
 2. Propose an agreed event format. A starting point is `timestamp, event_type, client_id, username, topic, qos, payload_size, outcome`.
 3. Start feature calculations using sample events: for example, incoming publish count per client per five-second window.
 4. Inspect MQTTEEB-D and develop the detector using its usable data alongside separately collected local traffic. Synthetic examples are only for initial code checks. The ten-message check is not an adequate training dataset.
-5. Agree how detector alerts will identify the account/client to restrict. Alerts and automatic restrictions are not implemented yet.
+5. Agree how real detector alerts identify the account to restrict. The controller already accepts a local JSON test alert; automatic detector-to-controller integration is still pending.
 
-Member 1 owns collection/structured events; Members 3 and 4 owns feature aggregation, detection and alerts. Decide how Members 3 and 4 split those tasks together. Missing fields and failed-login identities must be handled explicitly; do not assume every event contains every field.
+Member 1 owns collection/structured events; Members 3 and 4 own feature aggregation, detection and alerts. Decide how Members 3 and 4 split those tasks together. Missing fields and failed-login identities must be handled explicitly; do not assume every event contains every field.
 
 ## Planned real-world dataset: MQTTEEB-D
 
@@ -161,93 +161,179 @@ Using a real-world dataset does not make our local simulated devices real physic
 
 If enough feature definitions match, cross-environment testing can be added with identical preprocessing. If they do not match, evaluate the dataset and live testbed separately and document the limitation. Do not claim dataset-to-live model transfer without testing a compatible model. Any access or compatibility blocker should be raised to the team before spending weeks on model training.
 
-## Shared broker settings and permissions
+## Main broker: Dynamic Security on port 1885
 
-| Setting | Value |
-|---|---|
-| Host | `127.0.0.1` on the machine running the broker |
-| Port | `1884` |
-| Protocol | MQTT v5 |
-| Authentication | Username/password |
-| Transport | Local plain MQTT; TLS is not configured |
+Use `mosquitto-dynsec.conf` for ongoing development and the planned final system.
 
-| Account | Allowed publish topic | Allowed receive topic |
+| Configuration | Port | Status |
 |---|---|---|
-| `temp_sensor` | `home/livingroom/temp` | None |
-| `home_controller` | `home/frontdoor/command` | `home/livingroom/temp` |
+| `broker/config/mosquitto-dynsec.conf` | 1885 | Main setup: Dynamic Security accounts/roles, event collection and enforcement |
+| `broker/config/mosquitto.conf` | 1884 | Original setup, kept as a backup/reference; no need to start it |
 
-Additional devices/accounts are not configured yet. Usernames and client IDs are different; use unique client IDs for simultaneous clients.
+These are two configurations of the same Mosquitto software. Starting both creates separate broker processes. Accounts and permissions do not transfer automatically between them.
 
-## Local setup instructions
+### Current main-broker accounts
 
-Install Mosquitto on Windows. Open your project root in VS Code and create:
+| Account | Purpose / permission |
+|---|---|
+| `admin` | Administers Dynamic Security; not an ordinary device account |
+| `test_sensor` | Has role `temperature_publisher`, allowing publish to `home/livingroom/temp` |
+
+The original `temp_sensor` and `home_controller` accounts belong to the old setup. Do not assume they exist on 1885. Additional device/controller accounts and permissions still need to be created. The innocent-second-account test is not completed yet.
+
+The listener remains `127.0.0.1` only. Devices on other laptops cannot connect directly. For independent development, reproduce this setup locally; integrate all programs on one computer initially. TLS is not configured in this local prototype.
+
+## Local setup and daily commands
+
+Run commands from your project root in PowerShell. Python scripts use the standard library and require no extra packages.
 
 ```text
 broker/
   config/
-    mosquitto.conf
-    acl
-    passwords       # generated locally
+    mosquitto-dynsec.conf
+    dynamic-security.json       # generated local accounts/roles; do not commit
+    mosquitto.conf              # original backup configuration
+    acl                        # original permissions, not used by the new config
+    passwords                  # original credential file, not used by the new config
+  scripts/
+    collect_events.py
+    enforce.py
+    test-alert.json
   logs/
+    dynsec.log
+  data/
+    dynsec-live.csv
+    enforcement.jsonl
 ```
 
-In PowerShell at the project root:
+### First-time initialization on a new machine only
+
+Do not repeat initialization over an existing working JSON file. Install Mosquitto, create the log folder and initialize local admin credentials:
 
 ```powershell
 New-Item -ItemType Directory -Force .\broker\logs
-& "C:\Program Files\mosquitto\mosquitto_passwd.exe" -c ".\broker\config\passwords" temp_sensor
-& "C:\Program Files\mosquitto\mosquitto_passwd.exe" ".\broker\config\passwords" home_controller
+& "C:\Program Files\mosquitto\mosquitto_ctrl.exe" dynsec init ".\broker\config\dynamic-security.json" admin
 ```
 
-Enter local test passwords when prompted. Use `-c` only when creating the password file initially: it overwrites an existing file.
-
-Save `broker/config/acl`:
+Choose a local admin password at the prompt. Save `broker/config/mosquitto-dynsec.conf`, replacing `C:/YOUR/PROJECT` with your own absolute path:
 
 ```conf
-user temp_sensor
-topic write home/livingroom/temp
-
-user home_controller
-topic read home/livingroom/temp
-topic write home/frontdoor/command
-```
-
-Save `broker/config/mosquitto.conf`. Replace `C:/YOUR/PROJECT` with your own absolute project path:
-
-```conf
-listener 1884 127.0.0.1
+listener 1885 127.0.0.1
 allow_anonymous false
-password_file C:/YOUR/PROJECT/broker/config/passwords
-acl_file C:/YOUR/PROJECT/broker/config/acl
+plugin C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+plugin_opt_config_file C:/YOUR/PROJECT/broker/config/dynamic-security.json
 log_dest stdout
-log_dest file C:/YOUR/PROJECT/broker/logs/broker.log
+log_dest file C:/YOUR/PROJECT/broker/logs/dynsec.log
 log_type all
 connection_messages true
 ```
 
-Member 1's current project uses `direct-test.log` as its log filename. The template uses `broker.log`; both are ordinary direct broker log files.
+This config does not load the old `password_file` or `acl_file`. The plugin stores and updates accounts and roles in `dynamic-security.json`; do not edit that file manually while the broker runs.
 
-### Terminal 1: broker
-
-```powershell
-& "C:\Program Files\mosquitto\mosquitto.exe" -c ".\broker\config\mosquitto.conf" -v
-```
-
-### Terminal 2: receive temperature messages
+### Terminal 1 — main broker
 
 ```powershell
-& "C:\Program Files\mosquitto\mosquitto_sub.exe" -h 127.0.0.1 -p 1884 -V mqttv5 -i controller_01 -u home_controller -P 'CONTROLLER_PASSWORD' -t "home/livingroom/temp" -q 1 -v
+& "C:\Program Files\mosquitto\mosquitto.exe" -c ".\broker\config\mosquitto-dynsec.conf" -v
 ```
 
-### Terminal 3: test sensor publishing
+Leave running. Closing this terminal stops the broker; saved accounts/roles persist. A connection-refused error usually means the broker is not listening on the selected port.
+
+On a new setup, use another terminal to create the test sensor and its role. Replace `ADMIN_PASSWORD`; the first command prompts for a sensor password:
 
 ```powershell
-& "C:\Program Files\mosquitto\mosquitto_pub.exe" -h 127.0.0.1 -p 1884 -V mqttv5 -i temp_sensor_01 -u temp_sensor -P 'SENSOR_PASSWORD' -t "home/livingroom/temp" -m "26.5" -q 1 -d
+& "C:\Program Files\mosquitto\mosquitto_ctrl.exe" -h 127.0.0.1 -p 1885 -u admin -P 'ADMIN_PASSWORD' dynsec createClient test_sensor
+& "C:\Program Files\mosquitto\mosquitto_ctrl.exe" -h 127.0.0.1 -p 1885 -u admin -P 'ADMIN_PASSWORD' dynsec createRole temperature_publisher
+& "C:\Program Files\mosquitto\mosquitto_ctrl.exe" -h 127.0.0.1 -p 1885 -u admin -P 'ADMIN_PASSWORD' dynsec addRoleACL temperature_publisher publishClientSend home/livingroom/temp allow
+& "C:\Program Files\mosquitto\mosquitto_ctrl.exe" -h 127.0.0.1 -p 1885 -u admin -P 'ADMIN_PASSWORD' dynsec addClientRole test_sensor temperature_publisher
 ```
 
-Replace the password placeholders. Expected: Terminal 2 displays the topic and `26.5`. Member 2 can then replace Terminal 3's command with the Python sensor.
+These initialization/account-creation steps are already completed on Member 1's machine. Do not recreate existing accounts/roles on every startup.
 
-Keep Terminal 1 running while using clients. Ctrl+C stops a process. Restart the broker after configuration edits for this manual workflow. The broker writes its own log directly; the earlier PowerShell `Tee-Object` recording produced incomplete files in our test.
+### Terminal 2 — live event collector
+
+```powershell
+python .\broker\scripts\collect_events.py --input .\broker\logs\dynsec.log --output .\broker\data\dynsec-live.csv --follow
+```
+
+Leave running. It reads existing log entries, then follows new complete lines. Stop with Ctrl+C. Each start overwrites the chosen output CSV; preserve experiment artifacts before restarting. Restart collection after log rotation/truncation.
+
+### Terminal 3 — publish a test message
+
+Use the password chosen for the Dynamic Security sensor:
+
+```powershell
+& "C:\Program Files\mosquitto\mosquitto_pub.exe" -h 127.0.0.1 -p 1885 -V mqttv5 -i unified_test_01 -u test_sensor -P 'SENSOR_PASSWORD' -t "home/livingroom/temp" -m "28.5" -q 1 -d
+```
+
+Expected: CONNACK 0 and PUBACK RC:0 or RC:16. RC:16 means no matching subscribers, not publish denial. No subscriber/controller account has yet been provisioned in this main setup.
+
+Check collected events:
+
+```powershell
+Import-Csv .\broker\data\dynsec-live.csv |
+    Where-Object { $_.client_id -eq 'unified_test_01' -and $_.event_type -eq 'publish_received' } |
+    Format-Table client_id, username, topic, payload_size
+```
+
+Expected: `unified_test_01`, `test_sensor`, `home/livingroom/temp`, size `4`. Repeating the same client ID may produce multiple matching rows.
+
+### Terminal 3 — Python enforcement
+
+Disable and restore access; each command prompts for the admin password:
+
+```powershell
+python .\broker\scripts\enforce.py --action disable --username test_sensor
+python .\broker\scripts\enforce.py --action enable --username test_sensor
+```
+
+Run one action, verify it with a separate client, then run the other. Disabled sensor: reconnect rejected with CONNACK 135. Enabled sensor: reconnect/publish accepted. The script defaults to port 1885 and permits modifying only `test_sensor` unless explicitly configured otherwise. It records request/results in `broker/data/enforcement.jsonl`; command completion alone is not proof of traffic restriction.
+
+### Test alert interface for Members 3 and 4
+
+`broker/scripts/test-alert.json` currently contains this fabricated request:
+
+```json
+{
+  "action": "disable",
+  "username": "test_sensor",
+  "reason": "Fabricated alert for controller testing; not an AI detection"
+}
+```
+
+Process it with:
+
+```powershell
+python .\broker\scripts\enforce.py --alert .\broker\scripts\test-alert.json
+```
+
+This disables the account. Verify rejection, then explicitly re-enable it. The controller currently reads one local request file per invocation; it is not an automatically running detector listener. Members 3 and 4 should agree the alert contract with Member 1 before integrating their detector. A real alert must identify the authenticated username, not blindly substitute a client ID.
+
+### CSV interface for Members 3 and 4
+
+```text
+timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_size,outcome,reason,source_line
+```
+
+Current event types: `connect`, `disconnect`, `publish_received`, and explicitly identifiable `connection_rejected`. Empty fields mean unavailable/not applicable. A rejected connection's username is deliberately left empty rather than guessed. `publish_received` means observed incoming traffic, not proven authorization/delivery. Source lines refer to the input log and are not globally unique event IDs.
+
+Historical `events.csv` and `live.csv` were collected from the original broker. Use `dynsec-live.csv` for current integration. Do not concatenate overlapping snapshots. These samples are not an adequate model-training dataset.
+
+### Verified on the main broker
+
+Based on the session's reported terminal tests:
+
+- Test sensor connects and publishes to its allowed topic.
+- Manual disabling disconnects an already-connected client and prevents reconnection.
+- Re-enabling allows publishing again.
+- Python disable/enable commands and a fabricated alert file successfully control access.
+- Incoming publish and blocked-connection events appear in `dynsec-live.csv` while enforcement targets the same broker on 1885.
+
+Still pending: innocent-second-account continuity, full device/controller permission migration, detector integration and performance/load evaluation. Historical ACL tests on 1884 do not prove the corresponding new roles on 1885 are correct; repeat them after migration.
+
+### Share and commit
+
+Share this README, configuration templates and scripts. Keep actual passwords, `passwords`, `dynamic-security.json`, logs and generated CSV/audit files out of source control. Use reviewed sample artifacts separately when needed. Command-line credentials can remain in shell history; the Python controller prompts instead of embedding a password in code, although it passes that password to the local control subprocess. The current unencrypted setup is local only.
+
 
 ## Team timeline: academic Weeks 6–16
 
