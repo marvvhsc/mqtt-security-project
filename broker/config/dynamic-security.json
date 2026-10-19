@@ -1,0 +1,78 @@
+{
+	"changeIndex":	6,
+	"defaultACLAccess":	{
+		"publishClientSend":	false,
+		"publishClientReceive":	true,
+		"subscribe":	false,
+		"unsubscribe":	true
+	},
+	"clients":	[{
+			"username":	"admin",
+			"textname":	"Dynsec admin user",
+			"roles":	[{
+					"rolename":	"admin"
+				}],
+			"encoded_password":	"$7$1000$4vUHYjo/t51rwkLGBTPajbTMnHxb+7E/169JcBEI4BrEbfoXDOe9QuGKw8hsEBZIUu/DeoR5Xm5mY3X0RqpbrQ==$z8C1N9isk2L2t8/uNngcMmXK8cnIpPLBXebs6OpEng8y0RJKClI6BLhneYPUdHqDBOk5b+JKMauU4ArQuIhidg=="
+		}, {
+			"username":	"test_sensor",
+			"roles":	[{
+					"rolename":	"temperature_publisher"
+				}],
+			"encoded_password":	"$7$1000$oYiE1eswUhI3SiDh+ukSSGJO3ZN2cnA2HDY7qVmJUV9lhSKoYjI/3rkbpcZnUv+xN6IsGwxMK+//Z+JA58k2bw==$HAK5HuegO3u4HqOBj7uOHj87V0ZGwk8UpxDVXutzz7c0f9QwA6DqNVJhkjjHQ4ojg4Rt2BXsnT4ySkO5Nf6MmQ=="
+		}],
+	"groups":	[],
+	"roles":	[{
+			"rolename":	"admin",
+			"allowwildcardsubs":	true,
+			"acls":	[{
+					"acltype":	"publishClientSend",
+					"topic":	"$CONTROL/dynamic-security/#",
+					"priority":	0,
+					"allow":	true
+				}, {
+					"acltype":	"publishClientReceive",
+					"topic":	"$CONTROL/dynamic-security/#",
+					"priority":	0,
+					"allow":	true
+				}, {
+					"acltype":	"publishClientReceive",
+					"topic":	"$SYS/#",
+					"priority":	0,
+					"allow":	true
+				}, {
+					"acltype":	"publishClientReceive",
+					"topic":	"#",
+					"priority":	0,
+					"allow":	true
+				}, {
+					"acltype":	"subscribePattern",
+					"topic":	"$CONTROL/dynamic-security/#",
+					"priority":	0,
+					"allow":	true
+				}, {
+					"acltype":	"subscribePattern",
+					"topic":	"$SYS/#",
+					"priority":	0,
+					"allow":	true
+				}, {
+					"acltype":	"subscribePattern",
+					"topic":	"#",
+					"priority":	0,
+					"allow":	true
+				}, {
+					"acltype":	"unsubscribePattern",
+					"topic":	"#",
+					"priority":	0,
+					"allow":	true
+				}]
+		}, {
+			"rolename":	"temperature_publisher",
+			"allowwildcardsubs":	true,
+			"acls":	[{
+					"acltype":	"publishClientSend",
+					"topic":	"home/livingroom/temp",
+					"priority":	0,
+					"allow":	true
+				}]
+		}]
+}
