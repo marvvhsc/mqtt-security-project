@@ -1,0 +1,51 @@
+1792390435: mosquitto version 2.1.2 starting
+1792390435: Config loaded from .\broker\config\mosquitto-dynsec.conf.
+1792390435: Bridge support available.
+1792390435: Persistence support available.
+1792390435: TLS support available.
+1792390435: TLS-PSK support available.
+1792390435: Websockets support available.
+1792390435: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1792390435: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1792390435: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1792390435: Plugin dynamic-security has registered to receive 'acl-check' events.
+1792390435: Plugin dynamic-security has registered to receive 'tick' events.
+1792390435: Plugin dynamic-security loaded.
+1792390435: Opening ipv4 listen socket on port 1885.
+1792390435: mosquitto version 2.1.2 running
+1792390532: New connection from 127.0.0.1:54412 on port 1885.
+1792390532: New client connected from 127.0.0.1:54412 as unified_test_01 (p5, c1, k60, u'test_sensor').
+1792390532: No will message specified.
+1792390532: Sending CONNACK to unified_test_01 (0, 0)
+1792390532: Received PUBLISH from unified_test_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792390532: Sending PUBACK to unified_test_01 (m1, rc16)
+1792390532: Client unified_test_01 [127.0.0.1:54412] disconnected: connection closed by client.
+1792390572: New connection from 127.0.0.1:61980 on port 1885.
+1792390572: New client connected from 127.0.0.1:61980 as auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95 (p5, c1, k60, u'admin').
+1792390572: No will message specified.
+1792390572: Sending CONNACK to auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95 (0, 0)
+1792390572: Received SUBSCRIBE from auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95
+1792390572: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1792390572: auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95 1 $CONTROL/dynamic-security/v1/response
+1792390572: Sending SUBACK to auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95
+1792390572: Received PUBLISH from auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (67 bytes))
+1792390572: dynsec: auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95/admin | disableClient | username=test_sensor
+1792390572: Sending PUBACK to auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95 (m2, rc0)
+1792390572: Sending PUBLISH to auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1792390572: Client auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95 [127.0.0.1:61980] disconnected: connection closed by client.
+1792390577: New connection from 127.0.0.1:61988 on port 1885.
+1792390577: Sending CONNACK to unified_blocked_01 (0, 135)
+1792390577: Client unified_blocked_01 [127.0.0.1:61988] disconnected: not authorised.
+1792390591: New connection from 127.0.0.1:62069 on port 1885.
+1792390591: New client connected from 127.0.0.1:62069 as auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 (p5, c1, k60, u'admin').
+1792390591: No will message specified.
+1792390591: Sending CONNACK to auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 (0, 0)
+1792390591: Received SUBSCRIBE from auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33
+1792390591: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1792390591: auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 1 $CONTROL/dynamic-security/v1/response
+1792390591: Sending SUBACK to auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33
+1792390591: Received PUBLISH from auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (66 bytes))
+1792390591: dynsec: auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33/admin | enableClient | username=test_sensor
+1792390591: Sending PUBACK to auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 (m2, rc0)
+1792390591: Sending PUBLISH to auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1792390591: Client auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 [127.0.0.1:62069] disconnected: connection closed by client.

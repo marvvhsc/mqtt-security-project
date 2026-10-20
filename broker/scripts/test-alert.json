@@ -1,0 +1,5 @@
+{
+  "action": "disable",
+  "username": "test_sensor",
+  "reason": "Fabricated alert for controller testing; not an AI detection"
+}
