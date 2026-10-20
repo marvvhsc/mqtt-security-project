@@ -9,3 +9,41 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792390591,2026-10-19T06:16:31+00:00,connect,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,,,,,connected,,40
 1792390591,2026-10-19T06:16:31+00:00,publish_received,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,47
 1792390591,2026-10-19T06:16:31+00:00,disconnect,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,,,,,disconnected,connection closed by client,51
+1792477556,2026-10-20T06:25:56+00:00,connect,migration_test_01,test_sensor,,,,,connected,,68
+1792477556,2026-10-20T06:25:56+00:00,publish_received,migration_test_01,test_sensor,home/livingroom/temp,1,0,4,observed,,71
+1792477556,2026-10-20T06:25:56+00:00,disconnect,migration_test_01,test_sensor,,,,,disconnected,connection closed by client,73
+1792478447,2026-10-20T06:40:47+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,90
+1792478447,2026-10-20T06:40:47+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,93
+1792478452,2026-10-20T06:40:52+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,95
+1792478457,2026-10-20T06:40:57+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,97
+1792478462,2026-10-20T06:41:02+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,99
+1792478467,2026-10-20T06:41:07+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,101
+1792478472,2026-10-20T06:41:12+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,103
+1792478477,2026-10-20T06:41:17+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,105
+1792478482,2026-10-20T06:41:22+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,107
+1792478487,2026-10-20T06:41:27+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,109
+1792478492,2026-10-20T06:41:32+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,111
+1792478497,2026-10-20T06:41:37+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,113
+1792478502,2026-10-20T06:41:42+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,115
+1792478507,2026-10-20T06:41:47+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,117
+1792478512,2026-10-20T06:41:52+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,121
+1792478517,2026-10-20T06:41:57+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,123
+1792478522,2026-10-20T06:42:02+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,125
+1792478527,2026-10-20T06:42:07+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,127
+1792478532,2026-10-20T06:42:12+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,129
+1792478537,2026-10-20T06:42:17+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,131
+1792478542,2026-10-20T06:42:22+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,133
+1792478547,2026-10-20T06:42:27+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,135
+1792478552,2026-10-20T06:42:32+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,137
+1792478553,2026-10-20T06:42:33+00:00,connect,auto-0110908E-303B-060D-EEC8-ED32C2DEA60F,admin,,,,,connected,,140
+1792478553,2026-10-20T06:42:33+00:00,publish_received,auto-0110908E-303B-060D-EEC8-ED32C2DEA60F,admin,$CONTROL/dynamic-security/v1,1,0,67,observed,,147
+1792478553,2026-10-20T06:42:33+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,administrative action,151
+1792478553,2026-10-20T06:42:33+00:00,disconnect,auto-0110908E-303B-060D-EEC8-ED32C2DEA60F,admin,,,,,disconnected,connection closed by client,152
+1792478554,2026-10-20T06:42:34+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,155
+1792478556,2026-10-20T06:42:36+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,158
+1792478561,2026-10-20T06:42:41+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,161
+1792478569,2026-10-20T06:42:49+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,164
+1792478585,2026-10-20T06:43:05+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,167
+1792478758,2026-10-20T06:45:58+00:00,connect,auto-69B9585C-68CF-EC09-09CC-981E781AC83C,admin,,,,,connected,,169
+1792478758,2026-10-20T06:45:58+00:00,publish_received,auto-69B9585C-68CF-EC09-09CC-981E781AC83C,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,176
+1792478758,2026-10-20T06:45:58+00:00,disconnect,auto-69B9585C-68CF-EC09-09CC-981E781AC83C,admin,,,,,disconnected,connection closed by client,180

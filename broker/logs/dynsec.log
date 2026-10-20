@@ -49,3 +49,133 @@
 1792390591: Sending PUBACK to auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 (m2, rc0)
 1792390591: Sending PUBLISH to auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
 1792390591: Client auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33 [127.0.0.1:62069] disconnected: connection closed by client.
+1792477519: mosquitto version 2.1.2 starting
+1792477519: Config loaded from C:\Users\claine\Downloads\mqtt-security-project\broker\config\mosquitto-dynsec.conf.
+1792477519: Bridge support available.
+1792477519: Persistence support available.
+1792477519: TLS support available.
+1792477519: TLS-PSK support available.
+1792477519: Websockets support available.
+1792477519: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1792477519: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1792477519: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1792477519: Plugin dynamic-security has registered to receive 'acl-check' events.
+1792477519: Plugin dynamic-security has registered to receive 'tick' events.
+1792477519: Plugin dynamic-security loaded.
+1792477519: Opening ipv4 listen socket on port 1885.
+1792477519: mosquitto version 2.1.2 running
+1792477556: New connection from 127.0.0.1:64204 on port 1885.
+1792477556: New client connected from 127.0.0.1:64204 as migration_test_01 (p5, c1, k60, u'test_sensor').
+1792477556: No will message specified.
+1792477556: Sending CONNACK to migration_test_01 (0, 0)
+1792477556: Received PUBLISH from migration_test_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792477556: Sending PUBACK to migration_test_01 (m1, rc16)
+1792477556: Client migration_test_01 [127.0.0.1:64204] disconnected: connection closed by client.
+1792478439: mosquitto version 2.1.2 starting
+1792478439: Config loaded from .\broker\config\mosquitto-dynsec.conf.
+1792478439: Bridge support available.
+1792478439: Persistence support available.
+1792478439: TLS support available.
+1792478439: TLS-PSK support available.
+1792478439: Websockets support available.
+1792478439: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1792478439: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1792478439: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1792478439: Plugin dynamic-security has registered to receive 'acl-check' events.
+1792478439: Plugin dynamic-security has registered to receive 'tick' events.
+1792478439: Plugin dynamic-security loaded.
+1792478439: Opening ipv4 listen socket on port 1885.
+1792478439: mosquitto version 2.1.2 running
+1792478447: New connection from 127.0.0.1:59558 on port 1885.
+1792478447: New client connected from 127.0.0.1:59558 as temp_sensor_01 (p5, c1, k60, u'test_sensor').
+1792478447: No will message specified.
+1792478447: Sending CONNACK to temp_sensor_01 (0, 0)
+1792478447: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792478447: Sending PUBACK to temp_sensor_01 (m1, rc16)
+1792478452: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m2, 'home/livingroom/temp', ... (4 bytes))
+1792478452: Sending PUBACK to temp_sensor_01 (m2, rc16)
+1792478457: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m3, 'home/livingroom/temp', ... (4 bytes))
+1792478457: Sending PUBACK to temp_sensor_01 (m3, rc16)
+1792478462: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m4, 'home/livingroom/temp', ... (4 bytes))
+1792478462: Sending PUBACK to temp_sensor_01 (m4, rc16)
+1792478467: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m5, 'home/livingroom/temp', ... (4 bytes))
+1792478467: Sending PUBACK to temp_sensor_01 (m5, rc16)
+1792478472: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m6, 'home/livingroom/temp', ... (4 bytes))
+1792478472: Sending PUBACK to temp_sensor_01 (m6, rc16)
+1792478477: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m7, 'home/livingroom/temp', ... (4 bytes))
+1792478477: Sending PUBACK to temp_sensor_01 (m7, rc16)
+1792478482: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m8, 'home/livingroom/temp', ... (4 bytes))
+1792478482: Sending PUBACK to temp_sensor_01 (m8, rc16)
+1792478487: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m9, 'home/livingroom/temp', ... (4 bytes))
+1792478487: Sending PUBACK to temp_sensor_01 (m9, rc16)
+1792478492: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m10, 'home/livingroom/temp', ... (4 bytes))
+1792478492: Sending PUBACK to temp_sensor_01 (m10, rc16)
+1792478497: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m11, 'home/livingroom/temp', ... (4 bytes))
+1792478497: Sending PUBACK to temp_sensor_01 (m11, rc16)
+1792478502: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m12, 'home/livingroom/temp', ... (4 bytes))
+1792478502: Sending PUBACK to temp_sensor_01 (m12, rc16)
+1792478507: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m13, 'home/livingroom/temp', ... (4 bytes))
+1792478507: Sending PUBACK to temp_sensor_01 (m13, rc16)
+1792478507: Received PINGREQ from temp_sensor_01
+1792478507: Sending PINGRESP to temp_sensor_01
+1792478512: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m14, 'home/livingroom/temp', ... (4 bytes))
+1792478512: Sending PUBACK to temp_sensor_01 (m14, rc16)
+1792478517: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m15, 'home/livingroom/temp', ... (4 bytes))
+1792478517: Sending PUBACK to temp_sensor_01 (m15, rc16)
+1792478522: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m16, 'home/livingroom/temp', ... (4 bytes))
+1792478522: Sending PUBACK to temp_sensor_01 (m16, rc16)
+1792478527: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m17, 'home/livingroom/temp', ... (4 bytes))
+1792478527: Sending PUBACK to temp_sensor_01 (m17, rc16)
+1792478532: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m18, 'home/livingroom/temp', ... (4 bytes))
+1792478532: Sending PUBACK to temp_sensor_01 (m18, rc16)
+1792478537: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m19, 'home/livingroom/temp', ... (4 bytes))
+1792478537: Sending PUBACK to temp_sensor_01 (m19, rc16)
+1792478542: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m20, 'home/livingroom/temp', ... (4 bytes))
+1792478542: Sending PUBACK to temp_sensor_01 (m20, rc16)
+1792478547: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m21, 'home/livingroom/temp', ... (4 bytes))
+1792478547: Sending PUBACK to temp_sensor_01 (m21, rc16)
+1792478552: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m22, 'home/livingroom/temp', ... (4 bytes))
+1792478552: Sending PUBACK to temp_sensor_01 (m22, rc16)
+1792478553: New connection from 127.0.0.1:58553 on port 1885.
+1792478553: New client connected from 127.0.0.1:58553 as auto-0110908E-303B-060D-EEC8-ED32C2DEA60F (p5, c1, k60, u'admin').
+1792478553: No will message specified.
+1792478553: Sending CONNACK to auto-0110908E-303B-060D-EEC8-ED32C2DEA60F (0, 0)
+1792478553: Received SUBSCRIBE from auto-0110908E-303B-060D-EEC8-ED32C2DEA60F
+1792478553: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1792478553: auto-0110908E-303B-060D-EEC8-ED32C2DEA60F 1 $CONTROL/dynamic-security/v1/response
+1792478553: Sending SUBACK to auto-0110908E-303B-060D-EEC8-ED32C2DEA60F
+1792478553: Received PUBLISH from auto-0110908E-303B-060D-EEC8-ED32C2DEA60F (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (67 bytes))
+1792478553: dynsec: auto-0110908E-303B-060D-EEC8-ED32C2DEA60F/admin | disableClient | username=test_sensor
+1792478553: Sending PUBACK to auto-0110908E-303B-060D-EEC8-ED32C2DEA60F (m2, rc0)
+1792478553: Sending PUBLISH to auto-0110908E-303B-060D-EEC8-ED32C2DEA60F (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1792478553: Client temp_sensor_01 [127.0.0.1:59558] disconnected: administrative action.
+1792478553: Client auto-0110908E-303B-060D-EEC8-ED32C2DEA60F [127.0.0.1:58553] disconnected: connection closed by client.
+1792478554: New connection from 127.0.0.1:58554 on port 1885.
+1792478554: Sending CONNACK to temp_sensor_01 (0, 135)
+1792478554: Client temp_sensor_01 [127.0.0.1:58554] disconnected: not authorised.
+1792478556: New connection from 127.0.0.1:58555 on port 1885.
+1792478556: Sending CONNACK to temp_sensor_01 (0, 135)
+1792478556: Client temp_sensor_01 [127.0.0.1:58555] disconnected: not authorised.
+1792478561: New connection from 127.0.0.1:58558 on port 1885.
+1792478561: Sending CONNACK to temp_sensor_01 (0, 135)
+1792478561: Client temp_sensor_01 [127.0.0.1:58558] disconnected: not authorised.
+1792478569: New connection from 127.0.0.1:60430 on port 1885.
+1792478569: Sending CONNACK to temp_sensor_01 (0, 135)
+1792478569: Client temp_sensor_01 [127.0.0.1:60430] disconnected: not authorised.
+1792478585: New connection from 127.0.0.1:57475 on port 1885.
+1792478585: Sending CONNACK to temp_sensor_01 (0, 135)
+1792478585: Client temp_sensor_01 [127.0.0.1:57475] disconnected: not authorised.
+1792478758: New connection from 127.0.0.1:60502 on port 1885.
+1792478758: New client connected from 127.0.0.1:60502 as auto-69B9585C-68CF-EC09-09CC-981E781AC83C (p5, c1, k60, u'admin').
+1792478758: No will message specified.
+1792478758: Sending CONNACK to auto-69B9585C-68CF-EC09-09CC-981E781AC83C (0, 0)
+1792478758: Received SUBSCRIBE from auto-69B9585C-68CF-EC09-09CC-981E781AC83C
+1792478758: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1792478758: auto-69B9585C-68CF-EC09-09CC-981E781AC83C 1 $CONTROL/dynamic-security/v1/response
+1792478758: Sending SUBACK to auto-69B9585C-68CF-EC09-09CC-981E781AC83C
+1792478758: Received PUBLISH from auto-69B9585C-68CF-EC09-09CC-981E781AC83C (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (66 bytes))
+1792478758: dynsec: auto-69B9585C-68CF-EC09-09CC-981E781AC83C/admin | enableClient | username=test_sensor
+1792478758: Sending PUBACK to auto-69B9585C-68CF-EC09-09CC-981E781AC83C (m2, rc0)
+1792478758: Sending PUBLISH to auto-69B9585C-68CF-EC09-09CC-981E781AC83C (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1792478758: Client auto-69B9585C-68CF-EC09-09CC-981E781AC83C [127.0.0.1:60502] disconnected: connection closed by client.
+1792478765: mosquitto version 2.1.2 terminating
