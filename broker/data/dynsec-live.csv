@@ -1,0 +1,11 @@
+timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_size,outcome,reason,source_line
+1792390532,2026-10-19T06:15:32+00:00,connect,unified_test_01,test_sensor,,,,,connected,,17
+1792390532,2026-10-19T06:15:32+00:00,publish_received,unified_test_01,test_sensor,home/livingroom/temp,1,0,4,observed,,20
+1792390532,2026-10-19T06:15:32+00:00,disconnect,unified_test_01,test_sensor,,,,,disconnected,connection closed by client,22
+1792390572,2026-10-19T06:16:12+00:00,connect,auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95,admin,,,,,connected,,24
+1792390572,2026-10-19T06:16:12+00:00,publish_received,auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95,admin,$CONTROL/dynamic-security/v1,1,0,67,observed,,31
+1792390572,2026-10-19T06:16:12+00:00,disconnect,auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95,admin,,,,,disconnected,connection closed by client,35
+1792390577,2026-10-19T06:16:17+00:00,connection_rejected,unified_blocked_01,,,,,,rejected,not authorised,38
+1792390591,2026-10-19T06:16:31+00:00,connect,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,,,,,connected,,40
+1792390591,2026-10-19T06:16:31+00:00,publish_received,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,47
+1792390591,2026-10-19T06:16:31+00:00,disconnect,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,,,,,disconnected,connection closed by client,51

@@ -1,0 +1,41 @@
+timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_size,outcome,reason,source_line
+1792069815,2026-10-15T13:10:15+00:00,connection_rejected,controller_01,,,,,,rejected,not authorised,14
+1792069826,2026-10-15T13:10:26+00:00,connect,controller_01,home_controller,,,,,connected,,16
+1792069850,2026-10-15T13:10:50+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,24
+1792069850,2026-10-15T13:10:50+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,27
+1792069850,2026-10-15T13:10:50+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,31
+1792069851,2026-10-15T13:10:51+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,33
+1792069851,2026-10-15T13:10:51+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,36
+1792069851,2026-10-15T13:10:51+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,40
+1792069851,2026-10-15T13:10:51+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,42
+1792069851,2026-10-15T13:10:51+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,45
+1792069851,2026-10-15T13:10:51+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,49
+1792069852,2026-10-15T13:10:52+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,51
+1792069852,2026-10-15T13:10:52+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,54
+1792069852,2026-10-15T13:10:52+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,58
+1792069852,2026-10-15T13:10:52+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,60
+1792069852,2026-10-15T13:10:52+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,63
+1792069852,2026-10-15T13:10:52+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,67
+1792069853,2026-10-15T13:10:53+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,69
+1792069853,2026-10-15T13:10:53+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,72
+1792069853,2026-10-15T13:10:53+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,76
+1792069853,2026-10-15T13:10:53+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,78
+1792069853,2026-10-15T13:10:53+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,81
+1792069853,2026-10-15T13:10:53+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,85
+1792069854,2026-10-15T13:10:54+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,87
+1792069854,2026-10-15T13:10:54+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,90
+1792069854,2026-10-15T13:10:54+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,94
+1792069855,2026-10-15T13:10:55+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,96
+1792069855,2026-10-15T13:10:55+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,8,observed,,99
+1792069855,2026-10-15T13:10:55+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,103
+1792069855,2026-10-15T13:10:55+00:00,connect,direct_test_01,temp_sensor,,,,,connected,,105
+1792069855,2026-10-15T13:10:55+00:00,publish_received,direct_test_01,temp_sensor,home/livingroom/temp,1,0,9,observed,,108
+1792069855,2026-10-15T13:10:55+00:00,disconnect,direct_test_01,temp_sensor,,,,,disconnected,connection closed by client,112
+1792069880,2026-10-15T13:11:20+00:00,disconnect,controller_01,home_controller,,,,,disconnected,connection closed by client,113
+1792069897,2026-10-15T13:11:37+00:00,connect,controller_01,home_controller,,,,,connected,,115
+1792069927,2026-10-15T13:12:07+00:00,disconnect,controller_01,home_controller,,,,,disconnected,connection closed by client,122
+1792069938,2026-10-15T13:12:18+00:00,connect,forbidden_sub_test,temp_sensor,,,,,connected,,124
+1792069975,2026-10-15T13:12:55+00:00,connect,auto-94C2771A-7F30-CEC2-B93B-A1F3B574EA47,home_controller,,,,,connected,,132
+1792069975,2026-10-15T13:12:55+00:00,publish_received,auto-94C2771A-7F30-CEC2-B93B-A1F3B574EA47,home_controller,home/frontdoor/command,1,0,12,observed,,135
+1792069975,2026-10-15T13:12:55+00:00,disconnect,auto-94C2771A-7F30-CEC2-B93B-A1F3B574EA47,home_controller,,,,,disconnected,connection closed by client,137
+1792070183,2026-10-15T13:16:23+00:00,disconnect,forbidden_sub_test,temp_sensor,,,,,disconnected,connection closed by client,146
