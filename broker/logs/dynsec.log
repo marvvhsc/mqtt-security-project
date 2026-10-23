@@ -1548,3 +1548,105 @@
 1792762582: Sending PUBACK to humidity_sensor_01 (m46, rc16)
 1792762589: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m47, 'home/livingroom/humidity', ... (4 bytes))
 1792762589: Sending PUBACK to humidity_sensor_01 (m47, rc16)
+1792762961: mosquitto version 2.1.2 starting
+1792762961: Config loaded from .\broker\config\mosquitto-dynsec.conf.
+1792762961: Bridge support available.
+1792762961: Persistence support available.
+1792762961: TLS support available.
+1792762961: TLS-PSK support available.
+1792762961: Websockets support available.
+1792762961: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1792762961: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1792762961: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1792762961: Plugin dynamic-security has registered to receive 'acl-check' events.
+1792762961: Plugin dynamic-security has registered to receive 'tick' events.
+1792762961: Plugin dynamic-security loaded.
+1792762961: Opening ipv4 listen socket on port 1885.
+1792762961: mosquitto version 2.1.2 running
+1792762975: New connection from 127.0.0.1:52561 on port 1885.
+1792762975: New client connected from 127.0.0.1:52561 as isolation-20261023T134247Z-611bb109-temp (p5, c1, k30, u'test_sensor').
+1792762975: No will message specified.
+1792762975: Sending CONNACK to isolation-20261023T134247Z-611bb109-temp (0, 0)
+1792762975: New connection from 127.0.0.1:52564 on port 1885.
+1792762975: New client connected from 127.0.0.1:52564 as isolation-20261023T134247Z-611bb109-humidity (p5, c1, k30, u'humidity_sensor').
+1792762975: No will message specified.
+1792762975: Sending CONNACK to isolation-20261023T134247Z-611bb109-humidity (0, 0)
+1792762975: Received PUBLISH from isolation-20261023T134247Z-611bb109-temp (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792762975: Sending PUBACK to isolation-20261023T134247Z-611bb109-temp (m1, rc16)
+1792762975: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m1, 'home/livingroom/humidity', ... (4 bytes))
+1792762975: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m1, rc16)
+1792762975: New connection from 127.0.0.1:52569 on port 1885.
+1792762975: New client connected from 127.0.0.1:52569 as auto-528491AC-DE2B-E64C-350E-FFE84481CEC7 (p5, c1, k60, u'admin').
+1792762975: No will message specified.
+1792762975: Sending CONNACK to auto-528491AC-DE2B-E64C-350E-FFE84481CEC7 (0, 0)
+1792762975: Received SUBSCRIBE from auto-528491AC-DE2B-E64C-350E-FFE84481CEC7
+1792762975: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1792762975: auto-528491AC-DE2B-E64C-350E-FFE84481CEC7 1 $CONTROL/dynamic-security/v1/response
+1792762975: Sending SUBACK to auto-528491AC-DE2B-E64C-350E-FFE84481CEC7
+1792762975: Received PUBLISH from auto-528491AC-DE2B-E64C-350E-FFE84481CEC7 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (67 bytes))
+1792762975: dynsec: auto-528491AC-DE2B-E64C-350E-FFE84481CEC7/admin | disableClient | username=test_sensor
+1792762975: Sending PUBACK to auto-528491AC-DE2B-E64C-350E-FFE84481CEC7 (m2, rc0)
+1792762975: Sending PUBLISH to auto-528491AC-DE2B-E64C-350E-FFE84481CEC7 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1792762975: Client isolation-20261023T134247Z-611bb109-temp [127.0.0.1:52561] disconnected: administrative action.
+1792762975: Client auto-528491AC-DE2B-E64C-350E-FFE84481CEC7 [127.0.0.1:52569] disconnected: connection closed by client.
+1792762975: New connection from 127.0.0.1:52570 on port 1885.
+1792762975: Sending CONNACK to isolation-20261023T134247Z-611bb109-blocked-probe (0, 135)
+1792762975: Client isolation-20261023T134247Z-611bb109-blocked-probe [127.0.0.1:52570] disconnected: not authorised.
+1792762975: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m2, 'home/livingroom/humidity', ... (4 bytes))
+1792762975: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m2, rc16)
+1792762976: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m3, 'home/livingroom/humidity', ... (4 bytes))
+1792762976: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m3, rc16)
+1792762977: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m4, 'home/livingroom/humidity', ... (4 bytes))
+1792762977: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m4, rc16)
+1792762978: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m5, 'home/livingroom/humidity', ... (4 bytes))
+1792762978: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m5, rc16)
+1792762979: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m6, 'home/livingroom/humidity', ... (4 bytes))
+1792762979: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m6, rc16)
+1792762980: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m7, 'home/livingroom/humidity', ... (4 bytes))
+1792762980: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m7, rc16)
+1792762981: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m8, 'home/livingroom/humidity', ... (4 bytes))
+1792762981: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m8, rc16)
+1792762982: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m9, 'home/livingroom/humidity', ... (4 bytes))
+1792762982: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m9, rc16)
+1792762983: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m10, 'home/livingroom/humidity', ... (4 bytes))
+1792762983: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m10, rc16)
+1792762984: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m11, 'home/livingroom/humidity', ... (4 bytes))
+1792762984: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m11, rc16)
+1792762986: New connection from 127.0.0.1:62691 on port 1885.
+1792762986: New client connected from 127.0.0.1:62691 as auto-DBD8622B-75C0-2116-7790-B2CB45E88363 (p5, c1, k60, u'admin').
+1792762986: No will message specified.
+1792762986: Sending CONNACK to auto-DBD8622B-75C0-2116-7790-B2CB45E88363 (0, 0)
+1792762986: Received SUBSCRIBE from auto-DBD8622B-75C0-2116-7790-B2CB45E88363
+1792762986: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1792762986: auto-DBD8622B-75C0-2116-7790-B2CB45E88363 1 $CONTROL/dynamic-security/v1/response
+1792762986: Sending SUBACK to auto-DBD8622B-75C0-2116-7790-B2CB45E88363
+1792762986: Received PUBLISH from auto-DBD8622B-75C0-2116-7790-B2CB45E88363 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (66 bytes))
+1792762986: dynsec: auto-DBD8622B-75C0-2116-7790-B2CB45E88363/admin | enableClient | username=test_sensor
+1792762986: Sending PUBACK to auto-DBD8622B-75C0-2116-7790-B2CB45E88363 (m2, rc0)
+1792762986: Sending PUBLISH to auto-DBD8622B-75C0-2116-7790-B2CB45E88363 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1792762986: Client auto-DBD8622B-75C0-2116-7790-B2CB45E88363 [127.0.0.1:62691] disconnected: connection closed by client.
+1792762986: New connection from 127.0.0.1:62692 on port 1885.
+1792762986: New client connected from 127.0.0.1:62692 as isolation-20261023T134247Z-611bb109-recovered (p5, c1, k30, u'test_sensor').
+1792762986: No will message specified.
+1792762986: Sending CONNACK to isolation-20261023T134247Z-611bb109-recovered (0, 0)
+1792762986: Received PUBLISH from isolation-20261023T134247Z-611bb109-recovered (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1792762986: Sending PUBACK to isolation-20261023T134247Z-611bb109-recovered (m1, rc16)
+1792762986: Received PUBLISH from isolation-20261023T134247Z-611bb109-humidity (d0, q1, r0, m12, 'home/livingroom/humidity', ... (4 bytes))
+1792762986: Sending PUBACK to isolation-20261023T134247Z-611bb109-humidity (m12, rc16)
+1792762986: New connection from 127.0.0.1:62697 on port 1885.
+1792762986: New client connected from 127.0.0.1:62697 as auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4 (p5, c1, k60, u'admin').
+1792762986: No will message specified.
+1792762986: Sending CONNACK to auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4 (0, 0)
+1792762986: Received SUBSCRIBE from auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4
+1792762986: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1792762986: auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4 1 $CONTROL/dynamic-security/v1/response
+1792762986: Sending SUBACK to auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4
+1792762986: Received PUBLISH from auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (66 bytes))
+1792762986: dynsec: auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4/admin | enableClient | username=test_sensor
+1792762986: Sending PUBACK to auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4 (m2, rc0)
+1792762986: Sending PUBLISH to auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1792762986: Client auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4 [127.0.0.1:62697] disconnected: connection closed by client.
+1792762986: Received DISCONNECT from isolation-20261023T134247Z-611bb109-humidity
+1792762986: Client isolation-20261023T134247Z-611bb109-humidity [127.0.0.1:52564] disconnected.
+1792762986: Received DISCONNECT from isolation-20261023T134247Z-611bb109-recovered
+1792762986: Client isolation-20261023T134247Z-611bb109-recovered [127.0.0.1:62692] disconnected.
