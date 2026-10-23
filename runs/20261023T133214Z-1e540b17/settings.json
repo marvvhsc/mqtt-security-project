@@ -1,0 +1,107 @@
+{
+  "run_id": "20261023T133214Z-1e540b17",
+  "packaged_at_utc": "2026-10-23T13:59:00.934149+00:00",
+  "scenario_settings": {
+    "run_id": "20261023T133214Z-1e540b17",
+    "timestamp_utc": "2026-10-23T13:32:15.901148+00:00",
+    "event": "run_start",
+    "host": "127.0.0.1",
+    "port": 1885,
+    "username": "test_sensor",
+    "client_id": "temp_sensor_01",
+    "topic": "home/livingroom/temp",
+    "qos": 1,
+    "seed": 7,
+    "phases": [
+      [
+        "normal_before",
+        20,
+        0.2
+      ],
+      [
+        "elevated",
+        10,
+        2
+      ],
+      [
+        "normal_after",
+        20,
+        0.2
+      ]
+    ],
+    "max_messages": 500
+  },
+  "run_result": {
+    "run_id": "20261023T133214Z-1e540b17",
+    "timestamp_utc": "2026-10-23T13:33:05.953830+00:00",
+    "event": "run_end",
+    "status": "completed",
+    "attempted": 28,
+    "queued": 28,
+    "accepted": 28,
+    "rejected": 0
+  },
+  "phases": [
+    {
+      "run_id": "20261023T133214Z-1e540b17",
+      "timestamp_utc": "2026-10-23T13:32:15.938353+00:00",
+      "event": "phase_start",
+      "phase": "normal_before",
+      "intended_label": "normal",
+      "duration_seconds": 20,
+      "rate_per_second": 0.2
+    },
+    {
+      "run_id": "20261023T133214Z-1e540b17",
+      "timestamp_utc": "2026-10-23T13:32:35.941824+00:00",
+      "event": "phase_end",
+      "phase": "normal_before"
+    },
+    {
+      "run_id": "20261023T133214Z-1e540b17",
+      "timestamp_utc": "2026-10-23T13:32:35.942021+00:00",
+      "event": "phase_start",
+      "phase": "elevated",
+      "intended_label": "abnormal",
+      "duration_seconds": 10,
+      "rate_per_second": 2
+    },
+    {
+      "run_id": "20261023T133214Z-1e540b17",
+      "timestamp_utc": "2026-10-23T13:32:45.949185+00:00",
+      "event": "phase_end",
+      "phase": "elevated"
+    },
+    {
+      "run_id": "20261023T133214Z-1e540b17",
+      "timestamp_utc": "2026-10-23T13:32:45.949304+00:00",
+      "event": "phase_start",
+      "phase": "normal_after",
+      "intended_label": "normal",
+      "duration_seconds": 20,
+      "rate_per_second": 0.2
+    },
+    {
+      "run_id": "20261023T133214Z-1e540b17",
+      "timestamp_utc": "2026-10-23T13:33:05.949910+00:00",
+      "event": "phase_end",
+      "phase": "normal_after"
+    }
+  ],
+  "context_sha256": {
+    "ground-truth.jsonl": "df0b840b92b0004b8007d0f039deea181e866f1c4f42c560b0328a052c9821f0",
+    "events-context.csv": "826fa57866159873a7c0c5689cf372d0ddf5880115b5dac433261e21236a382b",
+    "broker.log": "bda65572cc844442ab5412d798d3df67438183330258c9e8b87f408b176e1328"
+  },
+  "event_rows_in_time_slice": 38,
+  "matching_scenario_publishes": 28,
+  "enforcement_source_supplied": false,
+  "notes": [
+    "broker.log and *-context files are full input snapshots and may include other runs.",
+    "events.csv includes all clients within the start/end seconds, including boundary ambiguity.",
+    "Not a per-message or exact per-phase join; repeated client IDs may include unrelated traffic.",
+    "Ground-truth accepted count is broker acceptance, not subscriber delivery.",
+    "No enforcement file supplied means not supplied, not proof that no actions occurred.",
+    "Compare raw evidence and document exclusions before using this package for evaluation."
+  ]
+}

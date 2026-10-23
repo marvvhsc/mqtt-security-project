@@ -1,0 +1,44 @@
+{
+  "run_id": "20261023T134247Z-611bb109",
+  "port": 1885,
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Both accounts can publish before restriction",
+      "timestamp_utc": "2026-10-23T13:42:55.212010+00:00"
+    },
+    {
+      "name": "Existing temperature connection disconnected",
+      "timestamp_utc": "2026-10-23T13:42:55.573493+00:00"
+    },
+    {
+      "name": "Fresh temperature connection rejected",
+      "timestamp_utc": "2026-10-23T13:42:55.578829+00:00",
+      "reason_code": 135
+    },
+    {
+      "name": "Humidity stayed connected and 10 publishes were accepted while temperature blocked",
+      "timestamp_utc": "2026-10-23T13:43:05.793220+00:00",
+      "accepted_count": 10,
+      "puback_codes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "Temperature recovered; humidity still accepts publishes",
+      "timestamp_utc": "2026-10-23T13:43:06.458756+00:00"
+    }
+  ],
+  "evidence": "MQTT connection outcomes and broker PUBACKs; not subscriber delivery",
+  "cleanup": "Enable command completed; account intended to remain enabled",
+  "finished_at_utc": "2026-10-23T13:43:06.869027+00:00"
+}
