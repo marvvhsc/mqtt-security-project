@@ -1650,3 +1650,4 @@
 1792762986: Client isolation-20261023T134247Z-611bb109-humidity [127.0.0.1:52564] disconnected.
 1792762986: Received DISCONNECT from isolation-20261023T134247Z-611bb109-recovered
 1792762986: Client isolation-20261023T134247Z-611bb109-recovered [127.0.0.1:62692] disconnected.
+1792763422: mosquitto version 2.1.2 terminating
