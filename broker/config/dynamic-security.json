@@ -1,5 +1,5 @@
 {
-	"changeIndex":	16,
+	"changeIndex":	20,
 	"defaultACLAccess":	{
 		"publishClientSend":	false,
 		"publishClientReceive":	true,
@@ -13,6 +13,12 @@
 					"rolename":	"admin"
 				}],
 			"encoded_password":	"$7$1000$4vUHYjo/t51rwkLGBTPajbTMnHxb+7E/169JcBEI4BrEbfoXDOe9QuGKw8hsEBZIUu/DeoR5Xm5mY3X0RqpbrQ==$z8C1N9isk2L2t8/uNngcMmXK8cnIpPLBXebs6OpEng8y0RJKClI6BLhneYPUdHqDBOk5b+JKMauU4ArQuIhidg=="
+		}, {
+			"username":	"humidity_sensor",
+			"roles":	[{
+					"rolename":	"humidity_publisher"
+				}],
+			"encoded_password":	"$7$1000$WRYVE1BIboRmmQ8oBPpoB4wumhTvZiPDBmExqFUHFBF4OQ4nHuR9x53hpXzB/2H22r9RnFBJfzYomEwyx8aAUg==$izA65U5ZON6avTLZGfkQTae34fADwnNYepVCcQ4CxXlD6RZcHL2Ks1m5X0Hmu7xKk/rvsqQ/x5cm32RxP8f6jw=="
 		}, {
 			"username":	"test_sensor",
 			"roles":	[{
@@ -62,6 +68,15 @@
 				}, {
 					"acltype":	"unsubscribePattern",
 					"topic":	"#",
+					"priority":	0,
+					"allow":	true
+				}]
+		}, {
+			"rolename":	"humidity_publisher",
+			"allowwildcardsubs":	true,
+			"acls":	[{
+					"acltype":	"publishClientSend",
+					"topic":	"home/livingroom/humidity",
 					"priority":	0,
 					"allow":	true
 				}]
