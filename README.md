@@ -2,6 +2,8 @@
 
 `NOTE: This README is still in the works and changes are to be made.`
 
+**Current development uses Dynamic Security on port 1885.** The 1884 setup below is historical. See [the team plan](intial_team_plan.md) for main-broker setup and [the local traffic handoff](docs/local-traffic-handoff.md) for devices, scenarios and proposed ground-truth format.
+
 Project Members:
 
 1. Claine Flevia Gunawan (12412462)
