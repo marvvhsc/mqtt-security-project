@@ -19,18 +19,20 @@ import time
 
 FIELDS = ["timestamp", "timestamp_utc", "event_type", "client_id", "username",
           "topic", "qos", "retain", "payload_size", "outcome", "reason",
-          "source_line"]
+          "source_line", "session_id", "message_id", "dup"]
 PREFIX = re.compile(r"^(\d+(?:\.\d+)?):\s+(.*)$")
 CONNECTED = re.compile(r"New client connected from .* as (\S+) \((.*)\)\.$")
 PUBLISH = re.compile(
-    r"Received PUBLISH from (\S+) \(d\d+, q(\d+), r(\d+), m\d+, "
+    r"(Received|Denied) PUBLISH from (\S+) \(d(\d+), q(\d+), r(\d+), m(\d+), "
     r"'(.*)',\s*\.\.\. \((\d+) bytes\)\)$")
+PUBACK = re.compile(r"Sending PUBACK to (\S+) \(m(\d+), rc(\d+)\)$")
 DISCONNECTED = re.compile(r"Client (\S+)(?: \[[^\]]+\])? disconnected(?:: (.*))?\.$")
 
 
 class Parser:
     def __init__(self):
-        self.users = {}
+        self.connections = {}
+        self.next_session = 1
 
     def parse(self, line, line_number):
         match = PREFIX.match(line.strip())
@@ -46,20 +48,35 @@ class Parser:
         if match:
             client, details = match.groups()
             user = re.search(r"(?:^|,\s*)u'(.*)'$", details)
-            # Replace stale identity if the client ID is reused.
-            self.users[client] = user.group(1) if user else ""
+            # A successful connect always starts a new session, even if the client ID is reused.
+            username = user.group(1) if user else ""
+            session_id = f"s{self.next_session}"
+            self.connections[client] = username, session_id
+            self.next_session += 1
             row.update(event_type="connect", client_id=client,
-                       username=self.users[client], outcome="connected")
+                       username=username, session_id=session_id, outcome="connected")
             return row
 
         match = PUBLISH.fullmatch(message)
         if match:
-            client, qos, retain, topic, size = match.groups()
-            row.update(event_type="publish_received", client_id=client,
-                       username=self.users.get(client, ""), topic=topic,
+            action, client, dup, qos, retain, mid, topic, size = match.groups()
+            denied = action == "Denied"
+            username, session_id = self.connections.get(client, ("", ""))
+            row.update(event_type="publish_denied" if denied else "publish_received",
+                       client_id=client, username=username, session_id=session_id, topic=topic,
                        qos=qos, retain=retain, payload_size=size,
-                       outcome="observed")
+                       message_id=mid, dup=dup, outcome="denied" if denied else "observed")
             # Receipt is not proof of authorization or subscriber delivery.
+            return row
+
+        match = PUBACK.fullmatch(message)
+        if match:
+            client, mid, code = match.groups()
+            username, session_id = self.connections.get(client, ("", ""))
+            row.update(event_type="publish_ack", client_id=client,
+                       username=username, session_id=session_id, message_id=mid,
+                       outcome="accepted" if code in {"0", "16"} else "rejected",
+                       reason=code)
             return row
 
         match = DISCONNECTED.fullmatch(message)
@@ -69,17 +86,20 @@ class Parser:
             rejected = "not authorised" in reason.lower() or "not authorized" in reason.lower()
             if client in {"<unknown>", "<unknown client>", "null"}:
                 client = ""
+            # A failed CONNECT can reuse the ID of a different, authenticated socket.
+            username, session_id = ("", "") if rejected else self.connections.pop(client, ("", ""))
             row.update(event_type="connection_rejected" if rejected else "disconnect",
-                       client_id=client,
-                       # A rejection must not inherit an earlier client's identity.
-                       username="" if rejected else self.users.get(client, ""),
+                       client_id=client, username=username, session_id=session_id,
                        outcome="rejected" if rejected else "disconnected", reason=reason)
-            self.users.pop(client, None)
             return row
 
-        # A new broker process invalidates all previously remembered connections.
-        if re.match(r"mosquitto version .* starting$", message):
-            self.users.clear()
+        # Lifecycle rows let windowing close idle sessions, including after a restart.
+        # The session counter intentionally continues, keeping IDs unique in the file.
+        match = re.fullmatch(r"mosquitto version .* (starting|terminating)", message)
+        if match:
+            self.connections.clear()
+            row["event_type"] = "broker_start" if match[1] == "starting" else "broker_stop"
+            return row
         return None
 
 

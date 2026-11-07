@@ -1,0 +1,25 @@
+{
+  "recording_id": "normal-20261102T122928Z",
+  "status": "candidate",
+  "source": {
+    "events": "events.csv",
+    "recording_metadata": "metadata.json",
+    "evidence": "QoS 1 publishes paired with accepted broker acknowledgements"
+  },
+  "devices": [
+    {
+      "client_id": "humidity_sensor_01",
+      "username": "humidity_sensor",
+      "allow_publish": [
+        "home/livingroom/humidity"
+      ]
+    },
+    {
+      "client_id": "temp_sensor_01",
+      "username": "test_sensor",
+      "allow_publish": [
+        "home/livingroom/temp"
+      ]
+    }
+  ]
+}
