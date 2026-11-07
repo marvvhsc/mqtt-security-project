@@ -194,6 +194,7 @@ def build_feature_tables(events, records=None, window_seconds=5, *, metadata=Non
         run_id = metadata.get("recording_id", "")
         if metadata.get("condition") == "normal":
             scenario_type = "normal_onboarding"
+            phases = [(begin, finish, "normal")]
 
     # Match package_experiment.py: include the whole first and last log second.
     lower, upper = (int(begin), int(finish)) if begin is not None else (-math.inf, math.inf)
@@ -228,7 +229,7 @@ def build_feature_tables(events, records=None, window_seconds=5, *, metadata=Non
                 continue
             current = windows.get(window_start, [])
             label = "unlabeled"
-            if target == (client_id, username):
+            if target is None or target == (client_id, username):
                 label = phase_label(phases, window_start, window_end)
             rows.append({
                 **window_columns(run_id, scenario_type, window_start, window_seconds, label),
