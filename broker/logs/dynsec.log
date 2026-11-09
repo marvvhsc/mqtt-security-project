@@ -125178,3 +125178,67 @@
 1794235063: Sending CONNACK to auto-B2112C64-3950-73EF-1731-DBD650847EDD (0, 135)
 1794235063: Client auto-B2112C64-3950-73EF-1731-DBD650847EDD [127.0.0.1:53959] disconnected: not authorised.
 1794236033: mosquitto version 2.1.2 terminating
+1794236061: mosquitto version 2.1.2 starting
+1794236061: Config loaded from .\broker\config\mosquitto-dynsec.conf.
+1794236061: Bridge support available.
+1794236061: Persistence support available.
+1794236061: TLS support available.
+1794236061: TLS-PSK support available.
+1794236061: Websockets support available.
+1794236061: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1794236061: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1794236061: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1794236061: Plugin dynamic-security has registered to receive 'acl-check' events.
+1794236061: Plugin dynamic-security has registered to receive 'tick' events.
+1794236061: Plugin dynamic-security loaded.
+1794236061: Opening ipv4 listen socket on port 1885.
+1794236061: mosquitto version 2.1.2 running
+1794236185: New connection from 127.0.0.1:59984 on port 1885.
+1794236185: New client connected from 127.0.0.1:59984 as auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87 (p5, c1, k60, u'admin').
+1794236185: No will message specified.
+1794236185: Sending CONNACK to auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87 (0, 0)
+1794236185: Received SUBSCRIBE from auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87
+1794236185: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794236185: auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87 1 $CONTROL/dynamic-security/v1/response
+1794236185: Sending SUBACK to auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87
+1794236185: Received PUBLISH from auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (67 bytes))
+1794236185: dynsec: auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87/admin | disableClient | username=test_sensor
+1794236185: Sending PUBACK to auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87 (m2, rc0)
+1794236185: Sending PUBLISH to auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794236185: Client auto-3685B19C-C14A-6BB4-D83C-453E3AA9DD87 [127.0.0.1:59984] disconnected: connection closed by client.
+1794236209: New connection from 127.0.0.1:60023 on port 1885.
+1794236209: New client connected from 127.0.0.1:60023 as auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2 (p5, c1, k60, u'admin').
+1794236209: No will message specified.
+1794236209: Sending CONNACK to auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2 (0, 0)
+1794236209: Received SUBSCRIBE from auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2
+1794236209: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794236209: auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2 1 $CONTROL/dynamic-security/v1/response
+1794236209: Sending SUBACK to auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2
+1794236209: Received PUBLISH from auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (67 bytes))
+1794236209: dynsec: auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2/admin | disableClient | username=test_sensor
+1794236209: Sending PUBACK to auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2 (m2, rc0)
+1794236209: Sending PUBLISH to auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794236209: Client auto-77B44CC9-0916-9ED9-F352-7CDABFB973B2 [127.0.0.1:60023] disconnected: connection closed by client.
+1794236234: New connection from 127.0.0.1:60095 on port 1885.
+1794236234: Sending CONNACK to duplicate_test_01 (0, 135)
+1794236234: Client duplicate_test_01 [127.0.0.1:60095] disconnected: not authorised.
+1794236242: New connection from 127.0.0.1:50096 on port 1885.
+1794236242: New client connected from 127.0.0.1:50096 as auto-F0623A60-A2BF-FA17-AC37-CF288B881B49 (p5, c1, k60, u'admin').
+1794236242: No will message specified.
+1794236242: Sending CONNACK to auto-F0623A60-A2BF-FA17-AC37-CF288B881B49 (0, 0)
+1794236242: Received SUBSCRIBE from auto-F0623A60-A2BF-FA17-AC37-CF288B881B49
+1794236242: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794236242: auto-F0623A60-A2BF-FA17-AC37-CF288B881B49 1 $CONTROL/dynamic-security/v1/response
+1794236242: Sending SUBACK to auto-F0623A60-A2BF-FA17-AC37-CF288B881B49
+1794236242: Received PUBLISH from auto-F0623A60-A2BF-FA17-AC37-CF288B881B49 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (66 bytes))
+1794236242: dynsec: auto-F0623A60-A2BF-FA17-AC37-CF288B881B49/admin | enableClient | username=test_sensor
+1794236242: Sending PUBACK to auto-F0623A60-A2BF-FA17-AC37-CF288B881B49 (m2, rc0)
+1794236242: Sending PUBLISH to auto-F0623A60-A2BF-FA17-AC37-CF288B881B49 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794236242: Client auto-F0623A60-A2BF-FA17-AC37-CF288B881B49 [127.0.0.1:50096] disconnected: connection closed by client.
+1794236262: New connection from 127.0.0.1:50162 on port 1885.
+1794236262: New client connected from 127.0.0.1:50162 as duplicate_test_01 (p5, c1, k60, u'test_sensor').
+1794236262: No will message specified.
+1794236262: Sending CONNACK to duplicate_test_01 (0, 0)
+1794236262: Received PUBLISH from duplicate_test_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1794236262: Sending PUBACK to duplicate_test_01 (m1, rc16)
+1794236262: Client duplicate_test_01 [127.0.0.1:50162] disconnected: connection closed by client.
