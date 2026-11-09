@@ -1,5 +1,5 @@
 {
-	"changeIndex":	23,
+	"changeIndex":	26,
 	"defaultACLAccess":	{
 		"publishClientSend":	false,
 		"publishClientReceive":	true,

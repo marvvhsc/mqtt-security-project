@@ -125159,3 +125159,22 @@
 1794233547: Received DISCONNECT from temp_sensor_01
 1794233547: Client temp_sensor_01 [127.0.0.1:64559] disconnected.
 1794233999: mosquitto version 2.1.2 terminating
+1794235036: mosquitto version 2.1.2 starting
+1794235036: Config loaded from .\broker\config\mosquitto-dynsec.conf.
+1794235036: Bridge support available.
+1794235036: Persistence support available.
+1794235036: TLS support available.
+1794235036: TLS-PSK support available.
+1794235036: Websockets support available.
+1794235036: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1794235036: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1794235036: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1794235036: Plugin dynamic-security has registered to receive 'acl-check' events.
+1794235036: Plugin dynamic-security has registered to receive 'tick' events.
+1794235036: Plugin dynamic-security loaded.
+1794235036: Opening ipv4 listen socket on port 1885.
+1794235036: mosquitto version 2.1.2 running
+1794235063: New connection from 127.0.0.1:53959 on port 1885.
+1794235063: Sending CONNACK to auto-B2112C64-3950-73EF-1731-DBD650847EDD (0, 135)
+1794235063: Client auto-B2112C64-3950-73EF-1731-DBD650847EDD [127.0.0.1:53959] disconnected: not authorised.
+1794236033: mosquitto version 2.1.2 terminating
