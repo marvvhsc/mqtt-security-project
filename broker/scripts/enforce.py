@@ -26,7 +26,7 @@ def load_request(args):
         reason = request.get("reason", "test alert")
     else:
         action, username, reason = args.action, args.username, args.reason
-    if action not in {"disable", "enable"}:
+    if not isinstance(action, str) or action not in {"disable", "enable"}:
         raise ValueError("Action must be disable or enable.")
     if not isinstance(username, str) or not username.strip() or username.startswith("-"):
         raise ValueError("Supply a non-empty username that does not start with '-'.")
