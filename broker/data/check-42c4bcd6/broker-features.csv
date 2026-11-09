@@ -1,0 +1,12 @@
+run_id,window_start_utc,window_end_utc,window_seconds,publish_count,publish_rate,publish_denied_count,unique_topic_count,payload_bytes_total,payload_size_mean,payload_size_max,connect_count,disconnect_count,label,scenario_type,split
+20261109T141134Z-42c4bcd6,2026-11-09T14:11:35+00:00,2026-11-09T14:11:40+00:00,5,1,0.2,0,1,4,4.0,4,1,0,boundary,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:11:40+00:00,2026-11-09T14:11:45+00:00,5,1,0.2,0,1,4,4.0,4,0,0,normal,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:11:45+00:00,2026-11-09T14:11:50+00:00,5,1,0.2,0,1,4,4.0,4,0,0,normal,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:11:50+00:00,2026-11-09T14:11:55+00:00,5,1,0.2,0,1,4,4.0,4,0,0,normal,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:11:55+00:00,2026-11-09T14:12:00+00:00,5,6,1.2,0,1,24,4.0,4,0,0,boundary,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:12:00+00:00,2026-11-09T14:12:05+00:00,5,10,2.0,0,1,40,4.0,4,0,0,abnormal,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:12:05+00:00,2026-11-09T14:12:10+00:00,5,5,1.0,0,1,20,4.0,4,0,0,boundary,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:12:10+00:00,2026-11-09T14:12:15+00:00,5,1,0.2,0,1,4,4.0,4,0,0,normal,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:12:15+00:00,2026-11-09T14:12:20+00:00,5,1,0.2,0,1,4,4.0,4,0,0,normal,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:12:20+00:00,2026-11-09T14:12:25+00:00,5,1,0.2,0,1,4,4.0,4,0,0,normal,elevated_rate,unassigned
+20261109T141134Z-42c4bcd6,2026-11-09T14:12:25+00:00,2026-11-09T14:12:30+00:00,5,0,0.0,0,0,0,0.0,0,0,1,boundary,elevated_rate,unassigned
