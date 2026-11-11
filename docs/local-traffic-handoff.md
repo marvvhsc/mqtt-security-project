@@ -71,11 +71,61 @@ Each line is one JSON object with `run_id`, UTC ISO 8601 `timestamp_utc`, and `e
 ## Joining labels with broker observations
 
 - Broker CSV schema is `timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_size,outcome,reason,source_line,session_id,message_id,dup`. `publish_received` means observed incoming traffic, not authorization or delivery. `publish_denied` records denied attempts; `publish_ack` exposes PUBACK reasons. Payload content is unavailable. Regenerate older CSVs from the raw logs to obtain these fields.
+- `tcp_accept` records a network connection accepted before MQTT login. Its client ID, username and session ID are blank. With `--device-registry`, the broker table reports `tcp_accept_count` separately from successful MQTT connections. If the run has no recorded TCP accepts, the count stays blank because coverage for this event is unverified.
 - Select incoming publishes for the run's client ID, authenticated username and topic within its actual phase intervals. Restrict to this run; snapshots include older traffic. Admin `$CONTROL/dynamic-security/v1` publishes are management traffic, not device samples.
 - Use actual `phase_start` / `phase_end` timestamps as half-open intervals `[start, end)`. Broker timestamps currently have whole-second resolution, whereas runner timestamps have fractions. Events near phase boundaries can be ambiguous; document this and avoid claiming subsecond matching accuracy. Message IDs are scoped to connections and can be reused; retain session/client identity when correlating runner records.
 - Labels describe intended phases, not detector predictions. Do not feed labels or scenario markers into model features. Define how feature windows crossing phase boundaries are labeled or excluded with Members 3 and 4.
 - Keep run/session boundaries for training, validation and final testing. These short smoke tests are integration evidence, not an adequate training dataset. Disconnected and recovery intervals need explicit treatment: reconnects and pending QoS messages can affect traffic rates.
 - Give `build_feature.py` the full collector CSV, not just a run time slice. It uses pre-run connections and `broker_start`/`broker_stop` events to reconstruct session lifetimes. Idle windows continue until disconnect, client replacement, broker lifecycle boundary or run end; phase-crossing windows remain `boundary`. The builder rejects invalid numeric values, unpaired/overlapping phases and outputs that alias either input file.
+
+## Capture coverage for feature exports
+
+For a new recording, save `capture-coverage.json` with the UTC intervals when broker observation was verified. Use capture checks or run notes to identify interruptions and recovery. After an interruption, verify that logging and device session tracking have resumed before opening the next interval. Message inactivity alone does not establish capture coverage.
+
+This example records a ten-second gap between two verified intervals.
+
+```json
+{
+  "complete_intervals": [
+    {"start_utc": "2026-11-10T04:00:00Z", "end_utc": "2026-11-10T04:00:20Z"},
+    {"start_utc": "2026-11-10T04:00:30Z", "end_utc": "2026-11-10T04:01:00Z"}
+  ]
+}
+```
+
+From the project root, point `$run` at the folder with the verified recording.
+
+```powershell
+python .\broker\scripts\build_feature.py `
+  --events "$run\events.csv" `
+  --metadata "$run\metadata.json" `
+  --device-registry .\broker\config\device-registry.json `
+  --capture-coverage "$run\capture-coverage.json" `
+  --output "$run\window-features\features.csv"
+```
+
+For a scenario, use `--ground-truth "$run\ground-truth.jsonl"` in place of `--metadata`.
+
+Both tables include every full window inside the run. A window entirely covered by verified intervals has `capture_status=complete`. Quiet windows, including windows when a registered device was offline, keep their zero counts. Other windows have `capture_status=missing` and blank traffic measurements, including windows that were only partially captured. Ground-truth labels still describe the experiment phases. Filter to complete rows before selecting model inputs.
+
+The archived normal CSVs used a 30-second inactivity filter. Rebuilding that recording with the current builder can produce different row counts.
+
+## Prepare the normal split and novelty features
+
+The split script reads the saved tables in each run's `window-features/` folder. It applies the same chronological 70/15/15 split to the device and broker rows and assigns the separate publish-rate trial to the test set.
+
+The prepared partitions are in `broker/data/splits/`. Use a new output folder to reproduce them.
+
+```powershell
+python .\broker\scripts\prepare_training_split.py `
+  --normal .\broker\data\normal\run-01 `
+  --evaluation .\broker\data\attack\publish-rate-01 `
+  --output .\broker\data\splits-rebuilt
+```
+
+Each partition contains per-device CSVs and a broker CSV. `novelty-reference.json` records the split boundaries, source hashes and the topic and client ID lists learned from normal training windows. Device `new_topic_count` counts distinct observed publish topics absent from that account's list. Broker `new_client_count` counts distinct successfully connecting client IDs absent from the training list. Validation and test rows use the same lists.
+
+The archived normal source predates verified capture coverage and supplies all three normal partitions. Treat this split as development data. Use a separate verified normal recording for an independent evaluation.
 
 ## Evidence collected locally
 

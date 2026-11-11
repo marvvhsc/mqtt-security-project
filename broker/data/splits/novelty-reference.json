@@ -1,0 +1,46 @@
+{
+  "known_topics": {
+    "humidity_sensor": [
+      "home/livingroom/humidity"
+    ],
+    "test_sensor": [
+      "home/livingroom/temp"
+    ]
+  },
+  "known_client_ids": [
+    "humidity_sensor_01",
+    "temp_sensor_01"
+  ],
+  "normal_run_id": "normal-20261102T122928Z",
+  "evaluation_run_id": "20261105T095112Z-377d881a",
+  "window_seconds": 5,
+  "normal_split_percentages": {
+    "train": 70,
+    "validation": 15,
+    "test": 15
+  },
+  "normal_partitions": {
+    "train": {
+      "first_window_utc": "2026-11-02T12:29:35+00:00",
+      "end_utc": "2026-11-04T08:08:05+00:00",
+      "window_count": 22815
+    },
+    "validation": {
+      "first_window_utc": "2026-11-04T08:08:05+00:00",
+      "end_utc": "2026-11-04T15:04:35+00:00",
+      "window_count": 4889
+    },
+    "test": {
+      "first_window_utc": "2026-11-04T15:04:35+00:00",
+      "end_utc": "2026-11-05T07:33:40+00:00",
+      "window_count": 4889
+    }
+  },
+  "normal_capture_status_available": false,
+  "normal_source_sha256": {
+    "metadata.json": "91a9baeb7a83adb0232d5375967141c9860075a7aaff775f7dc9db45e1311f07",
+    "events.csv": "7efe7b1f8e06f0739db29839be743fb02decffda9318633ff51b328ea0b97f7f",
+    "window-features/features.csv": "6878f491bf1b9ec364b0b9e15ce736921c62f499d98048c702565395008c78ca",
+    "window-features/broker-features.csv": "afe71d78414d06aff099d317c4773369b19ca44bcb3c48ee78209354eeed2acb"
+  }
+}

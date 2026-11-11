@@ -1,24 +1,30 @@
 timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_size,outcome,reason,source_line,session_id,message_id,dup
 1792390435,2026-10-19T06:13:55+00:00,broker_start,,,,,,,,,1,,,
+1792390532,2026-10-19T06:15:32+00:00,tcp_accept,,,,,,,accepted,,16,,,
 1792390532,2026-10-19T06:15:32+00:00,connect,unified_test_01,test_sensor,,,,,connected,,17,s1,,
 1792390532,2026-10-19T06:15:32+00:00,publish_received,unified_test_01,test_sensor,home/livingroom/temp,1,0,4,observed,,20,s1,1,0
 1792390532,2026-10-19T06:15:32+00:00,publish_ack,unified_test_01,test_sensor,,,,,accepted,16,21,s1,1,
 1792390532,2026-10-19T06:15:32+00:00,disconnect,unified_test_01,test_sensor,,,,,disconnected,connection closed by client,22,s1,,
+1792390572,2026-10-19T06:16:12+00:00,tcp_accept,,,,,,,accepted,,23,,,
 1792390572,2026-10-19T06:16:12+00:00,connect,auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95,admin,,,,,connected,,24,s2,,
 1792390572,2026-10-19T06:16:12+00:00,publish_received,auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95,admin,$CONTROL/dynamic-security/v1,1,0,67,observed,,31,s2,2,0
 1792390572,2026-10-19T06:16:12+00:00,publish_ack,auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95,admin,,,,,accepted,0,33,s2,2,
 1792390572,2026-10-19T06:16:12+00:00,disconnect,auto-9046CD28-79AF-7C62-2FBC-AC5D9FD1AB95,admin,,,,,disconnected,connection closed by client,35,s2,,
+1792390577,2026-10-19T06:16:17+00:00,tcp_accept,,,,,,,accepted,,36,,,
 1792390577,2026-10-19T06:16:17+00:00,connection_rejected,unified_blocked_01,,,,,,rejected,not authorised,38,,,
+1792390591,2026-10-19T06:16:31+00:00,tcp_accept,,,,,,,accepted,,39,,,
 1792390591,2026-10-19T06:16:31+00:00,connect,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,,,,,connected,,40,s3,,
 1792390591,2026-10-19T06:16:31+00:00,publish_received,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,47,s3,2,0
 1792390591,2026-10-19T06:16:31+00:00,publish_ack,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,,,,,accepted,0,49,s3,2,
 1792390591,2026-10-19T06:16:31+00:00,disconnect,auto-CAEA20F8-62EF-51E7-3A5B-736924E66F33,admin,,,,,disconnected,connection closed by client,51,s3,,
 1792477519,2026-10-20T06:25:19+00:00,broker_start,,,,,,,,,52,,,
+1792477556,2026-10-20T06:25:56+00:00,tcp_accept,,,,,,,accepted,,67,,,
 1792477556,2026-10-20T06:25:56+00:00,connect,migration_test_01,test_sensor,,,,,connected,,68,s4,,
 1792477556,2026-10-20T06:25:56+00:00,publish_received,migration_test_01,test_sensor,home/livingroom/temp,1,0,4,observed,,71,s4,1,0
 1792477556,2026-10-20T06:25:56+00:00,publish_ack,migration_test_01,test_sensor,,,,,accepted,16,72,s4,1,
 1792477556,2026-10-20T06:25:56+00:00,disconnect,migration_test_01,test_sensor,,,,,disconnected,connection closed by client,73,s4,,
 1792478439,2026-10-20T06:40:39+00:00,broker_start,,,,,,,,,74,,,
+1792478447,2026-10-20T06:40:47+00:00,tcp_accept,,,,,,,accepted,,89,,,
 1792478447,2026-10-20T06:40:47+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,90,s5,,
 1792478447,2026-10-20T06:40:47+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,93,s5,1,0
 1792478447,2026-10-20T06:40:47+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,94,s5,1,
@@ -64,26 +70,38 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792478547,2026-10-20T06:42:27+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,136,s5,21,
 1792478552,2026-10-20T06:42:32+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,137,s5,22,0
 1792478552,2026-10-20T06:42:32+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,138,s5,22,
+1792478553,2026-10-20T06:42:33+00:00,tcp_accept,,,,,,,accepted,,139,,,
 1792478553,2026-10-20T06:42:33+00:00,connect,auto-0110908E-303B-060D-EEC8-ED32C2DEA60F,admin,,,,,connected,,140,s6,,
 1792478553,2026-10-20T06:42:33+00:00,publish_received,auto-0110908E-303B-060D-EEC8-ED32C2DEA60F,admin,$CONTROL/dynamic-security/v1,1,0,67,observed,,147,s6,2,0
 1792478553,2026-10-20T06:42:33+00:00,publish_ack,auto-0110908E-303B-060D-EEC8-ED32C2DEA60F,admin,,,,,accepted,0,149,s6,2,
 1792478553,2026-10-20T06:42:33+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,administrative action,151,s5,,
 1792478553,2026-10-20T06:42:33+00:00,disconnect,auto-0110908E-303B-060D-EEC8-ED32C2DEA60F,admin,,,,,disconnected,connection closed by client,152,s6,,
+1792478554,2026-10-20T06:42:34+00:00,tcp_accept,,,,,,,accepted,,153,,,
 1792478554,2026-10-20T06:42:34+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,155,,,
+1792478556,2026-10-20T06:42:36+00:00,tcp_accept,,,,,,,accepted,,156,,,
 1792478556,2026-10-20T06:42:36+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,158,,,
+1792478561,2026-10-20T06:42:41+00:00,tcp_accept,,,,,,,accepted,,159,,,
 1792478561,2026-10-20T06:42:41+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,161,,,
+1792478569,2026-10-20T06:42:49+00:00,tcp_accept,,,,,,,accepted,,162,,,
 1792478569,2026-10-20T06:42:49+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,164,,,
+1792478585,2026-10-20T06:43:05+00:00,tcp_accept,,,,,,,accepted,,165,,,
 1792478585,2026-10-20T06:43:05+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,167,,,
+1792478758,2026-10-20T06:45:58+00:00,tcp_accept,,,,,,,accepted,,168,,,
 1792478758,2026-10-20T06:45:58+00:00,connect,auto-69B9585C-68CF-EC09-09CC-981E781AC83C,admin,,,,,connected,,169,s7,,
 1792478758,2026-10-20T06:45:58+00:00,publish_received,auto-69B9585C-68CF-EC09-09CC-981E781AC83C,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,176,s7,2,0
 1792478758,2026-10-20T06:45:58+00:00,publish_ack,auto-69B9585C-68CF-EC09-09CC-981E781AC83C,admin,,,,,accepted,0,178,s7,2,
 1792478758,2026-10-20T06:45:58+00:00,disconnect,auto-69B9585C-68CF-EC09-09CC-981E781AC83C,admin,,,,,disconnected,connection closed by client,180,s7,,
 1792478765,2026-10-20T06:46:05+00:00,broker_stop,,,,,,,,,181,,,
 1792743792,2026-10-23T08:23:12+00:00,broker_start,,,,,,,,,182,,,
+1792744187,2026-10-23T08:29:47+00:00,tcp_accept,,,,,,,accepted,,197,,,
 1792744187,2026-10-23T08:29:47+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,199,,,
+1792744188,2026-10-23T08:29:48+00:00,tcp_accept,,,,,,,accepted,,200,,,
 1792744188,2026-10-23T08:29:48+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,202,,,
+1792744190,2026-10-23T08:29:50+00:00,tcp_accept,,,,,,,accepted,,203,,,
 1792744190,2026-10-23T08:29:50+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,205,,,
+1792744194,2026-10-23T08:29:54+00:00,tcp_accept,,,,,,,accepted,,206,,,
 1792744194,2026-10-23T08:29:54+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,208,,,
+1792744468,2026-10-23T08:34:28+00:00,tcp_accept,,,,,,,accepted,,209,,,
 1792744468,2026-10-23T08:34:28+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,210,s8,,
 1792744468,2026-10-23T08:34:28+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,213,s8,1,0
 1792744468,2026-10-23T08:34:28+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,214,s8,1,
@@ -106,6 +124,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792744513,2026-10-23T08:35:13+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,231,s8,10,0
 1792744513,2026-10-23T08:35:13+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,232,s8,10,
 1792744516,2026-10-23T08:35:16+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,,234,s8,,
+1792744667,2026-10-23T08:37:47+00:00,tcp_accept,,,,,,,accepted,,235,,,
 1792744667,2026-10-23T08:37:47+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,236,s9,,
 1792744667,2026-10-23T08:37:47+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,239,s9,1,0
 1792744667,2026-10-23T08:37:47+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,240,s9,1,
@@ -124,6 +143,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792744700,2026-10-23T08:38:20+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,,254,s9,,
 1792744864,2026-10-23T08:41:04+00:00,broker_stop,,,,,,,,,255,,,
 1792744920,2026-10-23T08:42:00+00:00,broker_start,,,,,,,,,256,,,
+1792744932,2026-10-23T08:42:12+00:00,tcp_accept,,,,,,,accepted,,271,,,
 1792744932,2026-10-23T08:42:12+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,272,s10,,
 1792744932,2026-10-23T08:42:12+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,275,s10,1,0
 1792744932,2026-10-23T08:42:12+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,276,s10,1,
@@ -134,28 +154,36 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792744947,2026-10-23T08:42:27+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,281,s10,4,0
 1792744947,2026-10-23T08:42:27+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,282,s10,4,
 1792744952,2026-10-23T08:42:32+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,,284,s10,,
+1792745344,2026-10-23T08:49:04+00:00,tcp_accept,,,,,,,accepted,,285,,,
 1792745344,2026-10-23T08:49:04+00:00,connect,auto-0BDC7701-D655-ABDC-0B88-49E6F827FF49,admin,,,,,connected,,286,s11,,
 1792745344,2026-10-23T08:49:04+00:00,publish_received,auto-0BDC7701-D655-ABDC-0B88-49E6F827FF49,admin,$CONTROL/dynamic-security/v1,1,0,91,observed,,293,s11,2,0
 1792745344,2026-10-23T08:49:04+00:00,publish_ack,auto-0BDC7701-D655-ABDC-0B88-49E6F827FF49,admin,,,,,accepted,0,295,s11,2,
 1792745344,2026-10-23T08:49:04+00:00,disconnect,auto-0BDC7701-D655-ABDC-0B88-49E6F827FF49,admin,,,,,disconnected,connection closed by client,297,s11,,
+1792745394,2026-10-23T08:49:54+00:00,tcp_accept,,,,,,,accepted,,298,,,
 1792745394,2026-10-23T08:49:54+00:00,connect,auto-3DEFC4C7-BB05-D72A-2AC6-7F7D071F1734,admin,,,,,connected,,299,s12,,
 1792745394,2026-10-23T08:49:54+00:00,publish_received,auto-3DEFC4C7-BB05-D72A-2AC6-7F7D071F1734,admin,$CONTROL/dynamic-security/v1,1,0,71,observed,,306,s12,2,0
 1792745394,2026-10-23T08:49:54+00:00,publish_ack,auto-3DEFC4C7-BB05-D72A-2AC6-7F7D071F1734,admin,,,,,accepted,0,308,s12,2,
 1792745394,2026-10-23T08:49:54+00:00,disconnect,auto-3DEFC4C7-BB05-D72A-2AC6-7F7D071F1734,admin,,,,,disconnected,connection closed by client,310,s12,,
+1792745733,2026-10-23T08:55:33+00:00,tcp_accept,,,,,,,accepted,,311,,,
 1792745733,2026-10-23T08:55:33+00:00,connect,auto-0BE50B6B-AD36-AE0B-3D25-1D0B0832B42C,admin,,,,,connected,,312,s13,,
 1792745733,2026-10-23T08:55:33+00:00,publish_received,auto-0BE50B6B-AD36-AE0B-3D25-1D0B0832B42C,admin,$CONTROL/dynamic-security/v1,1,0,149,observed,,319,s13,2,0
 1792745733,2026-10-23T08:55:33+00:00,publish_ack,auto-0BE50B6B-AD36-AE0B-3D25-1D0B0832B42C,admin,,,,,accepted,0,321,s13,2,
 1792745733,2026-10-23T08:55:33+00:00,disconnect,auto-0BE50B6B-AD36-AE0B-3D25-1D0B0832B42C,admin,,,,,disconnected,connection closed by client,323,s13,,
+1792745773,2026-10-23T08:56:13+00:00,tcp_accept,,,,,,,accepted,,324,,,
 1792745773,2026-10-23T08:56:13+00:00,connect,auto-3CF5DB90-7FAD-2031-5476-18B8BE7638EF,admin,,,,,connected,,325,s14,,
 1792745773,2026-10-23T08:56:13+00:00,publish_received,auto-3CF5DB90-7FAD-2031-5476-18B8BE7638EF,admin,$CONTROL/dynamic-security/v1,1,0,103,observed,,332,s14,2,0
 1792745773,2026-10-23T08:56:13+00:00,publish_ack,auto-3CF5DB90-7FAD-2031-5476-18B8BE7638EF,admin,,,,,accepted,0,334,s14,2,
 1792745773,2026-10-23T08:56:13+00:00,disconnect,auto-3CF5DB90-7FAD-2031-5476-18B8BE7638EF,admin,,,,,disconnected,connection closed by client,336,s14,,
+1792745866,2026-10-23T08:57:46+00:00,tcp_accept,,,,,,,accepted,,337,,,
 1792745866,2026-10-23T08:57:46+00:00,connection_rejected,humidity_sensor_01,,,,,,rejected,not authorised,339,,,
+1792745895,2026-10-23T08:58:15+00:00,tcp_accept,,,,,,,accepted,,340,,,
 1792745895,2026-10-23T08:58:15+00:00,connection_rejected,humidity_sensor_01,,,,,,rejected,not authorised,342,,,
+1792745979,2026-10-23T08:59:39+00:00,tcp_accept,,,,,,,accepted,,343,,,
 1792745979,2026-10-23T08:59:39+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,344,s15,,
 1792745979,2026-10-23T08:59:39+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,347,s15,1,0
 1792745979,2026-10-23T08:59:39+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,348,s15,1,
 1792745979,2026-10-23T08:59:39+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,connection closed by client,349,s15,,
+1792746277,2026-10-23T09:04:37+00:00,tcp_accept,,,,,,,accepted,,350,,,
 1792746277,2026-10-23T09:04:37+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,351,s16,,
 1792746277,2026-10-23T09:04:37+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,354,s16,1,0
 1792746277,2026-10-23T09:04:37+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,355,s16,1,
@@ -166,6 +194,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746298,2026-10-23T09:04:58+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,360,s16,4,0
 1792746298,2026-10-23T09:04:58+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,361,s16,4,
 1792746299,2026-10-23T09:04:59+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,,363,s16,,
+1792746366,2026-10-23T09:06:06+00:00,tcp_accept,,,,,,,accepted,,364,,,
 1792746366,2026-10-23T09:06:06+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,365,s17,,
 1792746366,2026-10-23T09:06:06+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,368,s17,1,0
 1792746366,2026-10-23T09:06:06+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,369,s17,1,
@@ -173,6 +202,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746373,2026-10-23T09:06:13+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,371,s17,2,
 1792746380,2026-10-23T09:06:20+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,372,s17,3,0
 1792746380,2026-10-23T09:06:20+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,373,s17,3,
+1792746382,2026-10-23T09:06:22+00:00,tcp_accept,,,,,,,accepted,,374,,,
 1792746382,2026-10-23T09:06:22+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,375,s18,,
 1792746382,2026-10-23T09:06:22+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,378,s18,1,0
 1792746382,2026-10-23T09:06:22+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,379,s18,1,
@@ -200,6 +230,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746415,2026-10-23T09:06:55+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,402,s17,8,0
 1792746415,2026-10-23T09:06:55+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,403,s17,8,
 1792746416,2026-10-23T09:06:56+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,,405,s17,,
+1792746641,2026-10-23T09:10:41+00:00,tcp_accept,,,,,,,accepted,,406,,,
 1792746641,2026-10-23T09:10:41+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,407,s19,,
 1792746641,2026-10-23T09:10:41+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,410,s19,1,0
 1792746641,2026-10-23T09:10:41+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,411,s19,1,
@@ -207,6 +238,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746646,2026-10-23T09:10:46+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,413,s19,2,
 1792746651,2026-10-23T09:10:51+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,414,s19,3,0
 1792746651,2026-10-23T09:10:51+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,415,s19,3,
+1792746653,2026-10-23T09:10:53+00:00,tcp_accept,,,,,,,accepted,,416,,,
 1792746653,2026-10-23T09:10:53+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,417,s20,,
 1792746653,2026-10-23T09:10:53+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,420,s20,1,0
 1792746653,2026-10-23T09:10:53+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,421,s20,1,
@@ -232,18 +264,23 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746681,2026-10-23T09:11:21+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,441,s19,9,
 1792746686,2026-10-23T09:11:26+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,442,s19,10,0
 1792746686,2026-10-23T09:11:26+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,443,s19,10,
+1792746687,2026-10-23T09:11:27+00:00,tcp_accept,,,,,,,accepted,,444,,,
 1792746687,2026-10-23T09:11:27+00:00,connect,auto-53AE772D-52F8-E999-9560-36719A6C0F59,admin,,,,,connected,,445,s21,,
 1792746687,2026-10-23T09:11:27+00:00,publish_received,auto-53AE772D-52F8-E999-9560-36719A6C0F59,admin,$CONTROL/dynamic-security/v1,1,0,67,observed,,452,s21,2,0
 1792746687,2026-10-23T09:11:27+00:00,publish_ack,auto-53AE772D-52F8-E999-9560-36719A6C0F59,admin,,,,,accepted,0,454,s21,2,
 1792746687,2026-10-23T09:11:27+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,administrative action,456,s19,,
 1792746687,2026-10-23T09:11:27+00:00,disconnect,auto-53AE772D-52F8-E999-9560-36719A6C0F59,admin,,,,,disconnected,connection closed by client,457,s21,,
+1792746688,2026-10-23T09:11:28+00:00,tcp_accept,,,,,,,accepted,,458,,,
 1792746688,2026-10-23T09:11:28+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,460,,,
 1792746688,2026-10-23T09:11:28+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,461,s20,6,0
 1792746688,2026-10-23T09:11:28+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,462,s20,6,
+1792746690,2026-10-23T09:11:30+00:00,tcp_accept,,,,,,,accepted,,463,,,
 1792746690,2026-10-23T09:11:30+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,465,,,
+1792746694,2026-10-23T09:11:34+00:00,tcp_accept,,,,,,,accepted,,466,,,
 1792746694,2026-10-23T09:11:34+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,468,,,
 1792746695,2026-10-23T09:11:35+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,469,s20,7,0
 1792746695,2026-10-23T09:11:35+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,470,s20,7,
+1792746702,2026-10-23T09:11:42+00:00,tcp_accept,,,,,,,accepted,,471,,,
 1792746702,2026-10-23T09:11:42+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,473,,,
 1792746702,2026-10-23T09:11:42+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,474,s20,8,0
 1792746702,2026-10-23T09:11:42+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,475,s20,8,
@@ -251,6 +288,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746709,2026-10-23T09:11:49+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,477,s20,9,
 1792746716,2026-10-23T09:11:56+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,480,s20,10,0
 1792746716,2026-10-23T09:11:56+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,481,s20,10,
+1792746718,2026-10-23T09:11:58+00:00,tcp_accept,,,,,,,accepted,,482,,,
 1792746718,2026-10-23T09:11:58+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,484,,,
 1792746723,2026-10-23T09:12:03+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,485,s20,11,0
 1792746723,2026-10-23T09:12:03+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,486,s20,11,
@@ -260,9 +298,11 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746737,2026-10-23T09:12:17+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,490,s20,13,
 1792746744,2026-10-23T09:12:24+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,491,s20,14,0
 1792746744,2026-10-23T09:12:24+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,492,s20,14,
+1792746750,2026-10-23T09:12:30+00:00,tcp_accept,,,,,,,accepted,,493,,,
 1792746750,2026-10-23T09:12:30+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,495,,,
 1792746751,2026-10-23T09:12:31+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,496,s20,15,0
 1792746751,2026-10-23T09:12:31+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,497,s20,15,
+1792746757,2026-10-23T09:12:37+00:00,tcp_accept,,,,,,,accepted,,498,,,
 1792746757,2026-10-23T09:12:37+00:00,connect,auto-D34F5554-2D52-2079-EDA4-C634C39F764A,admin,,,,,connected,,499,s22,,
 1792746757,2026-10-23T09:12:37+00:00,publish_received,auto-D34F5554-2D52-2079-EDA4-C634C39F764A,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,506,s22,2,0
 1792746757,2026-10-23T09:12:37+00:00,publish_ack,auto-D34F5554-2D52-2079-EDA4-C634C39F764A,admin,,,,,accepted,0,508,s22,2,
@@ -283,6 +323,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746801,2026-10-23T09:13:21+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,526,s20,22,
 1792746808,2026-10-23T09:13:28+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,527,s20,23,0
 1792746808,2026-10-23T09:13:28+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,528,s20,23,
+1792746814,2026-10-23T09:13:34+00:00,tcp_accept,,,,,,,accepted,,529,,,
 1792746814,2026-10-23T09:13:34+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,530,s23,,
 1792746814,2026-10-23T09:13:34+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,533,s23,11,0
 1792746814,2026-10-23T09:13:34+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,534,s23,11,
@@ -402,11 +443,13 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792746907,2026-10-23T09:15:07+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,654,s23,54,
 1792746909,2026-10-23T09:15:09+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,,656,s20,,
 1792746912,2026-10-23T09:15:12+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,,658,s23,,
+1792747217,2026-10-23T09:20:17+00:00,tcp_accept,,,,,,,accepted,,659,,,
 1792747217,2026-10-23T09:20:17+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,660,s24,,
 1792747217,2026-10-23T09:20:17+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,663,s24,1,0
 1792747217,2026-10-23T09:20:17+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,664,s24,1,
 1792747222,2026-10-23T09:20:22+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,665,s24,2,0
 1792747222,2026-10-23T09:20:22+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,666,s24,2,
+1792747225,2026-10-23T09:20:25+00:00,tcp_accept,,,,,,,accepted,,667,,,
 1792747225,2026-10-23T09:20:25+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,668,s25,,
 1792747225,2026-10-23T09:20:25+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,671,s25,1,0
 1792747225,2026-10-23T09:20:25+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,672,s25,1,
@@ -430,28 +473,35 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792747252,2026-10-23T09:20:52+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,690,s24,8,
 1792747253,2026-10-23T09:20:53+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,691,s25,5,0
 1792747253,2026-10-23T09:20:53+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,692,s25,5,
+1792747254,2026-10-23T09:20:54+00:00,tcp_accept,,,,,,,accepted,,693,,,
 1792747254,2026-10-23T09:20:54+00:00,connect,auto-DA682516-126B-DDA9-846A-08099D378D7A,admin,,,,,connected,,694,s26,,
 1792747254,2026-10-23T09:20:54+00:00,publish_received,auto-DA682516-126B-DDA9-846A-08099D378D7A,admin,$CONTROL/dynamic-security/v1,1,0,67,observed,,701,s26,2,0
 1792747254,2026-10-23T09:20:54+00:00,publish_ack,auto-DA682516-126B-DDA9-846A-08099D378D7A,admin,,,,,accepted,0,703,s26,2,
 1792747254,2026-10-23T09:20:54+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,administrative action,705,s24,,
 1792747254,2026-10-23T09:20:54+00:00,disconnect,auto-DA682516-126B-DDA9-846A-08099D378D7A,admin,,,,,disconnected,connection closed by client,706,s26,,
+1792747255,2026-10-23T09:20:55+00:00,tcp_accept,,,,,,,accepted,,707,,,
 1792747255,2026-10-23T09:20:55+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,709,,,
+1792747257,2026-10-23T09:20:57+00:00,tcp_accept,,,,,,,accepted,,710,,,
 1792747257,2026-10-23T09:20:57+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,712,,,
 1792747260,2026-10-23T09:21:00+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,713,s25,6,0
 1792747260,2026-10-23T09:21:00+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,714,s25,6,
+1792747261,2026-10-23T09:21:01+00:00,tcp_accept,,,,,,,accepted,,715,,,
 1792747261,2026-10-23T09:21:01+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,717,,,
 1792747267,2026-10-23T09:21:07+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,718,s25,7,0
 1792747267,2026-10-23T09:21:07+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,719,s25,7,
+1792747269,2026-10-23T09:21:09+00:00,tcp_accept,,,,,,,accepted,,720,,,
 1792747269,2026-10-23T09:21:09+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,722,,,
 1792747274,2026-10-23T09:21:14+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,723,s25,8,0
 1792747274,2026-10-23T09:21:14+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,724,s25,8,
 1792747281,2026-10-23T09:21:21+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,725,s25,9,0
 1792747281,2026-10-23T09:21:21+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,726,s25,9,
+1792747285,2026-10-23T09:21:25+00:00,tcp_accept,,,,,,,accepted,,729,,,
 1792747285,2026-10-23T09:21:25+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,731,,,
 1792747288,2026-10-23T09:21:28+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,732,s25,10,0
 1792747288,2026-10-23T09:21:28+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,733,s25,10,
 1792747295,2026-10-23T09:21:35+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,734,s25,11,0
 1792747295,2026-10-23T09:21:35+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,735,s25,11,
+1792747301,2026-10-23T09:21:41+00:00,tcp_accept,,,,,,,accepted,,736,,,
 1792747301,2026-10-23T09:21:41+00:00,connect,auto-9DA526FC-E161-AC00-5BE4-4971BC13BE0E,admin,,,,,connected,,737,s27,,
 1792747301,2026-10-23T09:21:41+00:00,publish_received,auto-9DA526FC-E161-AC00-5BE4-4971BC13BE0E,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,744,s27,2,0
 1792747301,2026-10-23T09:21:41+00:00,publish_ack,auto-9DA526FC-E161-AC00-5BE4-4971BC13BE0E,admin,,,,,accepted,0,746,s27,2,
@@ -462,6 +512,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792747309,2026-10-23T09:21:49+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,752,s25,13,
 1792747316,2026-10-23T09:21:56+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,753,s25,14,0
 1792747316,2026-10-23T09:21:56+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,754,s25,14,
+1792747317,2026-10-23T09:21:57+00:00,tcp_accept,,,,,,,accepted,,755,,,
 1792747317,2026-10-23T09:21:57+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,756,s28,,
 1792747317,2026-10-23T09:21:57+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,759,s28,9,0
 1792747317,2026-10-23T09:21:57+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,760,s28,9,
@@ -529,14 +580,17 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792747407,2026-10-23T09:23:27+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,828,s28,27,
 1792747409,2026-10-23T09:23:29+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,,830,s28,,
 1792747411,2026-10-23T09:23:31+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,,832,s25,,
+1792747656,2026-10-23T09:27:36+00:00,tcp_accept,,,,,,,accepted,,833,,,
 1792747656,2026-10-23T09:27:36+00:00,connect,temp_acl_probe,test_sensor,,,,,connected,,834,s29,,
 1792747656,2026-10-23T09:27:36+00:00,publish_denied,temp_acl_probe,test_sensor,home/frontdoor/command,1,0,15,denied,,837,s29,1,0
 1792747656,2026-10-23T09:27:36+00:00,publish_ack,temp_acl_probe,test_sensor,,,,,rejected,135,838,s29,1,
 1792747656,2026-10-23T09:27:36+00:00,disconnect,temp_acl_probe,test_sensor,,,,,disconnected,connection closed by client,839,s29,,
+1792747673,2026-10-23T09:27:53+00:00,tcp_accept,,,,,,,accepted,,840,,,
 1792747673,2026-10-23T09:27:53+00:00,connect,humidity_acl_probe,humidity_sensor,,,,,connected,,841,s30,,
 1792747673,2026-10-23T09:27:53+00:00,publish_denied,humidity_acl_probe,humidity_sensor,home/frontdoor/command,1,0,15,denied,,844,s30,1,0
 1792747673,2026-10-23T09:27:53+00:00,publish_ack,humidity_acl_probe,humidity_sensor,,,,,rejected,135,845,s30,1,
 1792747673,2026-10-23T09:27:53+00:00,disconnect,humidity_acl_probe,humidity_sensor,,,,,disconnected,connection closed by client,846,s30,,
+1792747902,2026-10-23T09:31:42+00:00,tcp_accept,,,,,,,accepted,,847,,,
 1792747902,2026-10-23T09:31:42+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,848,s31,,
 1792747902,2026-10-23T09:31:42+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,851,s31,1,0
 1792747902,2026-10-23T09:31:42+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,852,s31,1,
@@ -544,6 +598,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792747909,2026-10-23T09:31:49+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,854,s31,2,
 1792747916,2026-10-23T09:31:56+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,855,s31,3,0
 1792747916,2026-10-23T09:31:56+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,856,s31,3,
+1792747920,2026-10-23T09:32:00+00:00,tcp_accept,,,,,,,accepted,,857,,,
 1792747920,2026-10-23T09:32:00+00:00,connection_rejected,temp_sensor_01,,,,,,rejected,not authorised,859,,,
 1792747923,2026-10-23T09:32:03+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,860,s31,4,0
 1792747923,2026-10-23T09:32:03+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,861,s31,4,
@@ -555,6 +610,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792747944,2026-10-23T09:32:24+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,867,s31,7,
 1792747951,2026-10-23T09:32:31+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,868,s31,8,0
 1792747951,2026-10-23T09:32:31+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,869,s31,8,
+1792747955,2026-10-23T09:32:35+00:00,tcp_accept,,,,,,,accepted,,870,,,
 1792747955,2026-10-23T09:32:35+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,871,s32,,
 1792747955,2026-10-23T09:32:35+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,874,s32,1,0
 1792747955,2026-10-23T09:32:35+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,875,s32,1,
@@ -812,6 +868,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792748644,2026-10-23T09:44:04+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1152,s31,107,0
 1792748644,2026-10-23T09:44:04+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,1153,s31,107,
 1792748815,2026-10-23T09:46:55+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,1154,s31,,
+1792748816,2026-10-23T09:46:56+00:00,tcp_accept,,,,,,,accepted,,1155,,,
 1792748816,2026-10-23T09:46:56+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,1156,s33,,
 1792748821,2026-10-23T09:47:01+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1159,s33,108,0
 1792748821,2026-10-23T09:47:01+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,1160,s33,108,
@@ -954,22 +1011,27 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792749298,2026-10-23T09:54:58+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,,1312,s33,,
 1792749314,2026-10-23T09:55:14+00:00,broker_stop,,,,,,,,,1313,,,
 1792762081,2026-10-23T13:28:01+00:00,broker_start,,,,,,,,,1314,,,
+1792762202,2026-10-23T13:30:02+00:00,tcp_accept,,,,,,,accepted,,1329,,,
 1792762202,2026-10-23T13:30:02+00:00,connect,auto-0110B665-7572-E9D5-02C5-B0B8C65D424E,admin,,,,,connected,,1330,s34,,
 1792762202,2026-10-23T13:30:02+00:00,publish_received,auto-0110B665-7572-E9D5-02C5-B0B8C65D424E,admin,$CONTROL/dynamic-security/v1,1,0,91,observed,,1337,s34,2,0
 1792762202,2026-10-23T13:30:02+00:00,publish_ack,auto-0110B665-7572-E9D5-02C5-B0B8C65D424E,admin,,,,,accepted,0,1339,s34,2,
 1792762202,2026-10-23T13:30:02+00:00,disconnect,auto-0110B665-7572-E9D5-02C5-B0B8C65D424E,admin,,,,,disconnected,connection closed by client,1341,s34,,
+1792762222,2026-10-23T13:30:22+00:00,tcp_accept,,,,,,,accepted,,1342,,,
 1792762222,2026-10-23T13:30:22+00:00,connect,auto-911E5463-5D64-4028-81B7-292472A4F53B,admin,,,,,connected,,1343,s35,,
 1792762222,2026-10-23T13:30:22+00:00,publish_received,auto-911E5463-5D64-4028-81B7-292472A4F53B,admin,$CONTROL/dynamic-security/v1,1,0,71,observed,,1350,s35,2,0
 1792762222,2026-10-23T13:30:22+00:00,publish_ack,auto-911E5463-5D64-4028-81B7-292472A4F53B,admin,,,,,accepted,0,1352,s35,2,
 1792762222,2026-10-23T13:30:22+00:00,disconnect,auto-911E5463-5D64-4028-81B7-292472A4F53B,admin,,,,,disconnected,connection closed by client,1354,s35,,
+1792762226,2026-10-23T13:30:26+00:00,tcp_accept,,,,,,,accepted,,1355,,,
 1792762226,2026-10-23T13:30:26+00:00,connect,auto-1352D6E5-5EE2-1F85-4E3C-3F9696A005F6,admin,,,,,connected,,1356,s36,,
 1792762226,2026-10-23T13:30:26+00:00,publish_received,auto-1352D6E5-5EE2-1F85-4E3C-3F9696A005F6,admin,$CONTROL/dynamic-security/v1,1,0,149,observed,,1363,s36,2,0
 1792762226,2026-10-23T13:30:26+00:00,publish_ack,auto-1352D6E5-5EE2-1F85-4E3C-3F9696A005F6,admin,,,,,accepted,0,1365,s36,2,
 1792762226,2026-10-23T13:30:26+00:00,disconnect,auto-1352D6E5-5EE2-1F85-4E3C-3F9696A005F6,admin,,,,,disconnected,connection closed by client,1367,s36,,
+1792762230,2026-10-23T13:30:30+00:00,tcp_accept,,,,,,,accepted,,1368,,,
 1792762230,2026-10-23T13:30:30+00:00,connect,auto-EEBCF31D-4B0F-23C0-9372-7A77229B30DA,admin,,,,,connected,,1369,s37,,
 1792762230,2026-10-23T13:30:30+00:00,publish_received,auto-EEBCF31D-4B0F-23C0-9372-7A77229B30DA,admin,$CONTROL/dynamic-security/v1,1,0,103,observed,,1376,s37,2,0
 1792762230,2026-10-23T13:30:30+00:00,publish_ack,auto-EEBCF31D-4B0F-23C0-9372-7A77229B30DA,admin,,,,,accepted,0,1378,s37,2,
 1792762230,2026-10-23T13:30:30+00:00,disconnect,auto-EEBCF31D-4B0F-23C0-9372-7A77229B30DA,admin,,,,,disconnected,connection closed by client,1380,s37,,
+1792762266,2026-10-23T13:31:06+00:00,tcp_accept,,,,,,,accepted,,1381,,,
 1792762266,2026-10-23T13:31:06+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,1382,s38,,
 1792762266,2026-10-23T13:31:06+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1385,s38,1,0
 1792762266,2026-10-23T13:31:06+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,1386,s38,1,
@@ -991,6 +1053,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792762322,2026-10-23T13:32:02+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,1402,s38,9,
 1792762329,2026-10-23T13:32:09+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1405,s38,10,0
 1792762329,2026-10-23T13:32:09+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,1406,s38,10,
+1792762335,2026-10-23T13:32:15+00:00,tcp_accept,,,,,,,accepted,,1407,,,
 1792762335,2026-10-23T13:32:15+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,1408,s39,,
 1792762335,2026-10-23T13:32:15+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,1411,s39,1,0
 1792762335,2026-10-23T13:32:15+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,1412,s39,1,
@@ -1124,17 +1187,21 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792762589,2026-10-23T13:36:29+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1549,s38,47,0
 1792762589,2026-10-23T13:36:29+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,1550,s38,47,
 1792762961,2026-10-23T13:42:41+00:00,broker_start,,,,,,,,,1551,,,
+1792762975,2026-10-23T13:42:55+00:00,tcp_accept,,,,,,,accepted,,1566,,,
 1792762975,2026-10-23T13:42:55+00:00,connect,isolation-20261023T134247Z-611bb109-temp,test_sensor,,,,,connected,,1567,s40,,
+1792762975,2026-10-23T13:42:55+00:00,tcp_accept,,,,,,,accepted,,1570,,,
 1792762975,2026-10-23T13:42:55+00:00,connect,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,,,,,connected,,1571,s41,,
 1792762975,2026-10-23T13:42:55+00:00,publish_received,isolation-20261023T134247Z-611bb109-temp,test_sensor,home/livingroom/temp,1,0,4,observed,,1574,s40,1,0
 1792762975,2026-10-23T13:42:55+00:00,publish_ack,isolation-20261023T134247Z-611bb109-temp,test_sensor,,,,,accepted,16,1575,s40,1,
 1792762975,2026-10-23T13:42:55+00:00,publish_received,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1576,s41,1,0
 1792762975,2026-10-23T13:42:55+00:00,publish_ack,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,,,,,accepted,16,1577,s41,1,
+1792762975,2026-10-23T13:42:55+00:00,tcp_accept,,,,,,,accepted,,1578,,,
 1792762975,2026-10-23T13:42:55+00:00,connect,auto-528491AC-DE2B-E64C-350E-FFE84481CEC7,admin,,,,,connected,,1579,s42,,
 1792762975,2026-10-23T13:42:55+00:00,publish_received,auto-528491AC-DE2B-E64C-350E-FFE84481CEC7,admin,$CONTROL/dynamic-security/v1,1,0,67,observed,,1586,s42,2,0
 1792762975,2026-10-23T13:42:55+00:00,publish_ack,auto-528491AC-DE2B-E64C-350E-FFE84481CEC7,admin,,,,,accepted,0,1588,s42,2,
 1792762975,2026-10-23T13:42:55+00:00,disconnect,isolation-20261023T134247Z-611bb109-temp,test_sensor,,,,,disconnected,administrative action,1590,s40,,
 1792762975,2026-10-23T13:42:55+00:00,disconnect,auto-528491AC-DE2B-E64C-350E-FFE84481CEC7,admin,,,,,disconnected,connection closed by client,1591,s42,,
+1792762975,2026-10-23T13:42:55+00:00,tcp_accept,,,,,,,accepted,,1592,,,
 1792762975,2026-10-23T13:42:55+00:00,connection_rejected,isolation-20261023T134247Z-611bb109-blocked-probe,,,,,,rejected,not authorised,1594,,,
 1792762975,2026-10-23T13:42:55+00:00,publish_received,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1595,s41,2,0
 1792762975,2026-10-23T13:42:55+00:00,publish_ack,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,,,,,accepted,16,1596,s41,2,
@@ -1156,15 +1223,18 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792762983,2026-10-23T13:43:03+00:00,publish_ack,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,,,,,accepted,16,1612,s41,10,
 1792762984,2026-10-23T13:43:04+00:00,publish_received,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1613,s41,11,0
 1792762984,2026-10-23T13:43:04+00:00,publish_ack,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,,,,,accepted,16,1614,s41,11,
+1792762986,2026-10-23T13:43:06+00:00,tcp_accept,,,,,,,accepted,,1615,,,
 1792762986,2026-10-23T13:43:06+00:00,connect,auto-DBD8622B-75C0-2116-7790-B2CB45E88363,admin,,,,,connected,,1616,s43,,
 1792762986,2026-10-23T13:43:06+00:00,publish_received,auto-DBD8622B-75C0-2116-7790-B2CB45E88363,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,1623,s43,2,0
 1792762986,2026-10-23T13:43:06+00:00,publish_ack,auto-DBD8622B-75C0-2116-7790-B2CB45E88363,admin,,,,,accepted,0,1625,s43,2,
 1792762986,2026-10-23T13:43:06+00:00,disconnect,auto-DBD8622B-75C0-2116-7790-B2CB45E88363,admin,,,,,disconnected,connection closed by client,1627,s43,,
+1792762986,2026-10-23T13:43:06+00:00,tcp_accept,,,,,,,accepted,,1628,,,
 1792762986,2026-10-23T13:43:06+00:00,connect,isolation-20261023T134247Z-611bb109-recovered,test_sensor,,,,,connected,,1629,s44,,
 1792762986,2026-10-23T13:43:06+00:00,publish_received,isolation-20261023T134247Z-611bb109-recovered,test_sensor,home/livingroom/temp,1,0,4,observed,,1632,s44,1,0
 1792762986,2026-10-23T13:43:06+00:00,publish_ack,isolation-20261023T134247Z-611bb109-recovered,test_sensor,,,,,accepted,16,1633,s44,1,
 1792762986,2026-10-23T13:43:06+00:00,publish_received,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1634,s41,12,0
 1792762986,2026-10-23T13:43:06+00:00,publish_ack,isolation-20261023T134247Z-611bb109-humidity,humidity_sensor,,,,,accepted,16,1635,s41,12,
+1792762986,2026-10-23T13:43:06+00:00,tcp_accept,,,,,,,accepted,,1636,,,
 1792762986,2026-10-23T13:43:06+00:00,connect,auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4,admin,,,,,connected,,1637,s45,,
 1792762986,2026-10-23T13:43:06+00:00,publish_received,auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,1644,s45,2,0
 1792762986,2026-10-23T13:43:06+00:00,publish_ack,auto-2C4F3812-3CA0-0BBA-411E-FC7ED629AFC4,admin,,,,,accepted,0,1646,s45,2,
@@ -1173,6 +1243,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1792762986,2026-10-23T13:43:06+00:00,disconnect,isolation-20261023T134247Z-611bb109-recovered,test_sensor,,,,,disconnected,,1652,s44,,
 1792763422,2026-10-23T13:50:22+00:00,broker_stop,,,,,,,,,1653,,,
 1793622123,2026-11-02T12:22:03+00:00,broker_start,,,,,,,,,1654,,,
+1793622480,2026-11-02T12:28:00+00:00,tcp_accept,,,,,,,accepted,,1669,,,
 1793622480,2026-11-02T12:28:00+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,1670,s46,,
 1793622480,2026-11-02T12:28:00+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,1673,s46,1,0
 1793622480,2026-11-02T12:28:00+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,1674,s46,1,
@@ -1194,6 +1265,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793622520,2026-11-02T12:28:40+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,1690,s46,9,
 1793622525,2026-11-02T12:28:45+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,1691,s46,10,0
 1793622525,2026-11-02T12:28:45+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,1692,s46,10,
+1793622526,2026-11-02T12:28:46+00:00,tcp_accept,,,,,,,accepted,,1693,,,
 1793622526,2026-11-02T12:28:46+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,1694,s47,,
 1793622526,2026-11-02T12:28:46+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,1697,s47,1,0
 1793622526,2026-11-02T12:28:46+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,1698,s47,1,
@@ -35067,9 +35139,11 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793671924,2026-11-03T02:12:04+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,38842,s47,7057,
 1793672373,2026-11-03T02:19:33+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,38843,s46,,
 1793672373,2026-11-03T02:19:33+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,38844,s47,,
+1793672376,2026-11-03T02:19:36+00:00,tcp_accept,,,,,,,accepted,,38845,,,
 1793672376,2026-11-03T02:19:36+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,38846,s48,,
 1793672376,2026-11-03T02:19:36+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,38849,s48,9889,1
 1793672376,2026-11-03T02:19:36+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,38850,s48,9889,
+1793672376,2026-11-03T02:19:36+00:00,tcp_accept,,,,,,,accepted,,38851,,,
 1793672376,2026-11-03T02:19:36+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,38852,s49,,
 1793672376,2026-11-03T02:19:36+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,38855,s49,7058,1
 1793672376,2026-11-03T02:19:36+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,38856,s49,7058,
@@ -35077,9 +35151,11 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793672379,2026-11-03T02:19:39+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,38858,s48,9890,
 1793673128,2026-11-03T02:32:08+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,38859,s49,,
 1793673128,2026-11-03T02:32:08+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,38860,s48,,
+1793673129,2026-11-03T02:32:09+00:00,tcp_accept,,,,,,,accepted,,38861,,,
 1793673129,2026-11-03T02:32:09+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,38862,s50,,
 1793673130,2026-11-03T02:32:10+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,38865,s50,7059,1
 1793673130,2026-11-03T02:32:10+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,38866,s50,7059,
+1793673130,2026-11-03T02:32:10+00:00,tcp_accept,,,,,,,accepted,,38867,,,
 1793673130,2026-11-03T02:32:10+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,38868,s51,,
 1793673130,2026-11-03T02:32:10+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,38871,s51,9891,1
 1793673130,2026-11-03T02:32:10+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,38872,s51,9891,
@@ -39235,7 +39311,9 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793679227,2026-11-03T04:13:47+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,43424,s51,11101,
 1793680138,2026-11-03T04:28:58+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,43425,s50,,
 1793680138,2026-11-03T04:28:58+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,43426,s51,,
+1793680139,2026-11-03T04:28:59+00:00,tcp_accept,,,,,,,accepted,,43427,,,
 1793680139,2026-11-03T04:28:59+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,43428,s52,,
+1793680140,2026-11-03T04:29:00+00:00,tcp_accept,,,,,,,accepted,,43431,,,
 1793680140,2026-11-03T04:29:00+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,43432,s52,11102,1
 1793680140,2026-11-03T04:29:00+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,43433,s52,11102,
 1793680140,2026-11-03T04:29:00+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,43434,s53,,
@@ -39249,7 +39327,9 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793680148,2026-11-03T04:29:08+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,43444,s52,11104,
 1793684209,2026-11-03T05:36:49+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,43445,s53,,
 1793684209,2026-11-03T05:36:49+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,43446,s52,,
+1793684210,2026-11-03T05:36:50+00:00,tcp_accept,,,,,,,accepted,,43447,,,
 1793684210,2026-11-03T05:36:50+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,43448,s54,,
+1793684210,2026-11-03T05:36:50+00:00,tcp_accept,,,,,,,accepted,,43451,,,
 1793684210,2026-11-03T05:36:50+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,43452,s55,,
 1793684210,2026-11-03T05:36:50+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,43455,s55,7927,0
 1793684210,2026-11-03T05:36:50+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,43456,s55,7927,
@@ -45295,9 +45375,11 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793693017,2026-11-03T08:03:37+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,50078,s54,12866,
 1793693407,2026-11-03T08:10:07+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,50079,s55,,
 1793693407,2026-11-03T08:10:07+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,50080,s54,,
+1793693409,2026-11-03T08:10:09+00:00,tcp_accept,,,,,,,accepted,,50081,,,
 1793693409,2026-11-03T08:10:09+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,50082,s56,,
 1793693409,2026-11-03T08:10:09+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,50085,s56,9186,1
 1793693409,2026-11-03T08:10:09+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,50086,s56,9186,
+1793693409,2026-11-03T08:10:09+00:00,tcp_accept,,,,,,,accepted,,50087,,,
 1793693409,2026-11-03T08:10:09+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,50088,s57,,
 1793693409,2026-11-03T08:10:09+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,50091,s57,12867,1
 1793693409,2026-11-03T08:10:09+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,50092,s57,12867,
@@ -60127,9 +60209,11 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793715104,2026-11-03T14:11:44+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,66352,s57,17190,
 1793715534,2026-11-03T14:18:54+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,66353,s56,,
 1793715534,2026-11-03T14:18:54+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,66354,s57,,
+1793715535,2026-11-03T14:18:55+00:00,tcp_accept,,,,,,,accepted,,66355,,,
 1793715535,2026-11-03T14:18:55+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,66356,s58,,
 1793715535,2026-11-03T14:18:55+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,66359,s58,12276,0
 1793715535,2026-11-03T14:18:55+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,66360,s58,12276,
+1793715535,2026-11-03T14:18:55+00:00,tcp_accept,,,,,,,accepted,,66361,,,
 1793715535,2026-11-03T14:18:55+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,66362,s59,,
 1793715535,2026-11-03T14:18:55+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,66365,s59,17191,0
 1793715535,2026-11-03T14:18:55+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,66366,s59,17191,
@@ -64413,7 +64497,9 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793721778,2026-11-03T16:02:58+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,71056,s59,18439,
 1793721960,2026-11-03T16:06:00+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,71059,s58,,
 1793721960,2026-11-03T16:06:00+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,71060,s59,,
+1793721962,2026-11-03T16:06:02+00:00,tcp_accept,,,,,,,accepted,,71061,,,
 1793721962,2026-11-03T16:06:02+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,71062,s60,,
+1793721962,2026-11-03T16:06:02+00:00,tcp_accept,,,,,,,accepted,,71065,,,
 1793721962,2026-11-03T16:06:02+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,71066,s61,,
 1793721963,2026-11-03T16:06:03+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,71069,s60,18440,1
 1793721963,2026-11-03T16:06:03+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,71070,s60,18440,
@@ -72297,7 +72383,9 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793733454,2026-11-03T19:17:34+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,79708,s61,14809,
 1793735938,2026-11-03T19:58:58+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,79709,s60,,
 1793735938,2026-11-03T19:58:58+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,79710,s61,,
+1793735940,2026-11-03T19:59:00+00:00,tcp_accept,,,,,,,accepted,,79711,,,
 1793735940,2026-11-03T19:59:00+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,79712,s62,,
+1793735940,2026-11-03T19:59:00+00:00,tcp_accept,,,,,,,accepted,,79715,,,
 1793735940,2026-11-03T19:59:00+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,79716,s63,,
 1793735940,2026-11-03T19:59:00+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,79719,s62,20738,0
 1793735940,2026-11-03T19:59:00+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,79720,s62,20738,
@@ -73413,6 +73501,8 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793737556,2026-11-03T20:25:56+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,80934,s63,15041,
 1793766873,2026-11-04T04:34:33+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,80935,s62,,
 1793766873,2026-11-04T04:34:33+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,80936,s63,,
+1793766875,2026-11-04T04:34:35+00:00,tcp_accept,,,,,,,accepted,,80937,,,
+1793766875,2026-11-04T04:34:35+00:00,tcp_accept,,,,,,,accepted,,80938,,,
 1793766875,2026-11-04T04:34:35+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,80939,s64,,
 1793766875,2026-11-04T04:34:35+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,80942,s65,,
 1793766875,2026-11-04T04:34:35+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,80945,s64,21062,1
@@ -76827,6 +76917,8 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793771858,2026-11-04T05:57:38+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,84682,s64,22056,
 1793775751,2026-11-04T07:02:31+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,84683,s65,,
 1793775751,2026-11-04T07:02:31+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,84684,s64,,
+1793775752,2026-11-04T07:02:32+00:00,tcp_accept,,,,,,,accepted,,84685,,,
+1793775752,2026-11-04T07:02:32+00:00,tcp_accept,,,,,,,accepted,,84686,,,
 1793775752,2026-11-04T07:02:32+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,84687,s66,,
 1793775752,2026-11-04T07:02:32+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,84690,s67,,
 1793775753,2026-11-04T07:02:33+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,84693,s66,22057,1
@@ -94369,9 +94461,11 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793801325,2026-11-04T14:08:45+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,103926,s66,27171,
 1793801864,2026-11-04T14:17:44+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,103927,s67,,
 1793801864,2026-11-04T14:17:44+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,103928,s66,,
+1793801866,2026-11-04T14:17:46+00:00,tcp_accept,,,,,,,accepted,,103929,,,
 1793801866,2026-11-04T14:17:46+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,103930,s68,,
 1793801866,2026-11-04T14:17:46+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,103933,s68,19406,1
 1793801866,2026-11-04T14:17:46+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,103934,s68,19406,
+1793801866,2026-11-04T14:17:46+00:00,tcp_accept,,,,,,,accepted,,103935,,,
 1793801866,2026-11-04T14:17:46+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,103936,s69,,
 1793801866,2026-11-04T14:17:46+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,103939,s69,27172,1
 1793801866,2026-11-04T14:17:46+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,103940,s69,27172,
@@ -98381,9 +98475,11 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793807707,2026-11-04T15:55:07+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,108330,s69,28340,
 1793807916,2026-11-04T15:58:36+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,108331,s68,,
 1793807916,2026-11-04T15:58:36+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,108332,s69,,
+1793807918,2026-11-04T15:58:38+00:00,tcp_accept,,,,,,,accepted,,108333,,,
 1793807918,2026-11-04T15:58:38+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,108334,s70,,
 1793807918,2026-11-04T15:58:38+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,108337,s70,20241,1
 1793807918,2026-11-04T15:58:38+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,108338,s70,20241,
+1793807918,2026-11-04T15:58:38+00:00,tcp_accept,,,,,,,accepted,,108339,,,
 1793807918,2026-11-04T15:58:38+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,108340,s71,,
 1793807918,2026-11-04T15:58:38+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,108343,s71,28341,1
 1793807918,2026-11-04T15:58:38+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,108344,s71,28341,
@@ -110355,7 +110451,9 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793825371,2026-11-04T20:49:31+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,121464,s71,31831,
 1793835065,2026-11-04T23:31:05+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,121465,s70,,
 1793835065,2026-11-04T23:31:05+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,121466,s71,,
+1793835067,2026-11-04T23:31:07+00:00,tcp_accept,,,,,,,accepted,,121467,,,
 1793835067,2026-11-04T23:31:07+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,121468,s72,,
+1793835068,2026-11-04T23:31:08+00:00,tcp_accept,,,,,,,accepted,,121471,,,
 1793835068,2026-11-04T23:31:08+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,121472,s72,22735,1
 1793835068,2026-11-04T23:31:08+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,121473,s72,22735,
 1793835068,2026-11-04T23:31:08+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,121474,s73,,
@@ -110367,7 +110465,9 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793835072,2026-11-04T23:31:12+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,121482,s72,22736,
 1793841406,2026-11-05T01:16:46+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,121483,s73,,
 1793841406,2026-11-05T01:16:46+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,exceeded timeout,121484,s72,,
+1793841408,2026-11-05T01:16:48+00:00,tcp_accept,,,,,,,accepted,,121485,,,
 1793841408,2026-11-05T01:16:48+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,121486,s74,,
+1793841408,2026-11-05T01:16:48+00:00,tcp_accept,,,,,,,accepted,,121489,,,
 1793841408,2026-11-05T01:16:48+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,121490,s74,31834,1
 1793841408,2026-11-05T01:16:48+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,121491,s74,31834,
 1793841408,2026-11-05T01:16:48+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,121492,s75,,
@@ -110392,6 +110492,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793841435,2026-11-05T01:17:15+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,121513,s75,22741,0
 1793841435,2026-11-05T01:17:15+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,121514,s75,22741,
 1793860078,2026-11-05T06:27:58+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,exceeded timeout,121517,s74,,
+1793860079,2026-11-05T06:27:59+00:00,tcp_accept,,,,,,,accepted,,121518,,,
 1793860079,2026-11-05T06:27:59+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,121519,s76,,
 1793860079,2026-11-05T06:27:59+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,121522,s76,31840,0
 1793860079,2026-11-05T06:27:59+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,121523,s76,31840,
@@ -113113,6 +113214,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793864041,2026-11-05T07:34:01+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,124499,s76,32632,
 1793864044,2026-11-05T07:34:04+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,,124503,s76,,
 1793864046,2026-11-05T07:34:06+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,,124505,s75,,
+1793872138,2026-11-05T09:48:58+00:00,tcp_accept,,,,,,,accepted,,124506,,,
 1793872138,2026-11-05T09:48:58+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,124507,s77,,
 1793872138,2026-11-05T09:48:58+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,124510,s77,1,0
 1793872138,2026-11-05T09:48:58+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,124511,s77,1,
@@ -113154,6 +113256,7 @@ timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_s
 1793872264,2026-11-05T09:51:04+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,124551,s77,19,
 1793872271,2026-11-05T09:51:11+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,124552,s77,20,0
 1793872271,2026-11-05T09:51:11+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,124553,s77,20,
+1793872276,2026-11-05T09:51:16+00:00,tcp_accept,,,,,,,accepted,,124554,,,
 1793872276,2026-11-05T09:51:16+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,124555,s78,,
 1793872276,2026-11-05T09:51:16+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,124558,s78,1,0
 1793872276,2026-11-05T09:51:16+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,124559,s78,1,
