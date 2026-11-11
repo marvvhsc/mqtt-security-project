@@ -1,0 +1,14 @@
+{
+  "devices": [
+    {
+      "username": "test_sensor",
+      "client_id": "temp_sensor_01",
+      "allow_publish": ["home/livingroom/temp"]
+    },
+    {
+      "username": "humidity_sensor",
+      "client_id": "humidity_sensor_01",
+      "allow_publish": ["home/livingroom/humidity"]
+    }
+  ]
+}

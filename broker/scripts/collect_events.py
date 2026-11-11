@@ -21,6 +21,7 @@ FIELDS = ["timestamp", "timestamp_utc", "event_type", "client_id", "username",
           "topic", "qos", "retain", "payload_size", "outcome", "reason",
           "source_line", "session_id", "message_id", "dup"]
 PREFIX = re.compile(r"^(\d+(?:\.\d+)?):\s+(.*)$")
+TCP_ACCEPT = re.compile(r"New connection from \S+ on port \d+\.$")
 CONNECTED = re.compile(r"New client connected from .* as (\S+) \((.*)\)\.$")
 PUBLISH = re.compile(
     r"(Received|Denied) PUBLISH from (\S+) \(d(\d+), q(\d+), r(\d+), m(\d+), "
@@ -43,6 +44,10 @@ class Parser:
         row.update(timestamp=timestamp,
                    timestamp_utc=datetime.fromtimestamp(float(timestamp), timezone.utc).isoformat(),
                    source_line=line_number)
+
+        if TCP_ACCEPT.fullmatch(message):
+            row.update(event_type="tcp_accept", outcome="accepted")
+            return row
 
         match = CONNECTED.fullmatch(message)
         if match:
