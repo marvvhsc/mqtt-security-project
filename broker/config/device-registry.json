@@ -9,6 +9,16 @@
       "username": "humidity_sensor",
       "client_id": "humidity_sensor_01",
       "allow_publish": ["home/livingroom/humidity"]
+    },
+    {
+      "username": "motion_sensor",
+      "client_id": "motion_sensor_01",
+      "allow_publish": ["home/hallway/motion"]
+    },
+    {
+      "username": "smart_plug",
+      "client_id": "smart_plug_01",
+      "allow_publish": ["home/livingroom/plug/state"]
     }
   ]
 }
