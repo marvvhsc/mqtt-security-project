@@ -3,16 +3,28 @@
     "humidity_sensor": [
       "home/livingroom/humidity"
     ],
+    "motion_sensor": [
+      "home/hallway/motion"
+    ],
+    "smart_plug": [
+      "home/livingroom/plug/state"
+    ],
     "test_sensor": [
       "home/livingroom/temp"
     ]
   },
   "known_client_ids": [
+    "auto-3C1DF5A8-64F3-DB24-DD30-48C9EFC96D5B",
+    "auto-7534C1BD-145B-667B-1965-DAF356697ECA",
+    "auto-A8A74A05-BB27-A955-6948-1DEE7B46059C",
+    "auto-ED2BB014-1D1E-85AB-D30A-BFE9A2A2DCE8",
     "humidity_sensor_01",
+    "motion_sensor_01",
+    "normal_controller_01",
+    "smart_plug_01",
     "temp_sensor_01"
   ],
-  "normal_run_id": "normal-20261102T122928Z",
-  "evaluation_run_id": "20261105T095112Z-377d881a",
+  "normal_run_id": "normal-20261112T173152368Z",
   "window_seconds": 5,
   "normal_split_percentages": {
     "train": 70,
@@ -21,26 +33,158 @@
   },
   "normal_partitions": {
     "train": {
-      "first_window_utc": "2026-11-02T12:29:35+00:00",
-      "end_utc": "2026-11-04T08:08:05+00:00",
-      "window_count": 22815
+      "first_window_utc": "2026-11-12T17:32:20+00:00",
+      "end_utc": "2026-11-13T02:32:55+00:00",
+      "window_count": 6274
     },
     "validation": {
-      "first_window_utc": "2026-11-04T08:08:05+00:00",
-      "end_utc": "2026-11-04T15:04:35+00:00",
-      "window_count": 4889
+      "first_window_utc": "2026-11-13T02:32:55+00:00",
+      "end_utc": "2026-11-13T05:40:15+00:00",
+      "window_count": 1345
     },
     "test": {
-      "first_window_utc": "2026-11-04T15:04:35+00:00",
-      "end_utc": "2026-11-05T07:33:40+00:00",
-      "window_count": 4889
+      "first_window_utc": "2026-11-13T05:40:15+00:00",
+      "end_utc": "2026-11-13T07:32:20+00:00",
+      "window_count": 1345
     }
   },
-  "normal_capture_status_available": false,
+  "normal_capture_status_available": true,
   "normal_source_sha256": {
-    "metadata.json": "91a9baeb7a83adb0232d5375967141c9860075a7aaff775f7dc9db45e1311f07",
-    "events.csv": "7efe7b1f8e06f0739db29839be743fb02decffda9318633ff51b328ea0b97f7f",
-    "window-features/features.csv": "6878f491bf1b9ec364b0b9e15ce736921c62f499d98048c702565395008c78ca",
-    "window-features/broker-features.csv": "afe71d78414d06aff099d317c4773369b19ca44bcb3c48ee78209354eeed2acb"
-  }
+    "metadata.json": "80c5784117292024697f82a8eb0602cf166284b107fe223edca6c6d09765ff44",
+    "events.csv": "8cbddd5fb53ab2388b26842e00fc6ff0f7e0930435dbcf3b0f73bb9ad483c417",
+    "window-features/features.csv": "94c8cf7b1b2cb241648cc64a765430c48980f53c68cdfdd51ce3dbd479d88a0a",
+    "window-features/broker-features.csv": "bf16e5e454b8de20f0f04087a638d0b6ac31532c2cf1d6d1122930eaeaa2bae6"
+  },
+  "evaluation_runs": [
+    {
+      "run_id": "20261113T082226Z-3dd45e4f",
+      "scenario_type": "forbidden_topic",
+      "source": "attack/forbidden-topic",
+      "window_count": 35,
+      "label_counts": {
+        "normal": 22,
+        "boundary": 2,
+        "abnormal": 11
+      },
+      "attack_duration_seconds": 60.0,
+      "attack_rate_per_second": 1.0
+    },
+    {
+      "run_id": "20261113T083325Z-9ec97125",
+      "scenario_type": "elevated_rate",
+      "source": "attack/publish-rate",
+      "window_count": 35,
+      "label_counts": {
+        "normal": 22,
+        "boundary": 2,
+        "abnormal": 11
+      },
+      "attack_duration_seconds": 60.0,
+      "attack_rate_per_second": 2.0
+    },
+    {
+      "run_id": "20261113T085753Z-c6246c39",
+      "scenario_type": "forbidden_topic",
+      "source": "attack/forbidden-topic-02",
+      "window_count": 20,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 8
+      },
+      "attack_duration_seconds": 45.0,
+      "attack_rate_per_second": 0.4
+    },
+    {
+      "run_id": "20261113T085748Z-23ce83fd",
+      "scenario_type": "forbidden_topic",
+      "source": "attack/forbidden-topic-03",
+      "window_count": 22,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 10
+      },
+      "attack_duration_seconds": 55.0,
+      "attack_rate_per_second": 0.6
+    },
+    {
+      "run_id": "20261113T085758Z-e21b8986",
+      "scenario_type": "forbidden_topic",
+      "source": "attack/forbidden-topic-04",
+      "window_count": 24,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 12
+      },
+      "attack_duration_seconds": 65.0,
+      "attack_rate_per_second": 1.4
+    },
+    {
+      "run_id": "20261113T085756Z-abdc68b5",
+      "scenario_type": "forbidden_topic",
+      "source": "attack/forbidden-topic-05",
+      "window_count": 26,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 14
+      },
+      "attack_duration_seconds": 75.0,
+      "attack_rate_per_second": 2.0
+    },
+    {
+      "run_id": "20261113T085751Z-d9ece20d",
+      "scenario_type": "elevated_rate",
+      "source": "attack/publish-rate-02",
+      "window_count": 20,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 8
+      },
+      "attack_duration_seconds": 45.0,
+      "attack_rate_per_second": 0.6
+    },
+    {
+      "run_id": "20261113T085752Z-01d4105b",
+      "scenario_type": "elevated_rate",
+      "source": "attack/publish-rate-03",
+      "window_count": 22,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 10
+      },
+      "attack_duration_seconds": 55.0,
+      "attack_rate_per_second": 1.2
+    },
+    {
+      "run_id": "20261113T085755Z-58684126",
+      "scenario_type": "elevated_rate",
+      "source": "attack/publish-rate-04",
+      "window_count": 24,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 12
+      },
+      "attack_duration_seconds": 65.0,
+      "attack_rate_per_second": 2.5
+    },
+    {
+      "run_id": "20261113T085759Z-ba532262",
+      "scenario_type": "elevated_rate",
+      "source": "attack/publish-rate-05",
+      "window_count": 26,
+      "label_counts": {
+        "normal": 10,
+        "boundary": 2,
+        "abnormal": 14
+      },
+      "attack_duration_seconds": 75.0,
+      "attack_rate_per_second": 4.0
+    }
+  ]
 }

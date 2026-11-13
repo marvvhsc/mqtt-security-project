@@ -1,0 +1,238 @@
+timestamp,timestamp_utc,event_type,client_id,username,topic,qos,retain,payload_size,outcome,reason,source_line,session_id,message_id,dup
+1794560246,2026-11-13T08:57:26+00:00,broker_start,,,,,,,,,1,,,
+1794560246,2026-11-13T08:57:26+00:00,tcp_accept,,,,,,,accepted,,16,,,
+1794560246,2026-11-13T08:57:26+00:00,connect,auto-AB474441-1D4A-4E1A-19DE-6CC976AD290B,admin,,,,,connected,,17,s1,,
+1794560246,2026-11-13T08:57:26+00:00,publish_received,auto-AB474441-1D4A-4E1A-19DE-6CC976AD290B,admin,$CONTROL/dynamic-security/v1,1,0,103,observed,,24,s1,2,0
+1794560246,2026-11-13T08:57:26+00:00,publish_ack,auto-AB474441-1D4A-4E1A-19DE-6CC976AD290B,admin,,,,,accepted,0,26,s1,2,
+1794560246,2026-11-13T08:57:26+00:00,disconnect,auto-AB474441-1D4A-4E1A-19DE-6CC976AD290B,admin,,,,,disconnected,connection closed by client,28,s1,,
+1794560246,2026-11-13T08:57:26+00:00,tcp_accept,,,,,,,accepted,,29,,,
+1794560246,2026-11-13T08:57:26+00:00,connect,auto-9266C5C6-005D-44F5-374E-AFAA79D4B95D,admin,,,,,connected,,30,s2,,
+1794560246,2026-11-13T08:57:26+00:00,publish_received,auto-9266C5C6-005D-44F5-374E-AFAA79D4B95D,admin,$CONTROL/dynamic-security/v1,1,0,95,observed,,37,s2,2,0
+1794560246,2026-11-13T08:57:26+00:00,publish_ack,auto-9266C5C6-005D-44F5-374E-AFAA79D4B95D,admin,,,,,accepted,0,39,s2,2,
+1794560246,2026-11-13T08:57:26+00:00,disconnect,auto-9266C5C6-005D-44F5-374E-AFAA79D4B95D,admin,,,,,disconnected,connection closed by client,41,s2,,
+1794560246,2026-11-13T08:57:26+00:00,tcp_accept,,,,,,,accepted,,42,,,
+1794560246,2026-11-13T08:57:26+00:00,connect,auto-E36236BB-D99E-E281-7957-53749764E337,admin,,,,,connected,,43,s3,,
+1794560246,2026-11-13T08:57:26+00:00,publish_received,auto-E36236BB-D99E-E281-7957-53749764E337,admin,$CONTROL/dynamic-security/v1,1,0,64,observed,,50,s3,2,0
+1794560246,2026-11-13T08:57:26+00:00,publish_ack,auto-E36236BB-D99E-E281-7957-53749764E337,admin,,,,,accepted,0,52,s3,2,
+1794560246,2026-11-13T08:57:26+00:00,disconnect,auto-E36236BB-D99E-E281-7957-53749764E337,admin,,,,,disconnected,connection closed by client,54,s3,,
+1794560246,2026-11-13T08:57:26+00:00,tcp_accept,,,,,,,accepted,,55,,,
+1794560246,2026-11-13T08:57:26+00:00,connect,auto-3F2572EF-61A5-18CF-89C0-D9BBD6367179,admin,,,,,connected,,56,s4,,
+1794560246,2026-11-13T08:57:26+00:00,publish_received,auto-3F2572EF-61A5-18CF-89C0-D9BBD6367179,admin,$CONTROL/dynamic-security/v1,1,0,138,observed,,63,s4,2,0
+1794560246,2026-11-13T08:57:26+00:00,publish_ack,auto-3F2572EF-61A5-18CF-89C0-D9BBD6367179,admin,,,,,accepted,0,65,s4,2,
+1794560246,2026-11-13T08:57:26+00:00,disconnect,auto-3F2572EF-61A5-18CF-89C0-D9BBD6367179,admin,,,,,disconnected,connection closed by client,67,s4,,
+1794560247,2026-11-13T08:57:27+00:00,tcp_accept,,,,,,,accepted,,68,,,
+1794560247,2026-11-13T08:57:27+00:00,connect,auto-AF84C446-CF0E-44BB-282C-DE3C62BE849F,admin,,,,,connected,,69,s5,,
+1794560247,2026-11-13T08:57:27+00:00,publish_received,auto-AF84C446-CF0E-44BB-282C-DE3C62BE849F,admin,$CONTROL/dynamic-security/v1,1,0,140,observed,,76,s5,2,0
+1794560247,2026-11-13T08:57:27+00:00,publish_ack,auto-AF84C446-CF0E-44BB-282C-DE3C62BE849F,admin,,,,,accepted,0,78,s5,2,
+1794560247,2026-11-13T08:57:27+00:00,disconnect,auto-AF84C446-CF0E-44BB-282C-DE3C62BE849F,admin,,,,,disconnected,connection closed by client,80,s5,,
+1794560247,2026-11-13T08:57:27+00:00,tcp_accept,,,,,,,accepted,,81,,,
+1794560247,2026-11-13T08:57:27+00:00,connect,auto-44288D92-18E9-341D-7FD4-781BF0806E97,admin,,,,,connected,,82,s6,,
+1794560247,2026-11-13T08:57:27+00:00,publish_received,auto-44288D92-18E9-341D-7FD4-781BF0806E97,admin,$CONTROL/dynamic-security/v1,1,0,92,observed,,89,s6,2,0
+1794560247,2026-11-13T08:57:27+00:00,publish_ack,auto-44288D92-18E9-341D-7FD4-781BF0806E97,admin,,,,,accepted,0,91,s6,2,
+1794560247,2026-11-13T08:57:27+00:00,disconnect,auto-44288D92-18E9-341D-7FD4-781BF0806E97,admin,,,,,disconnected,connection closed by client,93,s6,,
+1794560247,2026-11-13T08:57:27+00:00,tcp_accept,,,,,,,accepted,,94,,,
+1794560247,2026-11-13T08:57:27+00:00,connect,auto-7AB21E4D-0C84-CDBB-0A33-4E9AAA4062E6,admin,,,,,connected,,95,s7,,
+1794560247,2026-11-13T08:57:27+00:00,publish_received,auto-7AB21E4D-0C84-CDBB-0A33-4E9AAA4062E6,admin,$CONTROL/dynamic-security/v1,1,0,68,observed,,102,s7,2,0
+1794560247,2026-11-13T08:57:27+00:00,publish_ack,auto-7AB21E4D-0C84-CDBB-0A33-4E9AAA4062E6,admin,,,,,accepted,0,104,s7,2,
+1794560247,2026-11-13T08:57:27+00:00,disconnect,auto-7AB21E4D-0C84-CDBB-0A33-4E9AAA4062E6,admin,,,,,disconnected,connection closed by client,106,s7,,
+1794560247,2026-11-13T08:57:27+00:00,tcp_accept,,,,,,,accepted,,107,,,
+1794560247,2026-11-13T08:57:27+00:00,connect,auto-F4406E8D-F320-77D5-8373-4C182CCFA212,admin,,,,,connected,,108,s8,,
+1794560247,2026-11-13T08:57:27+00:00,publish_received,auto-F4406E8D-F320-77D5-8373-4C182CCFA212,admin,$CONTROL/dynamic-security/v1,1,0,146,observed,,115,s8,2,0
+1794560247,2026-11-13T08:57:27+00:00,publish_ack,auto-F4406E8D-F320-77D5-8373-4C182CCFA212,admin,,,,,accepted,0,117,s8,2,
+1794560247,2026-11-13T08:57:27+00:00,disconnect,auto-F4406E8D-F320-77D5-8373-4C182CCFA212,admin,,,,,disconnected,connection closed by client,119,s8,,
+1794560247,2026-11-13T08:57:27+00:00,tcp_accept,,,,,,,accepted,,120,,,
+1794560247,2026-11-13T08:57:27+00:00,connect,auto-F0876745-8FB2-A19F-411A-3D6BFCA6F0E5,admin,,,,,connected,,121,s9,,
+1794560247,2026-11-13T08:57:27+00:00,publish_received,auto-F0876745-8FB2-A19F-411A-3D6BFCA6F0E5,admin,$CONTROL/dynamic-security/v1,1,0,148,observed,,128,s9,2,0
+1794560247,2026-11-13T08:57:27+00:00,publish_ack,auto-F0876745-8FB2-A19F-411A-3D6BFCA6F0E5,admin,,,,,accepted,0,130,s9,2,
+1794560247,2026-11-13T08:57:27+00:00,disconnect,auto-F0876745-8FB2-A19F-411A-3D6BFCA6F0E5,admin,,,,,disconnected,connection closed by client,132,s9,,
+1794560247,2026-11-13T08:57:27+00:00,tcp_accept,,,,,,,accepted,,133,,,
+1794560247,2026-11-13T08:57:27+00:00,connect,auto-EA273CBB-EE39-7489-1507-CAA00DD1492D,admin,,,,,connected,,134,s10,,
+1794560247,2026-11-13T08:57:27+00:00,publish_received,auto-EA273CBB-EE39-7489-1507-CAA00DD1492D,admin,$CONTROL/dynamic-security/v1,1,0,100,observed,,141,s10,2,0
+1794560247,2026-11-13T08:57:27+00:00,publish_ack,auto-EA273CBB-EE39-7489-1507-CAA00DD1492D,admin,,,,,accepted,0,143,s10,2,
+1794560247,2026-11-13T08:57:27+00:00,disconnect,auto-EA273CBB-EE39-7489-1507-CAA00DD1492D,admin,,,,,disconnected,connection closed by client,145,s10,,
+1794560248,2026-11-13T08:57:28+00:00,tcp_accept,,,,,,,accepted,,146,,,
+1794560248,2026-11-13T08:57:28+00:00,connect,auto-80048EBF-268C-D06D-5FF5-98850E7A217D,admin,,,,,connected,,147,s11,,
+1794560248,2026-11-13T08:57:28+00:00,publish_received,auto-80048EBF-268C-D06D-5FF5-98850E7A217D,admin,$CONTROL/dynamic-security/v1,1,0,66,observed,,154,s11,2,0
+1794560248,2026-11-13T08:57:28+00:00,publish_ack,auto-80048EBF-268C-D06D-5FF5-98850E7A217D,admin,,,,,accepted,0,156,s11,2,
+1794560248,2026-11-13T08:57:28+00:00,disconnect,auto-80048EBF-268C-D06D-5FF5-98850E7A217D,admin,,,,,disconnected,connection closed by client,158,s11,,
+1794560248,2026-11-13T08:57:28+00:00,tcp_accept,,,,,,,accepted,,159,,,
+1794560248,2026-11-13T08:57:28+00:00,connect,auto-F4E8C963-0448-1789-D66B-D3650C0700E9,admin,,,,,connected,,160,s12,,
+1794560248,2026-11-13T08:57:28+00:00,publish_received,auto-F4E8C963-0448-1789-D66B-D3650C0700E9,admin,$CONTROL/dynamic-security/v1,1,0,139,observed,,167,s12,2,0
+1794560248,2026-11-13T08:57:28+00:00,publish_ack,auto-F4E8C963-0448-1789-D66B-D3650C0700E9,admin,,,,,accepted,0,169,s12,2,
+1794560248,2026-11-13T08:57:28+00:00,disconnect,auto-F4E8C963-0448-1789-D66B-D3650C0700E9,admin,,,,,disconnected,connection closed by client,171,s12,,
+1794560248,2026-11-13T08:57:28+00:00,tcp_accept,,,,,,,accepted,,172,,,
+1794560248,2026-11-13T08:57:28+00:00,connect,auto-6A8761C7-5B21-3955-95CF-D1A82CEBAB14,admin,,,,,connected,,173,s13,,
+1794560248,2026-11-13T08:57:28+00:00,publish_received,auto-6A8761C7-5B21-3955-95CF-D1A82CEBAB14,admin,$CONTROL/dynamic-security/v1,1,0,144,observed,,180,s13,2,0
+1794560248,2026-11-13T08:57:28+00:00,publish_ack,auto-6A8761C7-5B21-3955-95CF-D1A82CEBAB14,admin,,,,,accepted,0,182,s13,2,
+1794560248,2026-11-13T08:57:28+00:00,disconnect,auto-6A8761C7-5B21-3955-95CF-D1A82CEBAB14,admin,,,,,disconnected,connection closed by client,184,s13,,
+1794560248,2026-11-13T08:57:28+00:00,tcp_accept,,,,,,,accepted,,185,,,
+1794560248,2026-11-13T08:57:28+00:00,connect,auto-7220F899-B04C-1D59-48AF-AC71482869FE,admin,,,,,connected,,186,s14,,
+1794560248,2026-11-13T08:57:28+00:00,publish_received,auto-7220F899-B04C-1D59-48AF-AC71482869FE,admin,$CONTROL/dynamic-security/v1,1,0,96,observed,,193,s14,2,0
+1794560248,2026-11-13T08:57:28+00:00,publish_ack,auto-7220F899-B04C-1D59-48AF-AC71482869FE,admin,,,,,accepted,0,195,s14,2,
+1794560248,2026-11-13T08:57:28+00:00,disconnect,auto-7220F899-B04C-1D59-48AF-AC71482869FE,admin,,,,,disconnected,connection closed by client,197,s14,,
+1794560248,2026-11-13T08:57:28+00:00,tcp_accept,,,,,,,accepted,,198,,,
+1794560248,2026-11-13T08:57:28+00:00,connect,auto-DAFFA449-0E35-CB9A-F626-4A95800E6E9C,admin,,,,,connected,,199,s15,,
+1794560248,2026-11-13T08:57:28+00:00,publish_received,auto-DAFFA449-0E35-CB9A-F626-4A95800E6E9C,admin,$CONTROL/dynamic-security/v1,1,0,63,observed,,206,s15,2,0
+1794560248,2026-11-13T08:57:28+00:00,publish_ack,auto-DAFFA449-0E35-CB9A-F626-4A95800E6E9C,admin,,,,,accepted,0,208,s15,2,
+1794560248,2026-11-13T08:57:28+00:00,disconnect,auto-DAFFA449-0E35-CB9A-F626-4A95800E6E9C,admin,,,,,disconnected,connection closed by client,210,s15,,
+1794560248,2026-11-13T08:57:28+00:00,tcp_accept,,,,,,,accepted,,211,,,
+1794560248,2026-11-13T08:57:28+00:00,connect,auto-5714C6DC-F1B7-ECD8-26C2-66AC051761C5,admin,,,,,connected,,212,s16,,
+1794560248,2026-11-13T08:57:28+00:00,publish_received,auto-5714C6DC-F1B7-ECD8-26C2-66AC051761C5,admin,$CONTROL/dynamic-security/v1,1,0,143,observed,,219,s16,2,0
+1794560248,2026-11-13T08:57:28+00:00,publish_ack,auto-5714C6DC-F1B7-ECD8-26C2-66AC051761C5,admin,,,,,accepted,0,221,s16,2,
+1794560248,2026-11-13T08:57:28+00:00,disconnect,auto-5714C6DC-F1B7-ECD8-26C2-66AC051761C5,admin,,,,,disconnected,connection closed by client,223,s16,,
+1794560249,2026-11-13T08:57:29+00:00,tcp_accept,,,,,,,accepted,,224,,,
+1794560249,2026-11-13T08:57:29+00:00,connect,auto-10D47BA2-803C-BADE-6FB4-B52F50A0F308,admin,,,,,connected,,225,s17,,
+1794560249,2026-11-13T08:57:29+00:00,publish_received,auto-10D47BA2-803C-BADE-6FB4-B52F50A0F308,admin,$CONTROL/dynamic-security/v1,1,0,138,observed,,232,s17,2,0
+1794560249,2026-11-13T08:57:29+00:00,publish_ack,auto-10D47BA2-803C-BADE-6FB4-B52F50A0F308,admin,,,,,accepted,0,234,s17,2,
+1794560249,2026-11-13T08:57:29+00:00,disconnect,auto-10D47BA2-803C-BADE-6FB4-B52F50A0F308,admin,,,,,disconnected,connection closed by client,236,s17,,
+1794560249,2026-11-13T08:57:29+00:00,tcp_accept,,,,,,,accepted,,237,,,
+1794560249,2026-11-13T08:57:29+00:00,connect,auto-270AB6E3-97B1-E307-D346-D51C892D9D88,admin,,,,,connected,,238,s18,,
+1794560249,2026-11-13T08:57:29+00:00,publish_received,auto-270AB6E3-97B1-E307-D346-D51C892D9D88,admin,$CONTROL/dynamic-security/v1,1,0,90,observed,,245,s18,2,0
+1794560249,2026-11-13T08:57:29+00:00,publish_ack,auto-270AB6E3-97B1-E307-D346-D51C892D9D88,admin,,,,,accepted,0,247,s18,2,
+1794560249,2026-11-13T08:57:29+00:00,disconnect,auto-270AB6E3-97B1-E307-D346-D51C892D9D88,admin,,,,,disconnected,connection closed by client,249,s18,,
+1794560249,2026-11-13T08:57:29+00:00,tcp_accept,,,,,,,accepted,,250,,,
+1794560249,2026-11-13T08:57:29+00:00,connect,auto-66162D4C-531D-452E-9A07-2EDE9F5091DC,admin,,,,,connected,,251,s19,,
+1794560249,2026-11-13T08:57:29+00:00,publish_received,auto-66162D4C-531D-452E-9A07-2EDE9F5091DC,admin,$CONTROL/dynamic-security/v1,1,0,140,observed,,258,s19,2,0
+1794560249,2026-11-13T08:57:29+00:00,publish_ack,auto-66162D4C-531D-452E-9A07-2EDE9F5091DC,admin,,,,,accepted,0,260,s19,2,
+1794560249,2026-11-13T08:57:29+00:00,disconnect,auto-66162D4C-531D-452E-9A07-2EDE9F5091DC,admin,,,,,disconnected,connection closed by client,262,s19,,
+1794560249,2026-11-13T08:57:29+00:00,tcp_accept,,,,,,,accepted,,263,,,
+1794560249,2026-11-13T08:57:29+00:00,connect,auto-5C8B5582-8F06-1678-7EE3-1AE9EF071DD8,admin,,,,,connected,,264,s20,,
+1794560249,2026-11-13T08:57:29+00:00,publish_received,auto-5C8B5582-8F06-1678-7EE3-1AE9EF071DD8,admin,$CONTROL/dynamic-security/v1,1,0,144,observed,,271,s20,2,0
+1794560249,2026-11-13T08:57:29+00:00,publish_ack,auto-5C8B5582-8F06-1678-7EE3-1AE9EF071DD8,admin,,,,,accepted,0,273,s20,2,
+1794560249,2026-11-13T08:57:29+00:00,disconnect,auto-5C8B5582-8F06-1678-7EE3-1AE9EF071DD8,admin,,,,,disconnected,connection closed by client,275,s20,,
+1794560251,2026-11-13T08:57:31+00:00,tcp_accept,,,,,,,accepted,,276,,,
+1794560251,2026-11-13T08:57:31+00:00,connect,smart_plug_01,smart_plug,,,,,connected,,277,s21,,
+1794560251,2026-11-13T08:57:31+00:00,publish_received,smart_plug_01,smart_plug,home/livingroom/plug/state,1,0,3,observed,,284,s21,2,0
+1794560251,2026-11-13T08:57:31+00:00,publish_ack,smart_plug_01,smart_plug,,,,,accepted,16,285,s21,2,
+1794560251,2026-11-13T08:57:31+00:00,tcp_accept,,,,,,,accepted,,286,,,
+1794560251,2026-11-13T08:57:31+00:00,connect,motion_sensor_01,motion_sensor,,,,,connected,,287,s22,,
+1794560251,2026-11-13T08:57:31+00:00,tcp_accept,,,,,,,accepted,,290,,,
+1794560251,2026-11-13T08:57:31+00:00,connect,humidity_sensor_01,humidity_sensor,,,,,connected,,291,s23,,
+1794560251,2026-11-13T08:57:31+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,294,s23,1,0
+1794560251,2026-11-13T08:57:31+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,295,s23,1,
+1794560258,2026-11-13T08:57:38+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,296,s23,2,0
+1794560258,2026-11-13T08:57:38+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,297,s23,2,
+1794560265,2026-11-13T08:57:45+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,298,s23,3,0
+1794560265,2026-11-13T08:57:45+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,299,s23,3,
+1794560272,2026-11-13T08:57:52+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,300,s23,4,0
+1794560272,2026-11-13T08:57:52+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,301,s23,4,
+1794560273,2026-11-13T08:57:53+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,8,observed,,302,s22,1,0
+1794560273,2026-11-13T08:57:53+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,303,s22,1,
+1794560273,2026-11-13T08:57:53+00:00,tcp_accept,,,,,,,accepted,,304,,,
+1794560273,2026-11-13T08:57:53+00:00,connect,temp_sensor_01,test_sensor,,,,,connected,,305,s24,,
+1794560273,2026-11-13T08:57:53+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,308,s24,1,0
+1794560273,2026-11-13T08:57:53+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,309,s24,1,
+1794560277,2026-11-13T08:57:57+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,5,observed,,310,s22,2,0
+1794560277,2026-11-13T08:57:57+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,311,s22,2,
+1794560278,2026-11-13T08:57:58+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,312,s24,2,0
+1794560278,2026-11-13T08:57:58+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,313,s24,2,
+1794560279,2026-11-13T08:57:59+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,314,s23,5,0
+1794560279,2026-11-13T08:57:59+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,315,s23,5,
+1794560283,2026-11-13T08:58:03+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,316,s24,3,0
+1794560283,2026-11-13T08:58:03+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,317,s24,3,
+1794560286,2026-11-13T08:58:06+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,318,s23,6,0
+1794560286,2026-11-13T08:58:06+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,319,s23,6,
+1794560288,2026-11-13T08:58:08+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,320,s24,4,0
+1794560288,2026-11-13T08:58:08+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,321,s24,4,
+1794560293,2026-11-13T08:58:13+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,322,s23,7,0
+1794560293,2026-11-13T08:58:13+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,323,s23,7,
+1794560293,2026-11-13T08:58:13+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,324,s24,5,0
+1794560293,2026-11-13T08:58:13+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,325,s24,5,
+1794560294,2026-11-13T08:58:14+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,8,observed,,326,s22,3,0
+1794560294,2026-11-13T08:58:14+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,327,s22,3,
+1794560296,2026-11-13T08:58:16+00:00,publish_received,smart_plug_01,smart_plug,home/livingroom/plug/state,1,0,3,observed,,328,s21,3,0
+1794560296,2026-11-13T08:58:16+00:00,publish_ack,smart_plug_01,smart_plug,,,,,accepted,16,329,s21,3,
+1794560298,2026-11-13T08:58:18+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,330,s24,6,0
+1794560298,2026-11-13T08:58:18+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,331,s24,6,
+1794560299,2026-11-13T08:58:19+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,5,observed,,332,s22,4,0
+1794560299,2026-11-13T08:58:19+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,333,s22,4,
+1794560300,2026-11-13T08:58:20+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,334,s23,8,0
+1794560300,2026-11-13T08:58:20+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,335,s23,8,
+1794560303,2026-11-13T08:58:23+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,336,s24,7,0
+1794560303,2026-11-13T08:58:23+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,337,s24,7,
+1794560306,2026-11-13T08:58:26+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,338,s24,8,0
+1794560306,2026-11-13T08:58:26+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,339,s24,8,
+1794560307,2026-11-13T08:58:27+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,340,s23,9,0
+1794560307,2026-11-13T08:58:27+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,341,s23,9,
+1794560308,2026-11-13T08:58:28+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,342,s24,9,0
+1794560308,2026-11-13T08:58:28+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,343,s24,9,
+1794560311,2026-11-13T08:58:31+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,346,s24,10,0
+1794560311,2026-11-13T08:58:31+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,347,s24,10,
+1794560313,2026-11-13T08:58:33+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,352,s24,11,0
+1794560313,2026-11-13T08:58:33+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,353,s24,11,
+1794560314,2026-11-13T08:58:34+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,354,s23,10,0
+1794560314,2026-11-13T08:58:34+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,355,s23,10,
+1794560316,2026-11-13T08:58:36+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,356,s24,12,0
+1794560316,2026-11-13T08:58:36+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,357,s24,12,
+1794560318,2026-11-13T08:58:38+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,8,observed,,358,s22,5,0
+1794560318,2026-11-13T08:58:38+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,359,s22,5,
+1794560318,2026-11-13T08:58:38+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,360,s24,13,0
+1794560318,2026-11-13T08:58:38+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,361,s24,13,
+1794560321,2026-11-13T08:58:41+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,362,s24,14,0
+1794560321,2026-11-13T08:58:41+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,363,s24,14,
+1794560321,2026-11-13T08:58:41+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,364,s23,11,0
+1794560321,2026-11-13T08:58:41+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,365,s23,11,
+1794560321,2026-11-13T08:58:41+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,5,observed,,366,s22,6,0
+1794560321,2026-11-13T08:58:41+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,367,s22,6,
+1794560323,2026-11-13T08:58:43+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,368,s24,15,0
+1794560323,2026-11-13T08:58:43+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,369,s24,15,
+1794560326,2026-11-13T08:58:46+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,370,s24,16,0
+1794560326,2026-11-13T08:58:46+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,371,s24,16,
+1794560328,2026-11-13T08:58:48+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,372,s23,12,0
+1794560328,2026-11-13T08:58:48+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,373,s23,12,
+1794560328,2026-11-13T08:58:48+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,374,s24,17,0
+1794560328,2026-11-13T08:58:48+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,375,s24,17,
+1794560331,2026-11-13T08:58:51+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,376,s24,18,0
+1794560331,2026-11-13T08:58:51+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,377,s24,18,
+1794560333,2026-11-13T08:58:53+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,378,s24,19,0
+1794560333,2026-11-13T08:58:53+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,379,s24,19,
+1794560335,2026-11-13T08:58:55+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,382,s23,13,0
+1794560335,2026-11-13T08:58:55+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,383,s23,13,
+1794560336,2026-11-13T08:58:56+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,384,s24,20,0
+1794560336,2026-11-13T08:58:56+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,385,s24,20,
+1794560338,2026-11-13T08:58:58+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,8,observed,,386,s22,7,0
+1794560338,2026-11-13T08:58:58+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,387,s22,7,
+1794560338,2026-11-13T08:58:58+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,388,s24,21,0
+1794560338,2026-11-13T08:58:58+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,389,s24,21,
+1794560341,2026-11-13T08:59:01+00:00,publish_received,smart_plug_01,smart_plug,home/livingroom/plug/state,1,0,3,observed,,390,s21,4,0
+1794560341,2026-11-13T08:59:01+00:00,publish_ack,smart_plug_01,smart_plug,,,,,accepted,16,391,s21,4,
+1794560341,2026-11-13T08:59:01+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,392,s24,22,0
+1794560341,2026-11-13T08:59:01+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,393,s24,22,
+1794560342,2026-11-13T08:59:02+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,394,s23,14,0
+1794560342,2026-11-13T08:59:02+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,395,s23,14,
+1794560342,2026-11-13T08:59:02+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,5,observed,,396,s22,8,0
+1794560342,2026-11-13T08:59:02+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,397,s22,8,
+1794560343,2026-11-13T08:59:03+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,398,s24,23,0
+1794560343,2026-11-13T08:59:03+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,399,s24,23,
+1794560346,2026-11-13T08:59:06+00:00,publish_denied,temp_sensor_01,test_sensor,home/livingroom/plug/set,1,0,2,denied,,400,s24,24,0
+1794560346,2026-11-13T08:59:06+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,rejected,135,401,s24,24,
+1794560348,2026-11-13T08:59:08+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,402,s24,25,0
+1794560348,2026-11-13T08:59:08+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,403,s24,25,
+1794560349,2026-11-13T08:59:09+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,404,s23,15,0
+1794560349,2026-11-13T08:59:09+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,405,s23,15,
+1794560353,2026-11-13T08:59:13+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,406,s24,26,0
+1794560353,2026-11-13T08:59:13+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,407,s24,26,
+1794560356,2026-11-13T08:59:16+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,408,s23,16,0
+1794560356,2026-11-13T08:59:16+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,409,s23,16,
+1794560358,2026-11-13T08:59:18+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,410,s24,27,0
+1794560358,2026-11-13T08:59:18+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,411,s24,27,
+1794560362,2026-11-13T08:59:22+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,8,observed,,412,s22,9,0
+1794560362,2026-11-13T08:59:22+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,413,s22,9,
+1794560363,2026-11-13T08:59:23+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,414,s23,17,0
+1794560363,2026-11-13T08:59:23+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,415,s23,17,
+1794560363,2026-11-13T08:59:23+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,416,s24,28,0
+1794560363,2026-11-13T08:59:23+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,417,s24,28,
+1794560365,2026-11-13T08:59:25+00:00,publish_received,motion_sensor_01,motion_sensor,home/hallway/motion,1,0,5,observed,,418,s22,10,0
+1794560365,2026-11-13T08:59:25+00:00,publish_ack,motion_sensor_01,motion_sensor,,,,,accepted,16,419,s22,10,
+1794560368,2026-11-13T08:59:28+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,420,s24,29,0
+1794560368,2026-11-13T08:59:28+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,421,s24,29,
+1794560370,2026-11-13T08:59:30+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,422,s23,18,0
+1794560370,2026-11-13T08:59:30+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,423,s23,18,
+1794560373,2026-11-13T08:59:33+00:00,publish_received,temp_sensor_01,test_sensor,home/livingroom/temp,1,0,4,observed,,430,s24,30,0
+1794560373,2026-11-13T08:59:33+00:00,publish_ack,temp_sensor_01,test_sensor,,,,,accepted,16,431,s24,30,
+1794560377,2026-11-13T08:59:37+00:00,publish_received,humidity_sensor_01,humidity_sensor,home/livingroom/humidity,1,0,4,observed,,432,s23,19,0
+1794560377,2026-11-13T08:59:37+00:00,publish_ack,humidity_sensor_01,humidity_sensor,,,,,accepted,16,433,s23,19,
+1794560378,2026-11-13T08:59:38+00:00,disconnect,temp_sensor_01,test_sensor,,,,,disconnected,,435,s24,,
+1794560378,2026-11-13T08:59:38+00:00,disconnect,smart_plug_01,smart_plug,,,,,disconnected,connection closed by client,436,s21,,
+1794560378,2026-11-13T08:59:38+00:00,disconnect,motion_sensor_01,motion_sensor,,,,,disconnected,connection closed by client,437,s22,,
+1794560378,2026-11-13T08:59:38+00:00,disconnect,humidity_sensor_01,humidity_sensor,,,,,disconnected,connection closed by client,438,s23,,
