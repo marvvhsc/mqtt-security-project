@@ -1,0 +1,594 @@
+1794560246: mosquitto version 2.1.2 starting
+1794560246: Config loaded from C:\Users\NIGGAB~1\AppData\Local\Temp\mqtt-evaluation-broker-641xetos\mosquitto.conf.
+1794560246: Bridge support available.
+1794560246: Persistence support available.
+1794560246: TLS support available.
+1794560246: TLS-PSK support available.
+1794560246: Websockets support available.
+1794560246: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1794560246: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1794560246: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1794560246: Plugin dynamic-security has registered to receive 'acl-check' events.
+1794560246: Plugin dynamic-security has registered to receive 'tick' events.
+1794560246: Plugin dynamic-security loaded.
+1794560246: Opening ipv4 listen socket on port 53866.
+1794560246: mosquitto version 2.1.2 running
+1794560246: New connection from 127.0.0.1:53884 on port 53866.
+1794560246: New client connected from 127.0.0.1:53884 as auto-2966543D-2238-2401-743C-6E13FA1A895C (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-2966543D-2238-2401-743C-6E13FA1A895C (0, 0)
+1794560246: Received SUBSCRIBE from auto-2966543D-2238-2401-743C-6E13FA1A895C
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-2966543D-2238-2401-743C-6E13FA1A895C 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-2966543D-2238-2401-743C-6E13FA1A895C
+1794560246: Received PUBLISH from auto-2966543D-2238-2401-743C-6E13FA1A895C (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (103 bytes))
+1794560246: dynsec: auto-2966543D-2238-2401-743C-6E13FA1A895C/admin | setDefaultACLAccess | acltype=publishClientSend | allow=false
+1794560246: Sending PUBACK to auto-2966543D-2238-2401-743C-6E13FA1A895C (m2, rc0)
+1794560246: Sending PUBLISH to auto-2966543D-2238-2401-743C-6E13FA1A895C (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (49 bytes))
+1794560246: Client auto-2966543D-2238-2401-743C-6E13FA1A895C [127.0.0.1:53884] disconnected: connection closed by client.
+1794560246: New connection from 127.0.0.1:53909 on port 53866.
+1794560246: New client connected from 127.0.0.1:53909 as auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC (0, 0)
+1794560246: Received SUBSCRIBE from auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC
+1794560246: Received PUBLISH from auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (95 bytes))
+1794560246: dynsec: auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC/admin | setDefaultACLAccess | acltype=subscribe | allow=false
+1794560246: Sending PUBACK to auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC (m2, rc0)
+1794560246: Sending PUBLISH to auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (49 bytes))
+1794560246: Client auto-30C1F077-7A6B-EE3F-9443-BB3A610D48FC [127.0.0.1:53909] disconnected: connection closed by client.
+1794560246: New connection from 127.0.0.1:53929 on port 53866.
+1794560246: New client connected from 127.0.0.1:53929 as auto-DE1188B7-4677-C118-F294-727BD2F1DD10 (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-DE1188B7-4677-C118-F294-727BD2F1DD10 (0, 0)
+1794560246: Received SUBSCRIBE from auto-DE1188B7-4677-C118-F294-727BD2F1DD10
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-DE1188B7-4677-C118-F294-727BD2F1DD10 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-DE1188B7-4677-C118-F294-727BD2F1DD10
+1794560246: Received PUBLISH from auto-DE1188B7-4677-C118-F294-727BD2F1DD10 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (64 bytes))
+1794560246: dynsec: auto-DE1188B7-4677-C118-F294-727BD2F1DD10/admin | createRole | rolename=test_sensor
+1794560246: Sending PUBACK to auto-DE1188B7-4677-C118-F294-727BD2F1DD10 (m2, rc0)
+1794560246: Sending PUBLISH to auto-DE1188B7-4677-C118-F294-727BD2F1DD10 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560246: Client auto-DE1188B7-4677-C118-F294-727BD2F1DD10 [127.0.0.1:53929] disconnected: connection closed by client.
+1794560246: New connection from 127.0.0.1:53956 on port 53866.
+1794560246: New client connected from 127.0.0.1:53956 as auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB (0, 0)
+1794560246: Received SUBSCRIBE from auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB
+1794560246: Received PUBLISH from auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (138 bytes))
+1794560246: dynsec: auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB/admin | addRoleACL | rolename=test_sensor | acltype=publishClientSend | topic=home/livingroom/temp | priority=0 | allow=true
+1794560246: Sending PUBACK to auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB (m2, rc0)
+1794560246: Sending PUBLISH to auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560246: Client auto-3DE6940A-0D7C-BADA-C847-78DDAF4A21FB [127.0.0.1:53956] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:53982 on port 53866.
+1794560247: New client connected from 127.0.0.1:53982 as auto-8F97C139-60F6-6C17-9518-42CBAD566DA1 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-8F97C139-60F6-6C17-9518-42CBAD566DA1 (0, 0)
+1794560247: Received SUBSCRIBE from auto-8F97C139-60F6-6C17-9518-42CBAD566DA1
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-8F97C139-60F6-6C17-9518-42CBAD566DA1 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-8F97C139-60F6-6C17-9518-42CBAD566DA1
+1794560247: Received PUBLISH from auto-8F97C139-60F6-6C17-9518-42CBAD566DA1 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (140 bytes))
+1794560247: dynsec: auto-8F97C139-60F6-6C17-9518-42CBAD566DA1/admin | createClient | username=test_sensor | password=*****
+1794560247: Sending PUBACK to auto-8F97C139-60F6-6C17-9518-42CBAD566DA1 (m2, rc0)
+1794560247: Sending PUBLISH to auto-8F97C139-60F6-6C17-9518-42CBAD566DA1 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560247: Client auto-8F97C139-60F6-6C17-9518-42CBAD566DA1 [127.0.0.1:53982] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54014 on port 53866.
+1794560247: New client connected from 127.0.0.1:54014 as auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0 (0, 0)
+1794560247: Received SUBSCRIBE from auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0
+1794560247: Received PUBLISH from auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (92 bytes))
+1794560247: dynsec: auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0/admin | addClientRole | username=test_sensor | rolename=test_sensor | priority=-1
+1794560247: Sending PUBACK to auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0 (m2, rc0)
+1794560247: Sending PUBLISH to auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560247: Client auto-8F6232FA-D591-0675-9CC7-6B450FCA55B0 [127.0.0.1:54014] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54038 on port 53866.
+1794560247: New client connected from 127.0.0.1:54038 as auto-C94370E6-879C-B12A-FAF9-8C91F3F47188 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-C94370E6-879C-B12A-FAF9-8C91F3F47188 (0, 0)
+1794560247: Received SUBSCRIBE from auto-C94370E6-879C-B12A-FAF9-8C91F3F47188
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-C94370E6-879C-B12A-FAF9-8C91F3F47188 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-C94370E6-879C-B12A-FAF9-8C91F3F47188
+1794560247: Received PUBLISH from auto-C94370E6-879C-B12A-FAF9-8C91F3F47188 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (68 bytes))
+1794560247: dynsec: auto-C94370E6-879C-B12A-FAF9-8C91F3F47188/admin | createRole | rolename=humidity_sensor
+1794560247: Sending PUBACK to auto-C94370E6-879C-B12A-FAF9-8C91F3F47188 (m2, rc0)
+1794560247: Sending PUBLISH to auto-C94370E6-879C-B12A-FAF9-8C91F3F47188 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560247: Client auto-C94370E6-879C-B12A-FAF9-8C91F3F47188 [127.0.0.1:54038] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54062 on port 53866.
+1794560247: New client connected from 127.0.0.1:54062 as auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602 (0, 0)
+1794560247: Received SUBSCRIBE from auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602
+1794560247: Received PUBLISH from auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (146 bytes))
+1794560247: dynsec: auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602/admin | addRoleACL | rolename=humidity_sensor | acltype=publishClientSend | topic=home/livingroom/humidity | priority=0 | allow=true
+1794560247: Sending PUBACK to auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602 (m2, rc0)
+1794560247: Sending PUBLISH to auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560247: Client auto-41B24BC0-3991-CE6C-A7AF-1C7970B27602 [127.0.0.1:54062] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54086 on port 53866.
+1794560247: New client connected from 127.0.0.1:54086 as auto-CBEB0679-AF39-3776-4A17-AB1156A509E4 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-CBEB0679-AF39-3776-4A17-AB1156A509E4 (0, 0)
+1794560247: Received SUBSCRIBE from auto-CBEB0679-AF39-3776-4A17-AB1156A509E4
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-CBEB0679-AF39-3776-4A17-AB1156A509E4 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-CBEB0679-AF39-3776-4A17-AB1156A509E4
+1794560247: Received PUBLISH from auto-CBEB0679-AF39-3776-4A17-AB1156A509E4 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (148 bytes))
+1794560247: dynsec: auto-CBEB0679-AF39-3776-4A17-AB1156A509E4/admin | createClient | username=humidity_sensor | password=*****
+1794560247: Sending PUBACK to auto-CBEB0679-AF39-3776-4A17-AB1156A509E4 (m2, rc0)
+1794560247: Sending PUBLISH to auto-CBEB0679-AF39-3776-4A17-AB1156A509E4 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560247: Client auto-CBEB0679-AF39-3776-4A17-AB1156A509E4 [127.0.0.1:54086] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54105 on port 53866.
+1794560247: New client connected from 127.0.0.1:54105 as auto-E18E4722-0913-D51E-FEFA-CF1DD6309805 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-E18E4722-0913-D51E-FEFA-CF1DD6309805 (0, 0)
+1794560247: Received SUBSCRIBE from auto-E18E4722-0913-D51E-FEFA-CF1DD6309805
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-E18E4722-0913-D51E-FEFA-CF1DD6309805 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-E18E4722-0913-D51E-FEFA-CF1DD6309805
+1794560247: Received PUBLISH from auto-E18E4722-0913-D51E-FEFA-CF1DD6309805 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (100 bytes))
+1794560247: dynsec: auto-E18E4722-0913-D51E-FEFA-CF1DD6309805/admin | addClientRole | username=humidity_sensor | rolename=humidity_sensor | priority=-1
+1794560247: Sending PUBACK to auto-E18E4722-0913-D51E-FEFA-CF1DD6309805 (m2, rc0)
+1794560247: Sending PUBLISH to auto-E18E4722-0913-D51E-FEFA-CF1DD6309805 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560247: Client auto-E18E4722-0913-D51E-FEFA-CF1DD6309805 [127.0.0.1:54105] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54131 on port 53866.
+1794560248: New client connected from 127.0.0.1:54131 as auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5 (0, 0)
+1794560248: Received SUBSCRIBE from auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5
+1794560248: Received PUBLISH from auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (66 bytes))
+1794560248: dynsec: auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5/admin | createRole | rolename=motion_sensor
+1794560248: Sending PUBACK to auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5 (m2, rc0)
+1794560248: Sending PUBLISH to auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560248: Client auto-8E64EA28-8637-340C-465F-5DCBC8CC2AF5 [127.0.0.1:54131] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54155 on port 53866.
+1794560248: New client connected from 127.0.0.1:54155 as auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39 (0, 0)
+1794560248: Received SUBSCRIBE from auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39
+1794560248: Received PUBLISH from auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (139 bytes))
+1794560248: dynsec: auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39/admin | addRoleACL | rolename=motion_sensor | acltype=publishClientSend | topic=home/hallway/motion | priority=0 | allow=true
+1794560248: Sending PUBACK to auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39 (m2, rc0)
+1794560248: Sending PUBLISH to auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560248: Client auto-5E8D0BBE-32C9-E589-D788-D9BB4EA60E39 [127.0.0.1:54155] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54185 on port 53866.
+1794560248: New client connected from 127.0.0.1:54185 as auto-53EE7541-40AD-9D12-9794-991A51EA0772 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-53EE7541-40AD-9D12-9794-991A51EA0772 (0, 0)
+1794560248: Received SUBSCRIBE from auto-53EE7541-40AD-9D12-9794-991A51EA0772
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-53EE7541-40AD-9D12-9794-991A51EA0772 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-53EE7541-40AD-9D12-9794-991A51EA0772
+1794560248: Received PUBLISH from auto-53EE7541-40AD-9D12-9794-991A51EA0772 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (144 bytes))
+1794560248: dynsec: auto-53EE7541-40AD-9D12-9794-991A51EA0772/admin | createClient | username=motion_sensor | password=*****
+1794560248: Sending PUBACK to auto-53EE7541-40AD-9D12-9794-991A51EA0772 (m2, rc0)
+1794560248: Sending PUBLISH to auto-53EE7541-40AD-9D12-9794-991A51EA0772 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560248: Client auto-53EE7541-40AD-9D12-9794-991A51EA0772 [127.0.0.1:54185] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54206 on port 53866.
+1794560248: New client connected from 127.0.0.1:54206 as auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C (0, 0)
+1794560248: Received SUBSCRIBE from auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C
+1794560248: Received PUBLISH from auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (96 bytes))
+1794560248: dynsec: auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C/admin | addClientRole | username=motion_sensor | rolename=motion_sensor | priority=-1
+1794560248: Sending PUBACK to auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C (m2, rc0)
+1794560248: Sending PUBLISH to auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560248: Client auto-CA6B7824-25FC-2731-9FC7-7E7C2752262C [127.0.0.1:54206] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54230 on port 53866.
+1794560248: New client connected from 127.0.0.1:54230 as auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA (0, 0)
+1794560248: Received SUBSCRIBE from auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA
+1794560248: Received PUBLISH from auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (63 bytes))
+1794560248: dynsec: auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA/admin | createRole | rolename=smart_plug
+1794560248: Sending PUBACK to auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA (m2, rc0)
+1794560248: Sending PUBLISH to auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560248: Client auto-AE876637-B491-AAF0-D4B3-47014E7A0EDA [127.0.0.1:54230] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54257 on port 53866.
+1794560249: New client connected from 127.0.0.1:54257 as auto-6F824A04-0587-CA8C-D789-E069856489C6 (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-6F824A04-0587-CA8C-D789-E069856489C6 (0, 0)
+1794560249: Received SUBSCRIBE from auto-6F824A04-0587-CA8C-D789-E069856489C6
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-6F824A04-0587-CA8C-D789-E069856489C6 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-6F824A04-0587-CA8C-D789-E069856489C6
+1794560249: Received PUBLISH from auto-6F824A04-0587-CA8C-D789-E069856489C6 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (143 bytes))
+1794560249: dynsec: auto-6F824A04-0587-CA8C-D789-E069856489C6/admin | addRoleACL | rolename=smart_plug | acltype=publishClientSend | topic=home/livingroom/plug/state | priority=0 | allow=true
+1794560249: Sending PUBACK to auto-6F824A04-0587-CA8C-D789-E069856489C6 (m2, rc0)
+1794560249: Sending PUBLISH to auto-6F824A04-0587-CA8C-D789-E069856489C6 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560249: Client auto-6F824A04-0587-CA8C-D789-E069856489C6 [127.0.0.1:54257] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54278 on port 53866.
+1794560249: New client connected from 127.0.0.1:54278 as auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F (0, 0)
+1794560249: Received SUBSCRIBE from auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F
+1794560249: Received PUBLISH from auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (138 bytes))
+1794560249: dynsec: auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F/admin | createClient | username=smart_plug | password=*****
+1794560249: Sending PUBACK to auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F (m2, rc0)
+1794560249: Sending PUBLISH to auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560249: Client auto-E658FC65-3ABA-D068-43B9-A0FE9FD5004F [127.0.0.1:54278] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54300 on port 53866.
+1794560249: New client connected from 127.0.0.1:54300 as auto-AEE1005E-E0D1-2ED7-495B-2051BD853476 (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-AEE1005E-E0D1-2ED7-495B-2051BD853476 (0, 0)
+1794560249: Received SUBSCRIBE from auto-AEE1005E-E0D1-2ED7-495B-2051BD853476
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-AEE1005E-E0D1-2ED7-495B-2051BD853476 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-AEE1005E-E0D1-2ED7-495B-2051BD853476
+1794560249: Received PUBLISH from auto-AEE1005E-E0D1-2ED7-495B-2051BD853476 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (90 bytes))
+1794560249: dynsec: auto-AEE1005E-E0D1-2ED7-495B-2051BD853476/admin | addClientRole | username=smart_plug | rolename=smart_plug | priority=-1
+1794560249: Sending PUBACK to auto-AEE1005E-E0D1-2ED7-495B-2051BD853476 (m2, rc0)
+1794560249: Sending PUBLISH to auto-AEE1005E-E0D1-2ED7-495B-2051BD853476 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560249: Client auto-AEE1005E-E0D1-2ED7-495B-2051BD853476 [127.0.0.1:54300] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54329 on port 53866.
+1794560249: New client connected from 127.0.0.1:54329 as auto-224A91FB-F758-7BF0-056C-9609F61BA117 (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-224A91FB-F758-7BF0-056C-9609F61BA117 (0, 0)
+1794560249: Received SUBSCRIBE from auto-224A91FB-F758-7BF0-056C-9609F61BA117
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-224A91FB-F758-7BF0-056C-9609F61BA117 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-224A91FB-F758-7BF0-056C-9609F61BA117
+1794560249: Received PUBLISH from auto-224A91FB-F758-7BF0-056C-9609F61BA117 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (140 bytes))
+1794560249: dynsec: auto-224A91FB-F758-7BF0-056C-9609F61BA117/admin | addRoleACL | rolename=smart_plug | acltype=subscribeLiteral | topic=home/livingroom/plug/set | priority=0 | allow=true
+1794560249: Sending PUBACK to auto-224A91FB-F758-7BF0-056C-9609F61BA117 (m2, rc0)
+1794560249: Sending PUBLISH to auto-224A91FB-F758-7BF0-056C-9609F61BA117 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560249: Client auto-224A91FB-F758-7BF0-056C-9609F61BA117 [127.0.0.1:54329] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54350 on port 53866.
+1794560249: New client connected from 127.0.0.1:54350 as auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4 (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4 (0, 0)
+1794560249: Received SUBSCRIBE from auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4
+1794560249: Received PUBLISH from auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (144 bytes))
+1794560249: dynsec: auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4/admin | addRoleACL | rolename=smart_plug | acltype=publishClientReceive | topic=home/livingroom/plug/set | priority=0 | allow=true
+1794560249: Sending PUBACK to auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4 (m2, rc0)
+1794560249: Sending PUBLISH to auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560249: Client auto-8E9F6C0E-B7BE-8A1D-02B9-5F5760D802F4 [127.0.0.1:54350] disconnected: connection closed by client.
+1794560251: New connection from 127.0.0.1:49753 on port 53866.
+1794560251: New client connected from 127.0.0.1:49753 as motion_sensor_01 (p5, c1, k60, u'motion_sensor').
+1794560251: No will message specified.
+1794560251: Sending CONNACK to motion_sensor_01 (0, 0)
+1794560251: New connection from 127.0.0.1:49756 on port 53866.
+1794560251: New client connected from 127.0.0.1:49756 as smart_plug_01 (p5, c1, k60, u'smart_plug').
+1794560251: No will message specified.
+1794560251: Sending CONNACK to smart_plug_01 (0, 0)
+1794560251: Received SUBSCRIBE from smart_plug_01
+1794560251: 	home/livingroom/plug/set (QoS 1)
+1794560251: smart_plug_01 1 home/livingroom/plug/set
+1794560251: Sending SUBACK to smart_plug_01
+1794560251: Received PUBLISH from smart_plug_01 (d0, q1, r0, m2, 'home/livingroom/plug/state', ... (3 bytes))
+1794560251: Sending PUBACK to smart_plug_01 (m2, rc16)
+1794560251: New connection from 127.0.0.1:49761 on port 53866.
+1794560251: New client connected from 127.0.0.1:49761 as humidity_sensor_01 (p5, c1, k60, u'humidity_sensor').
+1794560251: No will message specified.
+1794560251: Sending CONNACK to humidity_sensor_01 (0, 0)
+1794560251: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m1, 'home/livingroom/humidity', ... (4 bytes))
+1794560251: Sending PUBACK to humidity_sensor_01 (m1, rc16)
+1794560258: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m2, 'home/livingroom/humidity', ... (4 bytes))
+1794560258: Sending PUBACK to humidity_sensor_01 (m2, rc16)
+1794560265: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m3, 'home/livingroom/humidity', ... (4 bytes))
+1794560265: Sending PUBACK to humidity_sensor_01 (m3, rc16)
+1794560272: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m4, 'home/livingroom/humidity', ... (4 bytes))
+1794560272: Sending PUBACK to humidity_sensor_01 (m4, rc16)
+1794560277: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m1, 'home/hallway/motion', ... (8 bytes))
+1794560277: Sending PUBACK to motion_sensor_01 (m1, rc16)
+1794560278: New connection from 127.0.0.1:62136 on port 53866.
+1794560278: New client connected from 127.0.0.1:62136 as temp_sensor_01 (p5, c1, k60, u'test_sensor').
+1794560278: No will message specified.
+1794560278: Sending CONNACK to temp_sensor_01 (0, 0)
+1794560278: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1794560278: Sending PUBACK to temp_sensor_01 (m1, rc16)
+1794560279: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m5, 'home/livingroom/humidity', ... (4 bytes))
+1794560279: Sending PUBACK to humidity_sensor_01 (m5, rc16)
+1794560282: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m2, 'home/hallway/motion', ... (5 bytes))
+1794560282: Sending PUBACK to motion_sensor_01 (m2, rc16)
+1794560283: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m2, 'home/livingroom/temp', ... (4 bytes))
+1794560283: Sending PUBACK to temp_sensor_01 (m2, rc16)
+1794560286: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m6, 'home/livingroom/humidity', ... (4 bytes))
+1794560286: Sending PUBACK to humidity_sensor_01 (m6, rc16)
+1794560288: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m3, 'home/livingroom/temp', ... (4 bytes))
+1794560288: Sending PUBACK to temp_sensor_01 (m3, rc16)
+1794560293: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m4, 'home/livingroom/temp', ... (4 bytes))
+1794560293: Sending PUBACK to temp_sensor_01 (m4, rc16)
+1794560293: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m7, 'home/livingroom/humidity', ... (4 bytes))
+1794560293: Sending PUBACK to humidity_sensor_01 (m7, rc16)
+1794560296: Received PUBLISH from smart_plug_01 (d0, q1, r0, m3, 'home/livingroom/plug/state', ... (3 bytes))
+1794560296: Sending PUBACK to smart_plug_01 (m3, rc16)
+1794560298: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m5, 'home/livingroom/temp', ... (4 bytes))
+1794560298: Sending PUBACK to temp_sensor_01 (m5, rc16)
+1794560300: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m8, 'home/livingroom/humidity', ... (4 bytes))
+1794560300: Sending PUBACK to humidity_sensor_01 (m8, rc16)
+1794560303: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m6, 'home/livingroom/temp', ... (4 bytes))
+1794560303: Sending PUBACK to temp_sensor_01 (m6, rc16)
+1794560305: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m3, 'home/hallway/motion', ... (8 bytes))
+1794560305: Sending PUBACK to motion_sensor_01 (m3, rc16)
+1794560307: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m9, 'home/livingroom/humidity', ... (4 bytes))
+1794560307: Sending PUBACK to humidity_sensor_01 (m9, rc16)
+1794560308: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m7, 'home/livingroom/plug/set', ... (2 bytes))
+1794560308: Sending PUBACK to temp_sensor_01 (m7, rc135)
+1794560308: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m4, 'home/hallway/motion', ... (5 bytes))
+1794560308: Sending PUBACK to motion_sensor_01 (m4, rc16)
+1794560308: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m8, 'home/livingroom/plug/set', ... (2 bytes))
+1794560308: Sending PUBACK to temp_sensor_01 (m8, rc135)
+1794560309: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m9, 'home/livingroom/plug/set', ... (2 bytes))
+1794560309: Sending PUBACK to temp_sensor_01 (m9, rc135)
+1794560310: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m10, 'home/livingroom/plug/set', ... (2 bytes))
+1794560310: Sending PUBACK to temp_sensor_01 (m10, rc135)
+1794560311: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m11, 'home/livingroom/plug/set', ... (2 bytes))
+1794560311: Sending PUBACK to temp_sensor_01 (m11, rc135)
+1794560311: Received PINGREQ from humidity_sensor_01
+1794560311: Sending PINGRESP to humidity_sensor_01
+1794560311: Received PINGREQ from smart_plug_01
+1794560311: Sending PINGRESP to smart_plug_01
+1794560311: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m12, 'home/livingroom/plug/set', ... (2 bytes))
+1794560311: Sending PUBACK to temp_sensor_01 (m12, rc135)
+1794560312: Received PINGREQ from motion_sensor_01
+1794560312: Sending PINGRESP to motion_sensor_01
+1794560312: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m13, 'home/livingroom/plug/set', ... (2 bytes))
+1794560312: Sending PUBACK to temp_sensor_01 (m13, rc135)
+1794560313: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m14, 'home/livingroom/plug/set', ... (2 bytes))
+1794560313: Sending PUBACK to temp_sensor_01 (m14, rc135)
+1794560313: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m15, 'home/livingroom/plug/set', ... (2 bytes))
+1794560313: Sending PUBACK to temp_sensor_01 (m15, rc135)
+1794560314: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m10, 'home/livingroom/humidity', ... (4 bytes))
+1794560314: Sending PUBACK to humidity_sensor_01 (m10, rc16)
+1794560314: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m16, 'home/livingroom/plug/set', ... (2 bytes))
+1794560314: Sending PUBACK to temp_sensor_01 (m16, rc135)
+1794560315: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m17, 'home/livingroom/plug/set', ... (2 bytes))
+1794560315: Sending PUBACK to temp_sensor_01 (m17, rc135)
+1794560316: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m18, 'home/livingroom/plug/set', ... (2 bytes))
+1794560316: Sending PUBACK to temp_sensor_01 (m18, rc135)
+1794560316: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m19, 'home/livingroom/plug/set', ... (2 bytes))
+1794560316: Sending PUBACK to temp_sensor_01 (m19, rc135)
+1794560317: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m20, 'home/livingroom/plug/set', ... (2 bytes))
+1794560317: Sending PUBACK to temp_sensor_01 (m20, rc135)
+1794560318: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m21, 'home/livingroom/plug/set', ... (2 bytes))
+1794560318: Sending PUBACK to temp_sensor_01 (m21, rc135)
+1794560318: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m22, 'home/livingroom/plug/set', ... (2 bytes))
+1794560318: Sending PUBACK to temp_sensor_01 (m22, rc135)
+1794560319: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m23, 'home/livingroom/plug/set', ... (2 bytes))
+1794560319: Sending PUBACK to temp_sensor_01 (m23, rc135)
+1794560320: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m24, 'home/livingroom/plug/set', ... (2 bytes))
+1794560320: Sending PUBACK to temp_sensor_01 (m24, rc135)
+1794560321: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m25, 'home/livingroom/plug/set', ... (2 bytes))
+1794560321: Sending PUBACK to temp_sensor_01 (m25, rc135)
+1794560321: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m11, 'home/livingroom/humidity', ... (4 bytes))
+1794560321: Sending PUBACK to humidity_sensor_01 (m11, rc16)
+1794560321: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m26, 'home/livingroom/plug/set', ... (2 bytes))
+1794560321: Sending PUBACK to temp_sensor_01 (m26, rc135)
+1794560322: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m27, 'home/livingroom/plug/set', ... (2 bytes))
+1794560322: Sending PUBACK to temp_sensor_01 (m27, rc135)
+1794560323: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m28, 'home/livingroom/plug/set', ... (2 bytes))
+1794560323: Sending PUBACK to temp_sensor_01 (m28, rc135)
+1794560323: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m29, 'home/livingroom/plug/set', ... (2 bytes))
+1794560323: Sending PUBACK to temp_sensor_01 (m29, rc135)
+1794560324: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m30, 'home/livingroom/plug/set', ... (2 bytes))
+1794560324: Sending PUBACK to temp_sensor_01 (m30, rc135)
+1794560325: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m31, 'home/livingroom/plug/set', ... (2 bytes))
+1794560325: Sending PUBACK to temp_sensor_01 (m31, rc135)
+1794560326: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m32, 'home/livingroom/plug/set', ... (2 bytes))
+1794560326: Sending PUBACK to temp_sensor_01 (m32, rc135)
+1794560326: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m33, 'home/livingroom/plug/set', ... (2 bytes))
+1794560326: Sending PUBACK to temp_sensor_01 (m33, rc135)
+1794560327: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m34, 'home/livingroom/plug/set', ... (2 bytes))
+1794560327: Sending PUBACK to temp_sensor_01 (m34, rc135)
+1794560328: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m35, 'home/livingroom/plug/set', ... (2 bytes))
+1794560328: Sending PUBACK to temp_sensor_01 (m35, rc135)
+1794560328: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m12, 'home/livingroom/humidity', ... (4 bytes))
+1794560328: Sending PUBACK to humidity_sensor_01 (m12, rc16)
+1794560328: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m36, 'home/livingroom/plug/set', ... (2 bytes))
+1794560328: Sending PUBACK to temp_sensor_01 (m36, rc135)
+1794560329: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m37, 'home/livingroom/plug/set', ... (2 bytes))
+1794560329: Sending PUBACK to temp_sensor_01 (m37, rc135)
+1794560330: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m38, 'home/livingroom/plug/set', ... (2 bytes))
+1794560330: Sending PUBACK to temp_sensor_01 (m38, rc135)
+1794560331: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m39, 'home/livingroom/plug/set', ... (2 bytes))
+1794560331: Sending PUBACK to temp_sensor_01 (m39, rc135)
+1794560331: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m40, 'home/livingroom/plug/set', ... (2 bytes))
+1794560331: Sending PUBACK to temp_sensor_01 (m40, rc135)
+1794560332: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m41, 'home/livingroom/plug/set', ... (2 bytes))
+1794560332: Sending PUBACK to temp_sensor_01 (m41, rc135)
+1794560333: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m5, 'home/hallway/motion', ... (8 bytes))
+1794560333: Sending PUBACK to motion_sensor_01 (m5, rc16)
+1794560333: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m42, 'home/livingroom/plug/set', ... (2 bytes))
+1794560333: Sending PUBACK to temp_sensor_01 (m42, rc135)
+1794560333: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m43, 'home/livingroom/plug/set', ... (2 bytes))
+1794560333: Sending PUBACK to temp_sensor_01 (m43, rc135)
+1794560334: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m44, 'home/livingroom/plug/set', ... (2 bytes))
+1794560334: Sending PUBACK to temp_sensor_01 (m44, rc135)
+1794560335: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m45, 'home/livingroom/plug/set', ... (2 bytes))
+1794560335: Sending PUBACK to temp_sensor_01 (m45, rc135)
+1794560335: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m13, 'home/livingroom/humidity', ... (4 bytes))
+1794560335: Sending PUBACK to humidity_sensor_01 (m13, rc16)
+1794560336: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m46, 'home/livingroom/plug/set', ... (2 bytes))
+1794560336: Sending PUBACK to temp_sensor_01 (m46, rc135)
+1794560336: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m6, 'home/hallway/motion', ... (5 bytes))
+1794560336: Sending PUBACK to motion_sensor_01 (m6, rc16)
+1794560336: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m47, 'home/livingroom/plug/set', ... (2 bytes))
+1794560336: Sending PUBACK to temp_sensor_01 (m47, rc135)
+1794560337: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m48, 'home/livingroom/plug/set', ... (2 bytes))
+1794560337: Sending PUBACK to temp_sensor_01 (m48, rc135)
+1794560338: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m49, 'home/livingroom/plug/set', ... (2 bytes))
+1794560338: Sending PUBACK to temp_sensor_01 (m49, rc135)
+1794560338: Received PINGREQ from temp_sensor_01
+1794560338: Sending PINGRESP to temp_sensor_01
+1794560338: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m50, 'home/livingroom/plug/set', ... (2 bytes))
+1794560338: Sending PUBACK to temp_sensor_01 (m50, rc135)
+1794560339: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m51, 'home/livingroom/plug/set', ... (2 bytes))
+1794560339: Sending PUBACK to temp_sensor_01 (m51, rc135)
+1794560340: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m52, 'home/livingroom/plug/set', ... (2 bytes))
+1794560340: Sending PUBACK to temp_sensor_01 (m52, rc135)
+1794560341: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m53, 'home/livingroom/plug/set', ... (2 bytes))
+1794560341: Sending PUBACK to temp_sensor_01 (m53, rc135)
+1794560341: Received PUBLISH from smart_plug_01 (d0, q1, r0, m4, 'home/livingroom/plug/state', ... (3 bytes))
+1794560341: Sending PUBACK to smart_plug_01 (m4, rc16)
+1794560341: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m54, 'home/livingroom/plug/set', ... (2 bytes))
+1794560341: Sending PUBACK to temp_sensor_01 (m54, rc135)
+1794560342: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m14, 'home/livingroom/humidity', ... (4 bytes))
+1794560342: Sending PUBACK to humidity_sensor_01 (m14, rc16)
+1794560342: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m55, 'home/livingroom/plug/set', ... (2 bytes))
+1794560342: Sending PUBACK to temp_sensor_01 (m55, rc135)
+1794560343: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m56, 'home/livingroom/plug/set', ... (2 bytes))
+1794560343: Sending PUBACK to temp_sensor_01 (m56, rc135)
+1794560343: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m57, 'home/livingroom/plug/set', ... (2 bytes))
+1794560343: Sending PUBACK to temp_sensor_01 (m57, rc135)
+1794560344: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m58, 'home/livingroom/plug/set', ... (2 bytes))
+1794560344: Sending PUBACK to temp_sensor_01 (m58, rc135)
+1794560345: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m59, 'home/livingroom/plug/set', ... (2 bytes))
+1794560345: Sending PUBACK to temp_sensor_01 (m59, rc135)
+1794560346: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m60, 'home/livingroom/plug/set', ... (2 bytes))
+1794560346: Sending PUBACK to temp_sensor_01 (m60, rc135)
+1794560346: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m61, 'home/livingroom/plug/set', ... (2 bytes))
+1794560346: Sending PUBACK to temp_sensor_01 (m61, rc135)
+1794560347: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m62, 'home/livingroom/plug/set', ... (2 bytes))
+1794560347: Sending PUBACK to temp_sensor_01 (m62, rc135)
+1794560348: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m63, 'home/livingroom/plug/set', ... (2 bytes))
+1794560348: Sending PUBACK to temp_sensor_01 (m63, rc135)
+1794560348: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m64, 'home/livingroom/plug/set', ... (2 bytes))
+1794560348: Sending PUBACK to temp_sensor_01 (m64, rc135)
+1794560349: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m15, 'home/livingroom/humidity', ... (4 bytes))
+1794560349: Sending PUBACK to humidity_sensor_01 (m15, rc16)
+1794560349: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m65, 'home/livingroom/plug/set', ... (2 bytes))
+1794560349: Sending PUBACK to temp_sensor_01 (m65, rc135)
+1794560350: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m66, 'home/livingroom/plug/set', ... (2 bytes))
+1794560350: Sending PUBACK to temp_sensor_01 (m66, rc135)
+1794560351: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m67, 'home/livingroom/plug/set', ... (2 bytes))
+1794560351: Sending PUBACK to temp_sensor_01 (m67, rc135)
+1794560351: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m68, 'home/livingroom/plug/set', ... (2 bytes))
+1794560351: Sending PUBACK to temp_sensor_01 (m68, rc135)
+1794560352: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m69, 'home/livingroom/plug/set', ... (2 bytes))
+1794560352: Sending PUBACK to temp_sensor_01 (m69, rc135)
+1794560353: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m70, 'home/livingroom/plug/set', ... (2 bytes))
+1794560353: Sending PUBACK to temp_sensor_01 (m70, rc135)
+1794560353: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m71, 'home/livingroom/plug/set', ... (2 bytes))
+1794560353: Sending PUBACK to temp_sensor_01 (m71, rc135)
+1794560354: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m72, 'home/livingroom/plug/set', ... (2 bytes))
+1794560354: Sending PUBACK to temp_sensor_01 (m72, rc135)
+1794560355: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m73, 'home/livingroom/plug/set', ... (2 bytes))
+1794560355: Sending PUBACK to temp_sensor_01 (m73, rc135)
+1794560356: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m74, 'home/livingroom/plug/set', ... (2 bytes))
+1794560356: Sending PUBACK to temp_sensor_01 (m74, rc135)
+1794560356: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m16, 'home/livingroom/humidity', ... (4 bytes))
+1794560356: Sending PUBACK to humidity_sensor_01 (m16, rc16)
+1794560356: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m75, 'home/livingroom/plug/set', ... (2 bytes))
+1794560356: Sending PUBACK to temp_sensor_01 (m75, rc135)
+1794560356: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m7, 'home/hallway/motion', ... (8 bytes))
+1794560356: Sending PUBACK to motion_sensor_01 (m7, rc16)
+1794560357: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m76, 'home/livingroom/plug/set', ... (2 bytes))
+1794560357: Sending PUBACK to temp_sensor_01 (m76, rc135)
+1794560358: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m77, 'home/livingroom/plug/set', ... (2 bytes))
+1794560358: Sending PUBACK to temp_sensor_01 (m77, rc135)
+1794560358: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m78, 'home/livingroom/plug/set', ... (2 bytes))
+1794560358: Sending PUBACK to temp_sensor_01 (m78, rc135)
+1794560359: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m79, 'home/livingroom/plug/set', ... (2 bytes))
+1794560359: Sending PUBACK to temp_sensor_01 (m79, rc135)
+1794560360: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m80, 'home/livingroom/plug/set', ... (2 bytes))
+1794560360: Sending PUBACK to temp_sensor_01 (m80, rc135)
+1794560361: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m81, 'home/livingroom/plug/set', ... (2 bytes))
+1794560361: Sending PUBACK to temp_sensor_01 (m81, rc135)
+1794560361: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m8, 'home/hallway/motion', ... (5 bytes))
+1794560361: Sending PUBACK to motion_sensor_01 (m8, rc16)
+1794560361: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m82, 'home/livingroom/plug/set', ... (2 bytes))
+1794560361: Sending PUBACK to temp_sensor_01 (m82, rc135)
+1794560362: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m83, 'home/livingroom/plug/set', ... (2 bytes))
+1794560362: Sending PUBACK to temp_sensor_01 (m83, rc135)
+1794560363: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m84, 'home/livingroom/plug/set', ... (2 bytes))
+1794560363: Sending PUBACK to temp_sensor_01 (m84, rc135)
+1794560363: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m17, 'home/livingroom/humidity', ... (4 bytes))
+1794560363: Sending PUBACK to humidity_sensor_01 (m17, rc16)
+1794560363: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m85, 'home/livingroom/plug/set', ... (2 bytes))
+1794560363: Sending PUBACK to temp_sensor_01 (m85, rc135)
+1794560364: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m86, 'home/livingroom/plug/set', ... (2 bytes))
+1794560364: Sending PUBACK to temp_sensor_01 (m86, rc135)
+1794560365: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m87, 'home/livingroom/plug/set', ... (2 bytes))
+1794560365: Sending PUBACK to temp_sensor_01 (m87, rc135)
+1794560366: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m88, 'home/livingroom/plug/set', ... (2 bytes))
+1794560366: Sending PUBACK to temp_sensor_01 (m88, rc135)
+1794560366: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m89, 'home/livingroom/plug/set', ... (2 bytes))
+1794560366: Sending PUBACK to temp_sensor_01 (m89, rc135)
+1794560367: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m90, 'home/livingroom/plug/set', ... (2 bytes))
+1794560367: Sending PUBACK to temp_sensor_01 (m90, rc135)
+1794560368: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m91, 'home/livingroom/plug/set', ... (2 bytes))
+1794560368: Sending PUBACK to temp_sensor_01 (m91, rc135)
+1794560368: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m92, 'home/livingroom/plug/set', ... (2 bytes))
+1794560368: Sending PUBACK to temp_sensor_01 (m92, rc135)
+1794560369: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m93, 'home/livingroom/plug/set', ... (2 bytes))
+1794560369: Sending PUBACK to temp_sensor_01 (m93, rc135)
+1794560370: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m94, 'home/livingroom/plug/set', ... (2 bytes))
+1794560370: Sending PUBACK to temp_sensor_01 (m94, rc135)
+1794560370: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m18, 'home/livingroom/humidity', ... (4 bytes))
+1794560370: Sending PUBACK to humidity_sensor_01 (m18, rc16)
+1794560371: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m95, 'home/livingroom/plug/set', ... (2 bytes))
+1794560371: Sending PUBACK to temp_sensor_01 (m95, rc135)
+1794560371: Received PINGREQ from smart_plug_01
+1794560371: Sending PINGRESP to smart_plug_01
+1794560371: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m96, 'home/livingroom/plug/set', ... (2 bytes))
+1794560371: Sending PUBACK to temp_sensor_01 (m96, rc135)
+1794560372: Received PINGREQ from motion_sensor_01
+1794560372: Sending PINGRESP to motion_sensor_01
+1794560372: Received PINGREQ from humidity_sensor_01
+1794560372: Sending PINGRESP to humidity_sensor_01
+1794560372: Denied PUBLISH from temp_sensor_01 (d0, q1, r0, m97, 'home/livingroom/plug/set', ... (2 bytes))
+1794560372: Sending PUBACK to temp_sensor_01 (m97, rc135)
+1794560373: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m98, 'home/livingroom/temp', ... (4 bytes))
+1794560373: Sending PUBACK to temp_sensor_01 (m98, rc16)
+1794560377: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m19, 'home/livingroom/humidity', ... (4 bytes))
+1794560377: Sending PUBACK to humidity_sensor_01 (m19, rc16)
+1794560378: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m99, 'home/livingroom/temp', ... (4 bytes))
+1794560378: Sending PUBACK to temp_sensor_01 (m99, rc16)
+1794560383: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m100, 'home/livingroom/temp', ... (4 bytes))
+1794560383: Sending PUBACK to temp_sensor_01 (m100, rc16)
+1794560384: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m20, 'home/livingroom/humidity', ... (4 bytes))
+1794560384: Sending PUBACK to humidity_sensor_01 (m20, rc16)
+1794560386: Received PUBLISH from smart_plug_01 (d0, q1, r0, m5, 'home/livingroom/plug/state', ... (3 bytes))
+1794560386: Sending PUBACK to smart_plug_01 (m5, rc16)
+1794560387: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m9, 'home/hallway/motion', ... (8 bytes))
+1794560387: Sending PUBACK to motion_sensor_01 (m9, rc16)
+1794560388: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m101, 'home/livingroom/temp', ... (4 bytes))
+1794560388: Sending PUBACK to temp_sensor_01 (m101, rc16)
+1794560391: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m21, 'home/livingroom/humidity', ... (4 bytes))
+1794560391: Sending PUBACK to humidity_sensor_01 (m21, rc16)
+1794560391: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m10, 'home/hallway/motion', ... (5 bytes))
+1794560391: Sending PUBACK to motion_sensor_01 (m10, rc16)
+1794560393: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m102, 'home/livingroom/temp', ... (4 bytes))
+1794560393: Sending PUBACK to temp_sensor_01 (m102, rc16)
+1794560398: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m103, 'home/livingroom/temp', ... (4 bytes))
+1794560398: Sending PUBACK to temp_sensor_01 (m103, rc16)
+1794560398: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m22, 'home/livingroom/humidity', ... (4 bytes))
+1794560398: Sending PUBACK to humidity_sensor_01 (m22, rc16)
+1794560399: Received PINGREQ from temp_sensor_01
+1794560399: Sending PINGRESP to temp_sensor_01
+1794560403: Received DISCONNECT from temp_sensor_01
+1794560403: Client temp_sensor_01 [127.0.0.1:62136] disconnected.
+1794560403: Client smart_plug_01 [127.0.0.1:49756] disconnected: connection closed by client.
+1794560403: Client motion_sensor_01 [127.0.0.1:49753] disconnected: connection closed by client.
+1794560403: Client humidity_sensor_01 [127.0.0.1:49761] disconnected: connection closed by client.

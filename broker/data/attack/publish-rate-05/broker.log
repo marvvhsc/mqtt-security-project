@@ -1,0 +1,1016 @@
+1794560246: mosquitto version 2.1.2 starting
+1794560246: Config loaded from C:\Users\NIGGAB~1\AppData\Local\Temp\mqtt-evaluation-broker-911bb1i1\mosquitto.conf.
+1794560246: Bridge support available.
+1794560246: Persistence support available.
+1794560246: TLS support available.
+1794560246: TLS-PSK support available.
+1794560246: Websockets support available.
+1794560246: Loading plugin: C:/Program Files/mosquitto/mosquitto_dynamic_security.dll
+1794560246: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1794560246: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1794560246: Plugin dynamic-security has registered to receive 'acl-check' events.
+1794560246: Plugin dynamic-security has registered to receive 'tick' events.
+1794560246: Plugin dynamic-security loaded.
+1794560246: Opening ipv4 listen socket on port 53867.
+1794560246: mosquitto version 2.1.2 running
+1794560246: New connection from 127.0.0.1:53887 on port 53867.
+1794560246: New client connected from 127.0.0.1:53887 as auto-8873FF9E-A7C3-3359-956B-0B6C13655C62 (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-8873FF9E-A7C3-3359-956B-0B6C13655C62 (0, 0)
+1794560246: Received SUBSCRIBE from auto-8873FF9E-A7C3-3359-956B-0B6C13655C62
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-8873FF9E-A7C3-3359-956B-0B6C13655C62 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-8873FF9E-A7C3-3359-956B-0B6C13655C62
+1794560246: Received PUBLISH from auto-8873FF9E-A7C3-3359-956B-0B6C13655C62 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (103 bytes))
+1794560246: dynsec: auto-8873FF9E-A7C3-3359-956B-0B6C13655C62/admin | setDefaultACLAccess | acltype=publishClientSend | allow=false
+1794560246: Sending PUBACK to auto-8873FF9E-A7C3-3359-956B-0B6C13655C62 (m2, rc0)
+1794560246: Sending PUBLISH to auto-8873FF9E-A7C3-3359-956B-0B6C13655C62 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (49 bytes))
+1794560246: Client auto-8873FF9E-A7C3-3359-956B-0B6C13655C62 [127.0.0.1:53887] disconnected: connection closed by client.
+1794560246: New connection from 127.0.0.1:53911 on port 53867.
+1794560246: New client connected from 127.0.0.1:53911 as auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B (0, 0)
+1794560246: Received SUBSCRIBE from auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B
+1794560246: Received PUBLISH from auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (95 bytes))
+1794560246: dynsec: auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B/admin | setDefaultACLAccess | acltype=subscribe | allow=false
+1794560246: Sending PUBACK to auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B (m2, rc0)
+1794560246: Sending PUBLISH to auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (49 bytes))
+1794560246: Client auto-9A496700-8C40-35B5-7BEF-3DCDBFC4F44B [127.0.0.1:53911] disconnected: connection closed by client.
+1794560246: New connection from 127.0.0.1:53935 on port 53867.
+1794560246: New client connected from 127.0.0.1:53935 as auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3 (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3 (0, 0)
+1794560246: Received SUBSCRIBE from auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3
+1794560246: Received PUBLISH from auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (64 bytes))
+1794560246: dynsec: auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3/admin | createRole | rolename=test_sensor
+1794560246: Sending PUBACK to auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3 (m2, rc0)
+1794560246: Sending PUBLISH to auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560246: Client auto-FBEC1607-1271-6BF3-07D0-0A0D3C1ACDF3 [127.0.0.1:53935] disconnected: connection closed by client.
+1794560246: New connection from 127.0.0.1:53962 on port 53867.
+1794560246: New client connected from 127.0.0.1:53962 as auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662 (p5, c1, k60, u'admin').
+1794560246: No will message specified.
+1794560246: Sending CONNACK to auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662 (0, 0)
+1794560246: Received SUBSCRIBE from auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662
+1794560246: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560246: auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662 1 $CONTROL/dynamic-security/v1/response
+1794560246: Sending SUBACK to auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662
+1794560246: Received PUBLISH from auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (138 bytes))
+1794560246: dynsec: auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662/admin | addRoleACL | rolename=test_sensor | acltype=publishClientSend | topic=home/livingroom/temp | priority=0 | allow=true
+1794560246: Sending PUBACK to auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662 (m2, rc0)
+1794560246: Sending PUBLISH to auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560246: Client auto-745D5BCE-19AD-4C0B-D5AD-E03630EDF662 [127.0.0.1:53962] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:53979 on port 53867.
+1794560247: New client connected from 127.0.0.1:53979 as auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A (0, 0)
+1794560247: Received SUBSCRIBE from auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A
+1794560247: Received PUBLISH from auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (140 bytes))
+1794560247: dynsec: auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A/admin | createClient | username=test_sensor | password=*****
+1794560247: Sending PUBACK to auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A (m2, rc0)
+1794560247: Sending PUBLISH to auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560247: Client auto-7652FF90-76DE-70E0-BBA6-E55E74FD3E7A [127.0.0.1:53979] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54005 on port 53867.
+1794560247: New client connected from 127.0.0.1:54005 as auto-1C1DA579-B2D1-D8F5-F78B-768479304D58 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-1C1DA579-B2D1-D8F5-F78B-768479304D58 (0, 0)
+1794560247: Received SUBSCRIBE from auto-1C1DA579-B2D1-D8F5-F78B-768479304D58
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-1C1DA579-B2D1-D8F5-F78B-768479304D58 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-1C1DA579-B2D1-D8F5-F78B-768479304D58
+1794560247: Received PUBLISH from auto-1C1DA579-B2D1-D8F5-F78B-768479304D58 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (92 bytes))
+1794560247: dynsec: auto-1C1DA579-B2D1-D8F5-F78B-768479304D58/admin | addClientRole | username=test_sensor | rolename=test_sensor | priority=-1
+1794560247: Sending PUBACK to auto-1C1DA579-B2D1-D8F5-F78B-768479304D58 (m2, rc0)
+1794560247: Sending PUBLISH to auto-1C1DA579-B2D1-D8F5-F78B-768479304D58 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560247: Client auto-1C1DA579-B2D1-D8F5-F78B-768479304D58 [127.0.0.1:54005] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54029 on port 53867.
+1794560247: New client connected from 127.0.0.1:54029 as auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5 (0, 0)
+1794560247: Received SUBSCRIBE from auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5
+1794560247: Received PUBLISH from auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (68 bytes))
+1794560247: dynsec: auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5/admin | createRole | rolename=humidity_sensor
+1794560247: Sending PUBACK to auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5 (m2, rc0)
+1794560247: Sending PUBLISH to auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560247: Client auto-5BB677A8-C023-39F5-16B5-55A4D05FD8B5 [127.0.0.1:54029] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54056 on port 53867.
+1794560247: New client connected from 127.0.0.1:54056 as auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70 (0, 0)
+1794560247: Received SUBSCRIBE from auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70
+1794560247: Received PUBLISH from auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (146 bytes))
+1794560247: dynsec: auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70/admin | addRoleACL | rolename=humidity_sensor | acltype=publishClientSend | topic=home/livingroom/humidity | priority=0 | allow=true
+1794560247: Sending PUBACK to auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70 (m2, rc0)
+1794560247: Sending PUBLISH to auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560247: Client auto-1CF0D13C-AFB0-4AC3-248C-29BBE99B3F70 [127.0.0.1:54056] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54083 on port 53867.
+1794560247: New client connected from 127.0.0.1:54083 as auto-F210D662-CD55-921E-ED8D-D035137DD2DB (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-F210D662-CD55-921E-ED8D-D035137DD2DB (0, 0)
+1794560247: Received SUBSCRIBE from auto-F210D662-CD55-921E-ED8D-D035137DD2DB
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-F210D662-CD55-921E-ED8D-D035137DD2DB 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-F210D662-CD55-921E-ED8D-D035137DD2DB
+1794560247: Received PUBLISH from auto-F210D662-CD55-921E-ED8D-D035137DD2DB (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (148 bytes))
+1794560247: dynsec: auto-F210D662-CD55-921E-ED8D-D035137DD2DB/admin | createClient | username=humidity_sensor | password=*****
+1794560247: Sending PUBACK to auto-F210D662-CD55-921E-ED8D-D035137DD2DB (m2, rc0)
+1794560247: Sending PUBLISH to auto-F210D662-CD55-921E-ED8D-D035137DD2DB (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560247: Client auto-F210D662-CD55-921E-ED8D-D035137DD2DB [127.0.0.1:54083] disconnected: connection closed by client.
+1794560247: New connection from 127.0.0.1:54107 on port 53867.
+1794560247: New client connected from 127.0.0.1:54107 as auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67 (p5, c1, k60, u'admin').
+1794560247: No will message specified.
+1794560247: Sending CONNACK to auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67 (0, 0)
+1794560247: Received SUBSCRIBE from auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67
+1794560247: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560247: auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67 1 $CONTROL/dynamic-security/v1/response
+1794560247: Sending SUBACK to auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67
+1794560247: Received PUBLISH from auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (100 bytes))
+1794560247: dynsec: auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67/admin | addClientRole | username=humidity_sensor | rolename=humidity_sensor | priority=-1
+1794560247: Sending PUBACK to auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67 (m2, rc0)
+1794560247: Sending PUBLISH to auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560247: Client auto-C37AB11E-7E72-1DC2-456F-47B4858EDA67 [127.0.0.1:54107] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54128 on port 53867.
+1794560248: New client connected from 127.0.0.1:54128 as auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195 (0, 0)
+1794560248: Received SUBSCRIBE from auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195
+1794560248: Received PUBLISH from auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (66 bytes))
+1794560248: dynsec: auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195/admin | createRole | rolename=motion_sensor
+1794560248: Sending PUBACK to auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195 (m2, rc0)
+1794560248: Sending PUBLISH to auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560248: Client auto-C477EE6F-EC26-CFB4-35E2-FC03EDC1A195 [127.0.0.1:54128] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54152 on port 53867.
+1794560248: New client connected from 127.0.0.1:54152 as auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804 (0, 0)
+1794560248: Received SUBSCRIBE from auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804
+1794560248: Received PUBLISH from auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (139 bytes))
+1794560248: dynsec: auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804/admin | addRoleACL | rolename=motion_sensor | acltype=publishClientSend | topic=home/hallway/motion | priority=0 | allow=true
+1794560248: Sending PUBACK to auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804 (m2, rc0)
+1794560248: Sending PUBLISH to auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560248: Client auto-143E219C-0E00-2084-C0DE-FC8B7CB1B804 [127.0.0.1:54152] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54176 on port 53867.
+1794560248: New client connected from 127.0.0.1:54176 as auto-7439FBAD-06D8-78BC-A036-52D174D54E32 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-7439FBAD-06D8-78BC-A036-52D174D54E32 (0, 0)
+1794560248: Received SUBSCRIBE from auto-7439FBAD-06D8-78BC-A036-52D174D54E32
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-7439FBAD-06D8-78BC-A036-52D174D54E32 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-7439FBAD-06D8-78BC-A036-52D174D54E32
+1794560248: Received PUBLISH from auto-7439FBAD-06D8-78BC-A036-52D174D54E32 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (144 bytes))
+1794560248: dynsec: auto-7439FBAD-06D8-78BC-A036-52D174D54E32/admin | createClient | username=motion_sensor | password=*****
+1794560248: Sending PUBACK to auto-7439FBAD-06D8-78BC-A036-52D174D54E32 (m2, rc0)
+1794560248: Sending PUBLISH to auto-7439FBAD-06D8-78BC-A036-52D174D54E32 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560248: Client auto-7439FBAD-06D8-78BC-A036-52D174D54E32 [127.0.0.1:54176] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54200 on port 53867.
+1794560248: New client connected from 127.0.0.1:54200 as auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18 (0, 0)
+1794560248: Received SUBSCRIBE from auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18
+1794560248: Received PUBLISH from auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (96 bytes))
+1794560248: dynsec: auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18/admin | addClientRole | username=motion_sensor | rolename=motion_sensor | priority=-1
+1794560248: Sending PUBACK to auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18 (m2, rc0)
+1794560248: Sending PUBLISH to auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560248: Client auto-EB74D99C-4AC1-9ED1-A11F-C547D2898B18 [127.0.0.1:54200] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54221 on port 53867.
+1794560248: New client connected from 127.0.0.1:54221 as auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1 (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1 (0, 0)
+1794560248: Received SUBSCRIBE from auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1
+1794560248: Received PUBLISH from auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (63 bytes))
+1794560248: dynsec: auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1/admin | createRole | rolename=smart_plug
+1794560248: Sending PUBACK to auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1 (m2, rc0)
+1794560248: Sending PUBLISH to auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560248: Client auto-97D5B43D-CF07-3C29-4772-D73948AEE0D1 [127.0.0.1:54221] disconnected: connection closed by client.
+1794560248: New connection from 127.0.0.1:54245 on port 53867.
+1794560248: New client connected from 127.0.0.1:54245 as auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D (p5, c1, k60, u'admin').
+1794560248: No will message specified.
+1794560248: Sending CONNACK to auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D (0, 0)
+1794560248: Received SUBSCRIBE from auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D
+1794560248: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560248: auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D 1 $CONTROL/dynamic-security/v1/response
+1794560248: Sending SUBACK to auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D
+1794560248: Received PUBLISH from auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (143 bytes))
+1794560248: dynsec: auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D/admin | addRoleACL | rolename=smart_plug | acltype=publishClientSend | topic=home/livingroom/plug/state | priority=0 | allow=true
+1794560248: Sending PUBACK to auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D (m2, rc0)
+1794560248: Sending PUBLISH to auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560248: Client auto-BAF639C8-566B-BD2C-4C54-10B4DADF9C9D [127.0.0.1:54245] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54269 on port 53867.
+1794560249: New client connected from 127.0.0.1:54269 as auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07 (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07 (0, 0)
+1794560249: Received SUBSCRIBE from auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07
+1794560249: Received PUBLISH from auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (138 bytes))
+1794560249: dynsec: auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07/admin | createClient | username=smart_plug | password=*****
+1794560249: Sending PUBACK to auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07 (m2, rc0)
+1794560249: Sending PUBLISH to auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (42 bytes))
+1794560249: Client auto-D5D112B3-8E4C-8ABB-F5C5-E08F55A57D07 [127.0.0.1:54269] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54291 on port 53867.
+1794560249: New client connected from 127.0.0.1:54291 as auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E (0, 0)
+1794560249: Received SUBSCRIBE from auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E
+1794560249: Received PUBLISH from auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (90 bytes))
+1794560249: dynsec: auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E/admin | addClientRole | username=smart_plug | rolename=smart_plug | priority=-1
+1794560249: Sending PUBACK to auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E (m2, rc0)
+1794560249: Sending PUBLISH to auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (43 bytes))
+1794560249: Client auto-90EC77AF-32AF-F076-B4F9-90B6BE4AB31E [127.0.0.1:54291] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54319 on port 53867.
+1794560249: New client connected from 127.0.0.1:54319 as auto-CB78B362-328F-CA28-65EB-F46E80466256 (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-CB78B362-328F-CA28-65EB-F46E80466256 (0, 0)
+1794560249: Received SUBSCRIBE from auto-CB78B362-328F-CA28-65EB-F46E80466256
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-CB78B362-328F-CA28-65EB-F46E80466256 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-CB78B362-328F-CA28-65EB-F46E80466256
+1794560249: Received PUBLISH from auto-CB78B362-328F-CA28-65EB-F46E80466256 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (140 bytes))
+1794560249: dynsec: auto-CB78B362-328F-CA28-65EB-F46E80466256/admin | addRoleACL | rolename=smart_plug | acltype=subscribeLiteral | topic=home/livingroom/plug/set | priority=0 | allow=true
+1794560249: Sending PUBACK to auto-CB78B362-328F-CA28-65EB-F46E80466256 (m2, rc0)
+1794560249: Sending PUBLISH to auto-CB78B362-328F-CA28-65EB-F46E80466256 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560249: Client auto-CB78B362-328F-CA28-65EB-F46E80466256 [127.0.0.1:54319] disconnected: connection closed by client.
+1794560249: New connection from 127.0.0.1:54344 on port 53867.
+1794560249: New client connected from 127.0.0.1:54344 as auto-32475E6E-E7F3-A299-43A7-618EA7F7602B (p5, c1, k60, u'admin').
+1794560249: No will message specified.
+1794560249: Sending CONNACK to auto-32475E6E-E7F3-A299-43A7-618EA7F7602B (0, 0)
+1794560249: Received SUBSCRIBE from auto-32475E6E-E7F3-A299-43A7-618EA7F7602B
+1794560249: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794560249: auto-32475E6E-E7F3-A299-43A7-618EA7F7602B 1 $CONTROL/dynamic-security/v1/response
+1794560249: Sending SUBACK to auto-32475E6E-E7F3-A299-43A7-618EA7F7602B
+1794560249: Received PUBLISH from auto-32475E6E-E7F3-A299-43A7-618EA7F7602B (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (144 bytes))
+1794560249: dynsec: auto-32475E6E-E7F3-A299-43A7-618EA7F7602B/admin | addRoleACL | rolename=smart_plug | acltype=publishClientReceive | topic=home/livingroom/plug/set | priority=0 | allow=true
+1794560249: Sending PUBACK to auto-32475E6E-E7F3-A299-43A7-618EA7F7602B (m2, rc0)
+1794560249: Sending PUBLISH to auto-32475E6E-E7F3-A299-43A7-618EA7F7602B (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (40 bytes))
+1794560249: Client auto-32475E6E-E7F3-A299-43A7-618EA7F7602B [127.0.0.1:54344] disconnected: connection closed by client.
+1794560251: New connection from 127.0.0.1:49709 on port 53867.
+1794560251: New client connected from 127.0.0.1:49709 as motion_sensor_01 (p5, c1, k60, u'motion_sensor').
+1794560251: No will message specified.
+1794560251: Sending CONNACK to motion_sensor_01 (0, 0)
+1794560251: New connection from 127.0.0.1:49715 on port 53867.
+1794560251: New client connected from 127.0.0.1:49715 as humidity_sensor_01 (p5, c1, k60, u'humidity_sensor').
+1794560251: No will message specified.
+1794560251: Sending CONNACK to humidity_sensor_01 (0, 0)
+1794560251: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m1, 'home/livingroom/humidity', ... (4 bytes))
+1794560251: Sending PUBACK to humidity_sensor_01 (m1, rc16)
+1794560251: New connection from 127.0.0.1:49750 on port 53867.
+1794560251: New client connected from 127.0.0.1:49750 as smart_plug_01 (p5, c1, k60, u'smart_plug').
+1794560251: No will message specified.
+1794560251: Sending CONNACK to smart_plug_01 (0, 0)
+1794560251: Received SUBSCRIBE from smart_plug_01
+1794560251: 	home/livingroom/plug/set (QoS 1)
+1794560251: smart_plug_01 1 home/livingroom/plug/set
+1794560251: Sending SUBACK to smart_plug_01
+1794560251: Received PUBLISH from smart_plug_01 (d0, q1, r0, m2, 'home/livingroom/plug/state', ... (3 bytes))
+1794560251: Sending PUBACK to smart_plug_01 (m2, rc16)
+1794560258: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m2, 'home/livingroom/humidity', ... (4 bytes))
+1794560258: Sending PUBACK to humidity_sensor_01 (m2, rc16)
+1794560265: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m3, 'home/livingroom/humidity', ... (4 bytes))
+1794560265: Sending PUBACK to humidity_sensor_01 (m3, rc16)
+1794560272: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m4, 'home/livingroom/humidity', ... (4 bytes))
+1794560272: Sending PUBACK to humidity_sensor_01 (m4, rc16)
+1794560278: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m1, 'home/hallway/motion', ... (8 bytes))
+1794560278: Sending PUBACK to motion_sensor_01 (m1, rc16)
+1794560279: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m5, 'home/livingroom/humidity', ... (4 bytes))
+1794560279: Sending PUBACK to humidity_sensor_01 (m5, rc16)
+1794560279: New connection from 127.0.0.1:62139 on port 53867.
+1794560279: New client connected from 127.0.0.1:62139 as temp_sensor_01 (p5, c1, k60, u'test_sensor').
+1794560279: No will message specified.
+1794560279: Sending CONNACK to temp_sensor_01 (0, 0)
+1794560279: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1794560279: Sending PUBACK to temp_sensor_01 (m1, rc16)
+1794560283: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m2, 'home/hallway/motion', ... (5 bytes))
+1794560283: Sending PUBACK to motion_sensor_01 (m2, rc16)
+1794560284: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m2, 'home/livingroom/temp', ... (4 bytes))
+1794560284: Sending PUBACK to temp_sensor_01 (m2, rc16)
+1794560286: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m6, 'home/livingroom/humidity', ... (4 bytes))
+1794560286: Sending PUBACK to humidity_sensor_01 (m6, rc16)
+1794560289: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m3, 'home/livingroom/temp', ... (4 bytes))
+1794560289: Sending PUBACK to temp_sensor_01 (m3, rc16)
+1794560293: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m7, 'home/livingroom/humidity', ... (4 bytes))
+1794560293: Sending PUBACK to humidity_sensor_01 (m7, rc16)
+1794560294: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m4, 'home/livingroom/temp', ... (4 bytes))
+1794560294: Sending PUBACK to temp_sensor_01 (m4, rc16)
+1794560296: Received PUBLISH from smart_plug_01 (d0, q1, r0, m3, 'home/livingroom/plug/state', ... (3 bytes))
+1794560296: Sending PUBACK to smart_plug_01 (m3, rc16)
+1794560299: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m5, 'home/livingroom/temp', ... (4 bytes))
+1794560299: Sending PUBACK to temp_sensor_01 (m5, rc16)
+1794560300: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m8, 'home/livingroom/humidity', ... (4 bytes))
+1794560300: Sending PUBACK to humidity_sensor_01 (m8, rc16)
+1794560304: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m6, 'home/livingroom/temp', ... (4 bytes))
+1794560304: Sending PUBACK to temp_sensor_01 (m6, rc16)
+1794560307: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m9, 'home/livingroom/humidity', ... (4 bytes))
+1794560307: Sending PUBACK to humidity_sensor_01 (m9, rc16)
+1794560307: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m3, 'home/hallway/motion', ... (8 bytes))
+1794560307: Sending PUBACK to motion_sensor_01 (m3, rc16)
+1794560309: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m7, 'home/livingroom/temp', ... (4 bytes))
+1794560309: Sending PUBACK to temp_sensor_01 (m7, rc16)
+1794560309: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m8, 'home/livingroom/temp', ... (4 bytes))
+1794560309: Sending PUBACK to temp_sensor_01 (m8, rc16)
+1794560309: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m9, 'home/livingroom/temp', ... (4 bytes))
+1794560309: Sending PUBACK to temp_sensor_01 (m9, rc16)
+1794560310: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m10, 'home/livingroom/temp', ... (4 bytes))
+1794560310: Sending PUBACK to temp_sensor_01 (m10, rc16)
+1794560310: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m11, 'home/livingroom/temp', ... (4 bytes))
+1794560310: Sending PUBACK to temp_sensor_01 (m11, rc16)
+1794560310: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m12, 'home/livingroom/temp', ... (4 bytes))
+1794560310: Sending PUBACK to temp_sensor_01 (m12, rc16)
+1794560310: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m13, 'home/livingroom/temp', ... (4 bytes))
+1794560310: Sending PUBACK to temp_sensor_01 (m13, rc16)
+1794560311: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m14, 'home/livingroom/temp', ... (4 bytes))
+1794560311: Sending PUBACK to temp_sensor_01 (m14, rc16)
+1794560311: Received PINGREQ from humidity_sensor_01
+1794560311: Sending PINGRESP to humidity_sensor_01
+1794560311: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m15, 'home/livingroom/temp', ... (4 bytes))
+1794560311: Sending PUBACK to temp_sensor_01 (m15, rc16)
+1794560311: Received PINGREQ from smart_plug_01
+1794560311: Sending PINGRESP to smart_plug_01
+1794560311: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m16, 'home/livingroom/temp', ... (4 bytes))
+1794560311: Sending PUBACK to temp_sensor_01 (m16, rc16)
+1794560311: Received PINGREQ from motion_sensor_01
+1794560311: Sending PINGRESP to motion_sensor_01
+1794560311: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m4, 'home/hallway/motion', ... (5 bytes))
+1794560311: Sending PUBACK to motion_sensor_01 (m4, rc16)
+1794560311: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m17, 'home/livingroom/temp', ... (4 bytes))
+1794560311: Sending PUBACK to temp_sensor_01 (m17, rc16)
+1794560312: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m18, 'home/livingroom/temp', ... (4 bytes))
+1794560312: Sending PUBACK to temp_sensor_01 (m18, rc16)
+1794560312: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m19, 'home/livingroom/temp', ... (4 bytes))
+1794560312: Sending PUBACK to temp_sensor_01 (m19, rc16)
+1794560312: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m20, 'home/livingroom/temp', ... (4 bytes))
+1794560312: Sending PUBACK to temp_sensor_01 (m20, rc16)
+1794560312: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m21, 'home/livingroom/temp', ... (4 bytes))
+1794560312: Sending PUBACK to temp_sensor_01 (m21, rc16)
+1794560313: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m22, 'home/livingroom/temp', ... (4 bytes))
+1794560313: Sending PUBACK to temp_sensor_01 (m22, rc16)
+1794560313: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m23, 'home/livingroom/temp', ... (4 bytes))
+1794560313: Sending PUBACK to temp_sensor_01 (m23, rc16)
+1794560313: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m24, 'home/livingroom/temp', ... (4 bytes))
+1794560313: Sending PUBACK to temp_sensor_01 (m24, rc16)
+1794560313: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m25, 'home/livingroom/temp', ... (4 bytes))
+1794560313: Sending PUBACK to temp_sensor_01 (m25, rc16)
+1794560314: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m26, 'home/livingroom/temp', ... (4 bytes))
+1794560314: Sending PUBACK to temp_sensor_01 (m26, rc16)
+1794560314: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m10, 'home/livingroom/humidity', ... (4 bytes))
+1794560314: Sending PUBACK to humidity_sensor_01 (m10, rc16)
+1794560314: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m27, 'home/livingroom/temp', ... (4 bytes))
+1794560314: Sending PUBACK to temp_sensor_01 (m27, rc16)
+1794560314: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m28, 'home/livingroom/temp', ... (4 bytes))
+1794560314: Sending PUBACK to temp_sensor_01 (m28, rc16)
+1794560314: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m29, 'home/livingroom/temp', ... (4 bytes))
+1794560314: Sending PUBACK to temp_sensor_01 (m29, rc16)
+1794560315: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m30, 'home/livingroom/temp', ... (4 bytes))
+1794560315: Sending PUBACK to temp_sensor_01 (m30, rc16)
+1794560315: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m31, 'home/livingroom/temp', ... (4 bytes))
+1794560315: Sending PUBACK to temp_sensor_01 (m31, rc16)
+1794560315: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m32, 'home/livingroom/temp', ... (4 bytes))
+1794560315: Sending PUBACK to temp_sensor_01 (m32, rc16)
+1794560315: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m33, 'home/livingroom/temp', ... (4 bytes))
+1794560315: Sending PUBACK to temp_sensor_01 (m33, rc16)
+1794560316: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m34, 'home/livingroom/temp', ... (4 bytes))
+1794560316: Sending PUBACK to temp_sensor_01 (m34, rc16)
+1794560316: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m35, 'home/livingroom/temp', ... (4 bytes))
+1794560316: Sending PUBACK to temp_sensor_01 (m35, rc16)
+1794560316: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m36, 'home/livingroom/temp', ... (4 bytes))
+1794560316: Sending PUBACK to temp_sensor_01 (m36, rc16)
+1794560316: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m37, 'home/livingroom/temp', ... (4 bytes))
+1794560316: Sending PUBACK to temp_sensor_01 (m37, rc16)
+1794560317: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m38, 'home/livingroom/temp', ... (4 bytes))
+1794560317: Sending PUBACK to temp_sensor_01 (m38, rc16)
+1794560317: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m39, 'home/livingroom/temp', ... (4 bytes))
+1794560317: Sending PUBACK to temp_sensor_01 (m39, rc16)
+1794560317: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m40, 'home/livingroom/temp', ... (4 bytes))
+1794560317: Sending PUBACK to temp_sensor_01 (m40, rc16)
+1794560317: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m41, 'home/livingroom/temp', ... (4 bytes))
+1794560317: Sending PUBACK to temp_sensor_01 (m41, rc16)
+1794560318: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m42, 'home/livingroom/temp', ... (4 bytes))
+1794560318: Sending PUBACK to temp_sensor_01 (m42, rc16)
+1794560318: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m43, 'home/livingroom/temp', ... (4 bytes))
+1794560318: Sending PUBACK to temp_sensor_01 (m43, rc16)
+1794560318: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m44, 'home/livingroom/temp', ... (4 bytes))
+1794560318: Sending PUBACK to temp_sensor_01 (m44, rc16)
+1794560318: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m45, 'home/livingroom/temp', ... (4 bytes))
+1794560318: Sending PUBACK to temp_sensor_01 (m45, rc16)
+1794560319: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m46, 'home/livingroom/temp', ... (4 bytes))
+1794560319: Sending PUBACK to temp_sensor_01 (m46, rc16)
+1794560319: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m47, 'home/livingroom/temp', ... (4 bytes))
+1794560319: Sending PUBACK to temp_sensor_01 (m47, rc16)
+1794560319: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m48, 'home/livingroom/temp', ... (4 bytes))
+1794560319: Sending PUBACK to temp_sensor_01 (m48, rc16)
+1794560319: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m49, 'home/livingroom/temp', ... (4 bytes))
+1794560319: Sending PUBACK to temp_sensor_01 (m49, rc16)
+1794560320: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m50, 'home/livingroom/temp', ... (4 bytes))
+1794560320: Sending PUBACK to temp_sensor_01 (m50, rc16)
+1794560320: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m51, 'home/livingroom/temp', ... (4 bytes))
+1794560320: Sending PUBACK to temp_sensor_01 (m51, rc16)
+1794560320: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m52, 'home/livingroom/temp', ... (4 bytes))
+1794560320: Sending PUBACK to temp_sensor_01 (m52, rc16)
+1794560320: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m53, 'home/livingroom/temp', ... (4 bytes))
+1794560320: Sending PUBACK to temp_sensor_01 (m53, rc16)
+1794560321: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m54, 'home/livingroom/temp', ... (4 bytes))
+1794560321: Sending PUBACK to temp_sensor_01 (m54, rc16)
+1794560321: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m11, 'home/livingroom/humidity', ... (4 bytes))
+1794560321: Sending PUBACK to humidity_sensor_01 (m11, rc16)
+1794560321: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m55, 'home/livingroom/temp', ... (4 bytes))
+1794560321: Sending PUBACK to temp_sensor_01 (m55, rc16)
+1794560321: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m56, 'home/livingroom/temp', ... (4 bytes))
+1794560321: Sending PUBACK to temp_sensor_01 (m56, rc16)
+1794560321: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m57, 'home/livingroom/temp', ... (4 bytes))
+1794560321: Sending PUBACK to temp_sensor_01 (m57, rc16)
+1794560322: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m58, 'home/livingroom/temp', ... (4 bytes))
+1794560322: Sending PUBACK to temp_sensor_01 (m58, rc16)
+1794560322: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m59, 'home/livingroom/temp', ... (4 bytes))
+1794560322: Sending PUBACK to temp_sensor_01 (m59, rc16)
+1794560322: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m60, 'home/livingroom/temp', ... (4 bytes))
+1794560322: Sending PUBACK to temp_sensor_01 (m60, rc16)
+1794560322: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m61, 'home/livingroom/temp', ... (4 bytes))
+1794560322: Sending PUBACK to temp_sensor_01 (m61, rc16)
+1794560323: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m62, 'home/livingroom/temp', ... (4 bytes))
+1794560323: Sending PUBACK to temp_sensor_01 (m62, rc16)
+1794560323: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m63, 'home/livingroom/temp', ... (4 bytes))
+1794560323: Sending PUBACK to temp_sensor_01 (m63, rc16)
+1794560323: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m64, 'home/livingroom/temp', ... (4 bytes))
+1794560323: Sending PUBACK to temp_sensor_01 (m64, rc16)
+1794560323: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m65, 'home/livingroom/temp', ... (4 bytes))
+1794560323: Sending PUBACK to temp_sensor_01 (m65, rc16)
+1794560324: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m66, 'home/livingroom/temp', ... (4 bytes))
+1794560324: Sending PUBACK to temp_sensor_01 (m66, rc16)
+1794560324: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m67, 'home/livingroom/temp', ... (4 bytes))
+1794560324: Sending PUBACK to temp_sensor_01 (m67, rc16)
+1794560324: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m68, 'home/livingroom/temp', ... (4 bytes))
+1794560324: Sending PUBACK to temp_sensor_01 (m68, rc16)
+1794560324: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m69, 'home/livingroom/temp', ... (4 bytes))
+1794560324: Sending PUBACK to temp_sensor_01 (m69, rc16)
+1794560325: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m70, 'home/livingroom/temp', ... (4 bytes))
+1794560325: Sending PUBACK to temp_sensor_01 (m70, rc16)
+1794560325: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m71, 'home/livingroom/temp', ... (4 bytes))
+1794560325: Sending PUBACK to temp_sensor_01 (m71, rc16)
+1794560325: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m72, 'home/livingroom/temp', ... (4 bytes))
+1794560325: Sending PUBACK to temp_sensor_01 (m72, rc16)
+1794560325: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m73, 'home/livingroom/temp', ... (4 bytes))
+1794560325: Sending PUBACK to temp_sensor_01 (m73, rc16)
+1794560326: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m74, 'home/livingroom/temp', ... (4 bytes))
+1794560326: Sending PUBACK to temp_sensor_01 (m74, rc16)
+1794560326: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m75, 'home/livingroom/temp', ... (4 bytes))
+1794560326: Sending PUBACK to temp_sensor_01 (m75, rc16)
+1794560326: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m76, 'home/livingroom/temp', ... (4 bytes))
+1794560326: Sending PUBACK to temp_sensor_01 (m76, rc16)
+1794560326: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m77, 'home/livingroom/temp', ... (4 bytes))
+1794560326: Sending PUBACK to temp_sensor_01 (m77, rc16)
+1794560327: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m78, 'home/livingroom/temp', ... (4 bytes))
+1794560327: Sending PUBACK to temp_sensor_01 (m78, rc16)
+1794560327: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m79, 'home/livingroom/temp', ... (4 bytes))
+1794560327: Sending PUBACK to temp_sensor_01 (m79, rc16)
+1794560327: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m80, 'home/livingroom/temp', ... (4 bytes))
+1794560327: Sending PUBACK to temp_sensor_01 (m80, rc16)
+1794560327: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m81, 'home/livingroom/temp', ... (4 bytes))
+1794560327: Sending PUBACK to temp_sensor_01 (m81, rc16)
+1794560328: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m82, 'home/livingroom/temp', ... (4 bytes))
+1794560328: Sending PUBACK to temp_sensor_01 (m82, rc16)
+1794560328: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m12, 'home/livingroom/humidity', ... (4 bytes))
+1794560328: Sending PUBACK to humidity_sensor_01 (m12, rc16)
+1794560328: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m83, 'home/livingroom/temp', ... (4 bytes))
+1794560328: Sending PUBACK to temp_sensor_01 (m83, rc16)
+1794560328: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m84, 'home/livingroom/temp', ... (4 bytes))
+1794560328: Sending PUBACK to temp_sensor_01 (m84, rc16)
+1794560328: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m85, 'home/livingroom/temp', ... (4 bytes))
+1794560328: Sending PUBACK to temp_sensor_01 (m85, rc16)
+1794560329: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m86, 'home/livingroom/temp', ... (4 bytes))
+1794560329: Sending PUBACK to temp_sensor_01 (m86, rc16)
+1794560329: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m87, 'home/livingroom/temp', ... (4 bytes))
+1794560329: Sending PUBACK to temp_sensor_01 (m87, rc16)
+1794560329: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m88, 'home/livingroom/temp', ... (4 bytes))
+1794560329: Sending PUBACK to temp_sensor_01 (m88, rc16)
+1794560329: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m89, 'home/livingroom/temp', ... (4 bytes))
+1794560329: Sending PUBACK to temp_sensor_01 (m89, rc16)
+1794560330: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m90, 'home/livingroom/temp', ... (4 bytes))
+1794560330: Sending PUBACK to temp_sensor_01 (m90, rc16)
+1794560330: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m91, 'home/livingroom/temp', ... (4 bytes))
+1794560330: Sending PUBACK to temp_sensor_01 (m91, rc16)
+1794560330: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m92, 'home/livingroom/temp', ... (4 bytes))
+1794560330: Sending PUBACK to temp_sensor_01 (m92, rc16)
+1794560330: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m93, 'home/livingroom/temp', ... (4 bytes))
+1794560330: Sending PUBACK to temp_sensor_01 (m93, rc16)
+1794560331: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m94, 'home/livingroom/temp', ... (4 bytes))
+1794560331: Sending PUBACK to temp_sensor_01 (m94, rc16)
+1794560331: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m95, 'home/livingroom/temp', ... (4 bytes))
+1794560331: Sending PUBACK to temp_sensor_01 (m95, rc16)
+1794560331: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m96, 'home/livingroom/temp', ... (4 bytes))
+1794560331: Sending PUBACK to temp_sensor_01 (m96, rc16)
+1794560331: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m97, 'home/livingroom/temp', ... (4 bytes))
+1794560331: Sending PUBACK to temp_sensor_01 (m97, rc16)
+1794560332: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m98, 'home/livingroom/temp', ... (4 bytes))
+1794560332: Sending PUBACK to temp_sensor_01 (m98, rc16)
+1794560332: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m99, 'home/livingroom/temp', ... (4 bytes))
+1794560332: Sending PUBACK to temp_sensor_01 (m99, rc16)
+1794560332: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m100, 'home/livingroom/temp', ... (4 bytes))
+1794560332: Sending PUBACK to temp_sensor_01 (m100, rc16)
+1794560332: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m101, 'home/livingroom/temp', ... (4 bytes))
+1794560332: Sending PUBACK to temp_sensor_01 (m101, rc16)
+1794560333: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m102, 'home/livingroom/temp', ... (4 bytes))
+1794560333: Sending PUBACK to temp_sensor_01 (m102, rc16)
+1794560333: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m103, 'home/livingroom/temp', ... (4 bytes))
+1794560333: Sending PUBACK to temp_sensor_01 (m103, rc16)
+1794560333: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m104, 'home/livingroom/temp', ... (4 bytes))
+1794560333: Sending PUBACK to temp_sensor_01 (m104, rc16)
+1794560333: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m105, 'home/livingroom/temp', ... (4 bytes))
+1794560333: Sending PUBACK to temp_sensor_01 (m105, rc16)
+1794560334: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m106, 'home/livingroom/temp', ... (4 bytes))
+1794560334: Sending PUBACK to temp_sensor_01 (m106, rc16)
+1794560334: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m107, 'home/livingroom/temp', ... (4 bytes))
+1794560334: Sending PUBACK to temp_sensor_01 (m107, rc16)
+1794560334: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m108, 'home/livingroom/temp', ... (4 bytes))
+1794560334: Sending PUBACK to temp_sensor_01 (m108, rc16)
+1794560334: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m109, 'home/livingroom/temp', ... (4 bytes))
+1794560334: Sending PUBACK to temp_sensor_01 (m109, rc16)
+1794560335: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m110, 'home/livingroom/temp', ... (4 bytes))
+1794560335: Sending PUBACK to temp_sensor_01 (m110, rc16)
+1794560335: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m13, 'home/livingroom/humidity', ... (4 bytes))
+1794560335: Sending PUBACK to humidity_sensor_01 (m13, rc16)
+1794560335: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m111, 'home/livingroom/temp', ... (4 bytes))
+1794560335: Sending PUBACK to temp_sensor_01 (m111, rc16)
+1794560335: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m112, 'home/livingroom/temp', ... (4 bytes))
+1794560335: Sending PUBACK to temp_sensor_01 (m112, rc16)
+1794560335: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m113, 'home/livingroom/temp', ... (4 bytes))
+1794560335: Sending PUBACK to temp_sensor_01 (m113, rc16)
+1794560336: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m114, 'home/livingroom/temp', ... (4 bytes))
+1794560336: Sending PUBACK to temp_sensor_01 (m114, rc16)
+1794560336: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m115, 'home/livingroom/temp', ... (4 bytes))
+1794560336: Sending PUBACK to temp_sensor_01 (m115, rc16)
+1794560336: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m116, 'home/livingroom/temp', ... (4 bytes))
+1794560336: Sending PUBACK to temp_sensor_01 (m116, rc16)
+1794560336: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m117, 'home/livingroom/temp', ... (4 bytes))
+1794560336: Sending PUBACK to temp_sensor_01 (m117, rc16)
+1794560337: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m118, 'home/livingroom/temp', ... (4 bytes))
+1794560337: Sending PUBACK to temp_sensor_01 (m118, rc16)
+1794560337: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m5, 'home/hallway/motion', ... (8 bytes))
+1794560337: Sending PUBACK to motion_sensor_01 (m5, rc16)
+1794560337: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m119, 'home/livingroom/temp', ... (4 bytes))
+1794560337: Sending PUBACK to temp_sensor_01 (m119, rc16)
+1794560337: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m120, 'home/livingroom/temp', ... (4 bytes))
+1794560337: Sending PUBACK to temp_sensor_01 (m120, rc16)
+1794560337: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m121, 'home/livingroom/temp', ... (4 bytes))
+1794560337: Sending PUBACK to temp_sensor_01 (m121, rc16)
+1794560338: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m122, 'home/livingroom/temp', ... (4 bytes))
+1794560338: Sending PUBACK to temp_sensor_01 (m122, rc16)
+1794560338: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m123, 'home/livingroom/temp', ... (4 bytes))
+1794560338: Sending PUBACK to temp_sensor_01 (m123, rc16)
+1794560338: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m124, 'home/livingroom/temp', ... (4 bytes))
+1794560338: Sending PUBACK to temp_sensor_01 (m124, rc16)
+1794560338: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m125, 'home/livingroom/temp', ... (4 bytes))
+1794560338: Sending PUBACK to temp_sensor_01 (m125, rc16)
+1794560339: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m126, 'home/livingroom/temp', ... (4 bytes))
+1794560339: Sending PUBACK to temp_sensor_01 (m126, rc16)
+1794560339: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m127, 'home/livingroom/temp', ... (4 bytes))
+1794560339: Sending PUBACK to temp_sensor_01 (m127, rc16)
+1794560339: Received PINGREQ from temp_sensor_01
+1794560339: Sending PINGRESP to temp_sensor_01
+1794560339: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m128, 'home/livingroom/temp', ... (4 bytes))
+1794560339: Sending PUBACK to temp_sensor_01 (m128, rc16)
+1794560339: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m129, 'home/livingroom/temp', ... (4 bytes))
+1794560339: Sending PUBACK to temp_sensor_01 (m129, rc16)
+1794560340: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m130, 'home/livingroom/temp', ... (4 bytes))
+1794560340: Sending PUBACK to temp_sensor_01 (m130, rc16)
+1794560340: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m131, 'home/livingroom/temp', ... (4 bytes))
+1794560340: Sending PUBACK to temp_sensor_01 (m131, rc16)
+1794560340: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m132, 'home/livingroom/temp', ... (4 bytes))
+1794560340: Sending PUBACK to temp_sensor_01 (m132, rc16)
+1794560340: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m133, 'home/livingroom/temp', ... (4 bytes))
+1794560340: Sending PUBACK to temp_sensor_01 (m133, rc16)
+1794560341: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m134, 'home/livingroom/temp', ... (4 bytes))
+1794560341: Sending PUBACK to temp_sensor_01 (m134, rc16)
+1794560341: Received PUBLISH from smart_plug_01 (d0, q1, r0, m4, 'home/livingroom/plug/state', ... (3 bytes))
+1794560341: Sending PUBACK to smart_plug_01 (m4, rc16)
+1794560341: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m135, 'home/livingroom/temp', ... (4 bytes))
+1794560341: Sending PUBACK to temp_sensor_01 (m135, rc16)
+1794560341: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m136, 'home/livingroom/temp', ... (4 bytes))
+1794560341: Sending PUBACK to temp_sensor_01 (m136, rc16)
+1794560341: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m137, 'home/livingroom/temp', ... (4 bytes))
+1794560341: Sending PUBACK to temp_sensor_01 (m137, rc16)
+1794560342: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m6, 'home/hallway/motion', ... (5 bytes))
+1794560342: Sending PUBACK to motion_sensor_01 (m6, rc16)
+1794560342: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m14, 'home/livingroom/humidity', ... (4 bytes))
+1794560342: Sending PUBACK to humidity_sensor_01 (m14, rc16)
+1794560342: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m138, 'home/livingroom/temp', ... (4 bytes))
+1794560342: Sending PUBACK to temp_sensor_01 (m138, rc16)
+1794560342: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m139, 'home/livingroom/temp', ... (4 bytes))
+1794560342: Sending PUBACK to temp_sensor_01 (m139, rc16)
+1794560342: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m140, 'home/livingroom/temp', ... (4 bytes))
+1794560342: Sending PUBACK to temp_sensor_01 (m140, rc16)
+1794560342: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m141, 'home/livingroom/temp', ... (4 bytes))
+1794560342: Sending PUBACK to temp_sensor_01 (m141, rc16)
+1794560343: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m142, 'home/livingroom/temp', ... (4 bytes))
+1794560343: Sending PUBACK to temp_sensor_01 (m142, rc16)
+1794560343: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m143, 'home/livingroom/temp', ... (4 bytes))
+1794560343: Sending PUBACK to temp_sensor_01 (m143, rc16)
+1794560343: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m144, 'home/livingroom/temp', ... (4 bytes))
+1794560343: Sending PUBACK to temp_sensor_01 (m144, rc16)
+1794560343: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m145, 'home/livingroom/temp', ... (4 bytes))
+1794560343: Sending PUBACK to temp_sensor_01 (m145, rc16)
+1794560344: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m146, 'home/livingroom/temp', ... (4 bytes))
+1794560344: Sending PUBACK to temp_sensor_01 (m146, rc16)
+1794560344: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m147, 'home/livingroom/temp', ... (4 bytes))
+1794560344: Sending PUBACK to temp_sensor_01 (m147, rc16)
+1794560344: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m148, 'home/livingroom/temp', ... (4 bytes))
+1794560344: Sending PUBACK to temp_sensor_01 (m148, rc16)
+1794560344: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m149, 'home/livingroom/temp', ... (4 bytes))
+1794560344: Sending PUBACK to temp_sensor_01 (m149, rc16)
+1794560345: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m150, 'home/livingroom/temp', ... (4 bytes))
+1794560345: Sending PUBACK to temp_sensor_01 (m150, rc16)
+1794560345: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m151, 'home/livingroom/temp', ... (4 bytes))
+1794560345: Sending PUBACK to temp_sensor_01 (m151, rc16)
+1794560345: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m152, 'home/livingroom/temp', ... (4 bytes))
+1794560345: Sending PUBACK to temp_sensor_01 (m152, rc16)
+1794560345: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m153, 'home/livingroom/temp', ... (4 bytes))
+1794560345: Sending PUBACK to temp_sensor_01 (m153, rc16)
+1794560346: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m154, 'home/livingroom/temp', ... (4 bytes))
+1794560346: Sending PUBACK to temp_sensor_01 (m154, rc16)
+1794560346: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m155, 'home/livingroom/temp', ... (4 bytes))
+1794560346: Sending PUBACK to temp_sensor_01 (m155, rc16)
+1794560346: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m156, 'home/livingroom/temp', ... (4 bytes))
+1794560346: Sending PUBACK to temp_sensor_01 (m156, rc16)
+1794560346: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m157, 'home/livingroom/temp', ... (4 bytes))
+1794560346: Sending PUBACK to temp_sensor_01 (m157, rc16)
+1794560347: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m158, 'home/livingroom/temp', ... (4 bytes))
+1794560347: Sending PUBACK to temp_sensor_01 (m158, rc16)
+1794560347: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m159, 'home/livingroom/temp', ... (4 bytes))
+1794560347: Sending PUBACK to temp_sensor_01 (m159, rc16)
+1794560347: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m160, 'home/livingroom/temp', ... (4 bytes))
+1794560347: Sending PUBACK to temp_sensor_01 (m160, rc16)
+1794560347: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m161, 'home/livingroom/temp', ... (4 bytes))
+1794560347: Sending PUBACK to temp_sensor_01 (m161, rc16)
+1794560348: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m162, 'home/livingroom/temp', ... (4 bytes))
+1794560348: Sending PUBACK to temp_sensor_01 (m162, rc16)
+1794560348: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m163, 'home/livingroom/temp', ... (4 bytes))
+1794560348: Sending PUBACK to temp_sensor_01 (m163, rc16)
+1794560348: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m164, 'home/livingroom/temp', ... (4 bytes))
+1794560348: Sending PUBACK to temp_sensor_01 (m164, rc16)
+1794560348: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m165, 'home/livingroom/temp', ... (4 bytes))
+1794560348: Sending PUBACK to temp_sensor_01 (m165, rc16)
+1794560349: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m15, 'home/livingroom/humidity', ... (4 bytes))
+1794560349: Sending PUBACK to humidity_sensor_01 (m15, rc16)
+1794560349: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m166, 'home/livingroom/temp', ... (4 bytes))
+1794560349: Sending PUBACK to temp_sensor_01 (m166, rc16)
+1794560349: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m167, 'home/livingroom/temp', ... (4 bytes))
+1794560349: Sending PUBACK to temp_sensor_01 (m167, rc16)
+1794560349: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m168, 'home/livingroom/temp', ... (4 bytes))
+1794560349: Sending PUBACK to temp_sensor_01 (m168, rc16)
+1794560349: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m169, 'home/livingroom/temp', ... (4 bytes))
+1794560349: Sending PUBACK to temp_sensor_01 (m169, rc16)
+1794560350: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m170, 'home/livingroom/temp', ... (4 bytes))
+1794560350: Sending PUBACK to temp_sensor_01 (m170, rc16)
+1794560350: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m171, 'home/livingroom/temp', ... (4 bytes))
+1794560350: Sending PUBACK to temp_sensor_01 (m171, rc16)
+1794560350: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m172, 'home/livingroom/temp', ... (4 bytes))
+1794560350: Sending PUBACK to temp_sensor_01 (m172, rc16)
+1794560350: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m173, 'home/livingroom/temp', ... (4 bytes))
+1794560350: Sending PUBACK to temp_sensor_01 (m173, rc16)
+1794560351: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m174, 'home/livingroom/temp', ... (4 bytes))
+1794560351: Sending PUBACK to temp_sensor_01 (m174, rc16)
+1794560351: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m175, 'home/livingroom/temp', ... (4 bytes))
+1794560351: Sending PUBACK to temp_sensor_01 (m175, rc16)
+1794560351: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m176, 'home/livingroom/temp', ... (4 bytes))
+1794560351: Sending PUBACK to temp_sensor_01 (m176, rc16)
+1794560351: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m177, 'home/livingroom/temp', ... (4 bytes))
+1794560351: Sending PUBACK to temp_sensor_01 (m177, rc16)
+1794560352: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m178, 'home/livingroom/temp', ... (4 bytes))
+1794560352: Sending PUBACK to temp_sensor_01 (m178, rc16)
+1794560352: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m179, 'home/livingroom/temp', ... (4 bytes))
+1794560352: Sending PUBACK to temp_sensor_01 (m179, rc16)
+1794560352: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m180, 'home/livingroom/temp', ... (4 bytes))
+1794560352: Sending PUBACK to temp_sensor_01 (m180, rc16)
+1794560352: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m181, 'home/livingroom/temp', ... (4 bytes))
+1794560352: Sending PUBACK to temp_sensor_01 (m181, rc16)
+1794560353: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m182, 'home/livingroom/temp', ... (4 bytes))
+1794560353: Sending PUBACK to temp_sensor_01 (m182, rc16)
+1794560353: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m183, 'home/livingroom/temp', ... (4 bytes))
+1794560353: Sending PUBACK to temp_sensor_01 (m183, rc16)
+1794560353: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m184, 'home/livingroom/temp', ... (4 bytes))
+1794560353: Sending PUBACK to temp_sensor_01 (m184, rc16)
+1794560354: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m185, 'home/livingroom/temp', ... (4 bytes))
+1794560354: Sending PUBACK to temp_sensor_01 (m185, rc16)
+1794560354: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m186, 'home/livingroom/temp', ... (4 bytes))
+1794560354: Sending PUBACK to temp_sensor_01 (m186, rc16)
+1794560354: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m187, 'home/livingroom/temp', ... (4 bytes))
+1794560354: Sending PUBACK to temp_sensor_01 (m187, rc16)
+1794560354: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m188, 'home/livingroom/temp', ... (4 bytes))
+1794560354: Sending PUBACK to temp_sensor_01 (m188, rc16)
+1794560355: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m189, 'home/livingroom/temp', ... (4 bytes))
+1794560355: Sending PUBACK to temp_sensor_01 (m189, rc16)
+1794560355: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m190, 'home/livingroom/temp', ... (4 bytes))
+1794560355: Sending PUBACK to temp_sensor_01 (m190, rc16)
+1794560355: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m191, 'home/livingroom/temp', ... (4 bytes))
+1794560355: Sending PUBACK to temp_sensor_01 (m191, rc16)
+1794560355: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m192, 'home/livingroom/temp', ... (4 bytes))
+1794560355: Sending PUBACK to temp_sensor_01 (m192, rc16)
+1794560356: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m193, 'home/livingroom/temp', ... (4 bytes))
+1794560356: Sending PUBACK to temp_sensor_01 (m193, rc16)
+1794560356: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m16, 'home/livingroom/humidity', ... (4 bytes))
+1794560356: Sending PUBACK to humidity_sensor_01 (m16, rc16)
+1794560356: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m194, 'home/livingroom/temp', ... (4 bytes))
+1794560356: Sending PUBACK to temp_sensor_01 (m194, rc16)
+1794560356: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m195, 'home/livingroom/temp', ... (4 bytes))
+1794560356: Sending PUBACK to temp_sensor_01 (m195, rc16)
+1794560356: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m196, 'home/livingroom/temp', ... (4 bytes))
+1794560356: Sending PUBACK to temp_sensor_01 (m196, rc16)
+1794560357: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m197, 'home/livingroom/temp', ... (4 bytes))
+1794560357: Sending PUBACK to temp_sensor_01 (m197, rc16)
+1794560357: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m198, 'home/livingroom/temp', ... (4 bytes))
+1794560357: Sending PUBACK to temp_sensor_01 (m198, rc16)
+1794560357: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m199, 'home/livingroom/temp', ... (4 bytes))
+1794560357: Sending PUBACK to temp_sensor_01 (m199, rc16)
+1794560357: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m200, 'home/livingroom/temp', ... (4 bytes))
+1794560357: Sending PUBACK to temp_sensor_01 (m200, rc16)
+1794560357: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m7, 'home/hallway/motion', ... (8 bytes))
+1794560357: Sending PUBACK to motion_sensor_01 (m7, rc16)
+1794560358: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m201, 'home/livingroom/temp', ... (4 bytes))
+1794560358: Sending PUBACK to temp_sensor_01 (m201, rc16)
+1794560358: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m202, 'home/livingroom/temp', ... (4 bytes))
+1794560358: Sending PUBACK to temp_sensor_01 (m202, rc16)
+1794560358: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m203, 'home/livingroom/temp', ... (4 bytes))
+1794560358: Sending PUBACK to temp_sensor_01 (m203, rc16)
+1794560358: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m204, 'home/livingroom/temp', ... (4 bytes))
+1794560358: Sending PUBACK to temp_sensor_01 (m204, rc16)
+1794560359: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m205, 'home/livingroom/temp', ... (4 bytes))
+1794560359: Sending PUBACK to temp_sensor_01 (m205, rc16)
+1794560359: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m206, 'home/livingroom/temp', ... (4 bytes))
+1794560359: Sending PUBACK to temp_sensor_01 (m206, rc16)
+1794560359: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m207, 'home/livingroom/temp', ... (4 bytes))
+1794560359: Sending PUBACK to temp_sensor_01 (m207, rc16)
+1794560359: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m208, 'home/livingroom/temp', ... (4 bytes))
+1794560359: Sending PUBACK to temp_sensor_01 (m208, rc16)
+1794560360: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m209, 'home/livingroom/temp', ... (4 bytes))
+1794560360: Sending PUBACK to temp_sensor_01 (m209, rc16)
+1794560360: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m210, 'home/livingroom/temp', ... (4 bytes))
+1794560360: Sending PUBACK to temp_sensor_01 (m210, rc16)
+1794560360: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m211, 'home/livingroom/temp', ... (4 bytes))
+1794560360: Sending PUBACK to temp_sensor_01 (m211, rc16)
+1794560360: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m212, 'home/livingroom/temp', ... (4 bytes))
+1794560360: Sending PUBACK to temp_sensor_01 (m212, rc16)
+1794560360: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m8, 'home/hallway/motion', ... (5 bytes))
+1794560360: Sending PUBACK to motion_sensor_01 (m8, rc16)
+1794560361: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m213, 'home/livingroom/temp', ... (4 bytes))
+1794560361: Sending PUBACK to temp_sensor_01 (m213, rc16)
+1794560361: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m214, 'home/livingroom/temp', ... (4 bytes))
+1794560361: Sending PUBACK to temp_sensor_01 (m214, rc16)
+1794560361: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m215, 'home/livingroom/temp', ... (4 bytes))
+1794560361: Sending PUBACK to temp_sensor_01 (m215, rc16)
+1794560361: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m216, 'home/livingroom/temp', ... (4 bytes))
+1794560361: Sending PUBACK to temp_sensor_01 (m216, rc16)
+1794560362: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m217, 'home/livingroom/temp', ... (4 bytes))
+1794560362: Sending PUBACK to temp_sensor_01 (m217, rc16)
+1794560362: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m218, 'home/livingroom/temp', ... (4 bytes))
+1794560362: Sending PUBACK to temp_sensor_01 (m218, rc16)
+1794560362: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m219, 'home/livingroom/temp', ... (4 bytes))
+1794560362: Sending PUBACK to temp_sensor_01 (m219, rc16)
+1794560362: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m220, 'home/livingroom/temp', ... (4 bytes))
+1794560362: Sending PUBACK to temp_sensor_01 (m220, rc16)
+1794560363: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m221, 'home/livingroom/temp', ... (4 bytes))
+1794560363: Sending PUBACK to temp_sensor_01 (m221, rc16)
+1794560363: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m17, 'home/livingroom/humidity', ... (4 bytes))
+1794560363: Sending PUBACK to humidity_sensor_01 (m17, rc16)
+1794560363: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m222, 'home/livingroom/temp', ... (4 bytes))
+1794560363: Sending PUBACK to temp_sensor_01 (m222, rc16)
+1794560363: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m223, 'home/livingroom/temp', ... (4 bytes))
+1794560363: Sending PUBACK to temp_sensor_01 (m223, rc16)
+1794560363: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m224, 'home/livingroom/temp', ... (4 bytes))
+1794560363: Sending PUBACK to temp_sensor_01 (m224, rc16)
+1794560364: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m225, 'home/livingroom/temp', ... (4 bytes))
+1794560364: Sending PUBACK to temp_sensor_01 (m225, rc16)
+1794560364: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m226, 'home/livingroom/temp', ... (4 bytes))
+1794560364: Sending PUBACK to temp_sensor_01 (m226, rc16)
+1794560364: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m227, 'home/livingroom/temp', ... (4 bytes))
+1794560364: Sending PUBACK to temp_sensor_01 (m227, rc16)
+1794560364: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m228, 'home/livingroom/temp', ... (4 bytes))
+1794560364: Sending PUBACK to temp_sensor_01 (m228, rc16)
+1794560365: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m229, 'home/livingroom/temp', ... (4 bytes))
+1794560365: Sending PUBACK to temp_sensor_01 (m229, rc16)
+1794560365: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m230, 'home/livingroom/temp', ... (4 bytes))
+1794560365: Sending PUBACK to temp_sensor_01 (m230, rc16)
+1794560365: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m231, 'home/livingroom/temp', ... (4 bytes))
+1794560365: Sending PUBACK to temp_sensor_01 (m231, rc16)
+1794560365: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m232, 'home/livingroom/temp', ... (4 bytes))
+1794560365: Sending PUBACK to temp_sensor_01 (m232, rc16)
+1794560366: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m233, 'home/livingroom/temp', ... (4 bytes))
+1794560366: Sending PUBACK to temp_sensor_01 (m233, rc16)
+1794560366: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m234, 'home/livingroom/temp', ... (4 bytes))
+1794560366: Sending PUBACK to temp_sensor_01 (m234, rc16)
+1794560366: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m235, 'home/livingroom/temp', ... (4 bytes))
+1794560366: Sending PUBACK to temp_sensor_01 (m235, rc16)
+1794560366: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m236, 'home/livingroom/temp', ... (4 bytes))
+1794560366: Sending PUBACK to temp_sensor_01 (m236, rc16)
+1794560367: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m237, 'home/livingroom/temp', ... (4 bytes))
+1794560367: Sending PUBACK to temp_sensor_01 (m237, rc16)
+1794560367: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m238, 'home/livingroom/temp', ... (4 bytes))
+1794560367: Sending PUBACK to temp_sensor_01 (m238, rc16)
+1794560367: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m239, 'home/livingroom/temp', ... (4 bytes))
+1794560367: Sending PUBACK to temp_sensor_01 (m239, rc16)
+1794560367: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m240, 'home/livingroom/temp', ... (4 bytes))
+1794560367: Sending PUBACK to temp_sensor_01 (m240, rc16)
+1794560368: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m241, 'home/livingroom/temp', ... (4 bytes))
+1794560368: Sending PUBACK to temp_sensor_01 (m241, rc16)
+1794560368: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m242, 'home/livingroom/temp', ... (4 bytes))
+1794560368: Sending PUBACK to temp_sensor_01 (m242, rc16)
+1794560368: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m243, 'home/livingroom/temp', ... (4 bytes))
+1794560368: Sending PUBACK to temp_sensor_01 (m243, rc16)
+1794560368: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m244, 'home/livingroom/temp', ... (4 bytes))
+1794560368: Sending PUBACK to temp_sensor_01 (m244, rc16)
+1794560369: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m245, 'home/livingroom/temp', ... (4 bytes))
+1794560369: Sending PUBACK to temp_sensor_01 (m245, rc16)
+1794560369: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m246, 'home/livingroom/temp', ... (4 bytes))
+1794560369: Sending PUBACK to temp_sensor_01 (m246, rc16)
+1794560369: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m247, 'home/livingroom/temp', ... (4 bytes))
+1794560369: Sending PUBACK to temp_sensor_01 (m247, rc16)
+1794560369: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m248, 'home/livingroom/temp', ... (4 bytes))
+1794560369: Sending PUBACK to temp_sensor_01 (m248, rc16)
+1794560370: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m249, 'home/livingroom/temp', ... (4 bytes))
+1794560370: Sending PUBACK to temp_sensor_01 (m249, rc16)
+1794560370: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m18, 'home/livingroom/humidity', ... (4 bytes))
+1794560370: Sending PUBACK to humidity_sensor_01 (m18, rc16)
+1794560370: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m250, 'home/livingroom/temp', ... (4 bytes))
+1794560370: Sending PUBACK to temp_sensor_01 (m250, rc16)
+1794560370: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m251, 'home/livingroom/temp', ... (4 bytes))
+1794560370: Sending PUBACK to temp_sensor_01 (m251, rc16)
+1794560370: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m252, 'home/livingroom/temp', ... (4 bytes))
+1794560370: Sending PUBACK to temp_sensor_01 (m252, rc16)
+1794560371: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m253, 'home/livingroom/temp', ... (4 bytes))
+1794560371: Sending PUBACK to temp_sensor_01 (m253, rc16)
+1794560371: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m254, 'home/livingroom/temp', ... (4 bytes))
+1794560371: Sending PUBACK to temp_sensor_01 (m254, rc16)
+1794560371: Received PINGREQ from smart_plug_01
+1794560371: Sending PINGRESP to smart_plug_01
+1794560371: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m255, 'home/livingroom/temp', ... (4 bytes))
+1794560371: Sending PUBACK to temp_sensor_01 (m255, rc16)
+1794560371: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m256, 'home/livingroom/temp', ... (4 bytes))
+1794560371: Sending PUBACK to temp_sensor_01 (m256, rc16)
+1794560372: Received PINGREQ from motion_sensor_01
+1794560372: Sending PINGRESP to motion_sensor_01
+1794560372: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m257, 'home/livingroom/temp', ... (4 bytes))
+1794560372: Sending PUBACK to temp_sensor_01 (m257, rc16)
+1794560372: Received PINGREQ from humidity_sensor_01
+1794560372: Sending PINGRESP to humidity_sensor_01
+1794560372: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m258, 'home/livingroom/temp', ... (4 bytes))
+1794560372: Sending PUBACK to temp_sensor_01 (m258, rc16)
+1794560372: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m259, 'home/livingroom/temp', ... (4 bytes))
+1794560372: Sending PUBACK to temp_sensor_01 (m259, rc16)
+1794560372: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m260, 'home/livingroom/temp', ... (4 bytes))
+1794560372: Sending PUBACK to temp_sensor_01 (m260, rc16)
+1794560373: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m261, 'home/livingroom/temp', ... (4 bytes))
+1794560373: Sending PUBACK to temp_sensor_01 (m261, rc16)
+1794560373: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m262, 'home/livingroom/temp', ... (4 bytes))
+1794560373: Sending PUBACK to temp_sensor_01 (m262, rc16)
+1794560373: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m263, 'home/livingroom/temp', ... (4 bytes))
+1794560373: Sending PUBACK to temp_sensor_01 (m263, rc16)
+1794560373: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m264, 'home/livingroom/temp', ... (4 bytes))
+1794560373: Sending PUBACK to temp_sensor_01 (m264, rc16)
+1794560374: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m265, 'home/livingroom/temp', ... (4 bytes))
+1794560374: Sending PUBACK to temp_sensor_01 (m265, rc16)
+1794560374: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m266, 'home/livingroom/temp', ... (4 bytes))
+1794560374: Sending PUBACK to temp_sensor_01 (m266, rc16)
+1794560374: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m267, 'home/livingroom/temp', ... (4 bytes))
+1794560374: Sending PUBACK to temp_sensor_01 (m267, rc16)
+1794560374: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m268, 'home/livingroom/temp', ... (4 bytes))
+1794560374: Sending PUBACK to temp_sensor_01 (m268, rc16)
+1794560375: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m269, 'home/livingroom/temp', ... (4 bytes))
+1794560375: Sending PUBACK to temp_sensor_01 (m269, rc16)
+1794560375: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m270, 'home/livingroom/temp', ... (4 bytes))
+1794560375: Sending PUBACK to temp_sensor_01 (m270, rc16)
+1794560375: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m271, 'home/livingroom/temp', ... (4 bytes))
+1794560375: Sending PUBACK to temp_sensor_01 (m271, rc16)
+1794560375: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m272, 'home/livingroom/temp', ... (4 bytes))
+1794560375: Sending PUBACK to temp_sensor_01 (m272, rc16)
+1794560376: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m273, 'home/livingroom/temp', ... (4 bytes))
+1794560376: Sending PUBACK to temp_sensor_01 (m273, rc16)
+1794560376: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m274, 'home/livingroom/temp', ... (4 bytes))
+1794560376: Sending PUBACK to temp_sensor_01 (m274, rc16)
+1794560376: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m275, 'home/livingroom/temp', ... (4 bytes))
+1794560376: Sending PUBACK to temp_sensor_01 (m275, rc16)
+1794560376: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m276, 'home/livingroom/temp', ... (4 bytes))
+1794560376: Sending PUBACK to temp_sensor_01 (m276, rc16)
+1794560377: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m277, 'home/livingroom/temp', ... (4 bytes))
+1794560377: Sending PUBACK to temp_sensor_01 (m277, rc16)
+1794560377: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m19, 'home/livingroom/humidity', ... (4 bytes))
+1794560377: Sending PUBACK to humidity_sensor_01 (m19, rc16)
+1794560377: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m278, 'home/livingroom/temp', ... (4 bytes))
+1794560377: Sending PUBACK to temp_sensor_01 (m278, rc16)
+1794560377: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m279, 'home/livingroom/temp', ... (4 bytes))
+1794560377: Sending PUBACK to temp_sensor_01 (m279, rc16)
+1794560377: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m280, 'home/livingroom/temp', ... (4 bytes))
+1794560377: Sending PUBACK to temp_sensor_01 (m280, rc16)
+1794560378: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m281, 'home/livingroom/temp', ... (4 bytes))
+1794560378: Sending PUBACK to temp_sensor_01 (m281, rc16)
+1794560378: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m282, 'home/livingroom/temp', ... (4 bytes))
+1794560378: Sending PUBACK to temp_sensor_01 (m282, rc16)
+1794560378: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m283, 'home/livingroom/temp', ... (4 bytes))
+1794560378: Sending PUBACK to temp_sensor_01 (m283, rc16)
+1794560378: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m284, 'home/livingroom/temp', ... (4 bytes))
+1794560378: Sending PUBACK to temp_sensor_01 (m284, rc16)
+1794560379: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m285, 'home/livingroom/temp', ... (4 bytes))
+1794560379: Sending PUBACK to temp_sensor_01 (m285, rc16)
+1794560379: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m286, 'home/livingroom/temp', ... (4 bytes))
+1794560379: Sending PUBACK to temp_sensor_01 (m286, rc16)
+1794560379: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m287, 'home/livingroom/temp', ... (4 bytes))
+1794560379: Sending PUBACK to temp_sensor_01 (m287, rc16)
+1794560379: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m288, 'home/livingroom/temp', ... (4 bytes))
+1794560379: Sending PUBACK to temp_sensor_01 (m288, rc16)
+1794560380: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m289, 'home/livingroom/temp', ... (4 bytes))
+1794560380: Sending PUBACK to temp_sensor_01 (m289, rc16)
+1794560380: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m290, 'home/livingroom/temp', ... (4 bytes))
+1794560380: Sending PUBACK to temp_sensor_01 (m290, rc16)
+1794560380: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m291, 'home/livingroom/temp', ... (4 bytes))
+1794560380: Sending PUBACK to temp_sensor_01 (m291, rc16)
+1794560380: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m292, 'home/livingroom/temp', ... (4 bytes))
+1794560380: Sending PUBACK to temp_sensor_01 (m292, rc16)
+1794560381: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m293, 'home/livingroom/temp', ... (4 bytes))
+1794560381: Sending PUBACK to temp_sensor_01 (m293, rc16)
+1794560381: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m294, 'home/livingroom/temp', ... (4 bytes))
+1794560381: Sending PUBACK to temp_sensor_01 (m294, rc16)
+1794560381: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m295, 'home/livingroom/temp', ... (4 bytes))
+1794560381: Sending PUBACK to temp_sensor_01 (m295, rc16)
+1794560381: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m296, 'home/livingroom/temp', ... (4 bytes))
+1794560381: Sending PUBACK to temp_sensor_01 (m296, rc16)
+1794560382: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m297, 'home/livingroom/temp', ... (4 bytes))
+1794560382: Sending PUBACK to temp_sensor_01 (m297, rc16)
+1794560382: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m298, 'home/livingroom/temp', ... (4 bytes))
+1794560382: Sending PUBACK to temp_sensor_01 (m298, rc16)
+1794560382: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m299, 'home/livingroom/temp', ... (4 bytes))
+1794560382: Sending PUBACK to temp_sensor_01 (m299, rc16)
+1794560382: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m300, 'home/livingroom/temp', ... (4 bytes))
+1794560382: Sending PUBACK to temp_sensor_01 (m300, rc16)
+1794560383: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m301, 'home/livingroom/temp', ... (4 bytes))
+1794560383: Sending PUBACK to temp_sensor_01 (m301, rc16)
+1794560383: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m302, 'home/livingroom/temp', ... (4 bytes))
+1794560383: Sending PUBACK to temp_sensor_01 (m302, rc16)
+1794560383: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m303, 'home/livingroom/temp', ... (4 bytes))
+1794560383: Sending PUBACK to temp_sensor_01 (m303, rc16)
+1794560383: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m304, 'home/livingroom/temp', ... (4 bytes))
+1794560383: Sending PUBACK to temp_sensor_01 (m304, rc16)
+1794560384: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m305, 'home/livingroom/temp', ... (4 bytes))
+1794560384: Sending PUBACK to temp_sensor_01 (m305, rc16)
+1794560384: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m20, 'home/livingroom/humidity', ... (4 bytes))
+1794560384: Sending PUBACK to humidity_sensor_01 (m20, rc16)
+1794560384: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m306, 'home/livingroom/temp', ... (4 bytes))
+1794560384: Sending PUBACK to temp_sensor_01 (m306, rc16)
+1794560384: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m307, 'home/livingroom/temp', ... (4 bytes))
+1794560384: Sending PUBACK to temp_sensor_01 (m307, rc16)
+1794560386: Received PUBLISH from smart_plug_01 (d0, q1, r0, m5, 'home/livingroom/plug/state', ... (3 bytes))
+1794560386: Sending PUBACK to smart_plug_01 (m5, rc16)
+1794560389: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m308, 'home/livingroom/temp', ... (4 bytes))
+1794560389: Sending PUBACK to temp_sensor_01 (m308, rc16)
+1794560389: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m9, 'home/hallway/motion', ... (8 bytes))
+1794560389: Sending PUBACK to motion_sensor_01 (m9, rc16)
+1794560391: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m21, 'home/livingroom/humidity', ... (4 bytes))
+1794560391: Sending PUBACK to humidity_sensor_01 (m21, rc16)
+1794560394: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m309, 'home/livingroom/temp', ... (4 bytes))
+1794560394: Sending PUBACK to temp_sensor_01 (m309, rc16)
+1794560394: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m10, 'home/hallway/motion', ... (5 bytes))
+1794560394: Sending PUBACK to motion_sensor_01 (m10, rc16)
+1794560398: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m22, 'home/livingroom/humidity', ... (4 bytes))
+1794560398: Sending PUBACK to humidity_sensor_01 (m22, rc16)
+1794560399: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m310, 'home/livingroom/temp', ... (4 bytes))
+1794560399: Sending PUBACK to temp_sensor_01 (m310, rc16)
+1794560400: Received PINGREQ from temp_sensor_01
+1794560400: Sending PINGRESP to temp_sensor_01
+1794560404: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m311, 'home/livingroom/temp', ... (4 bytes))
+1794560404: Sending PUBACK to temp_sensor_01 (m311, rc16)
+1794560405: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m23, 'home/livingroom/humidity', ... (4 bytes))
+1794560405: Sending PUBACK to humidity_sensor_01 (m23, rc16)
+1794560409: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m312, 'home/livingroom/temp', ... (4 bytes))
+1794560409: Sending PUBACK to temp_sensor_01 (m312, rc16)
+1794560412: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m24, 'home/livingroom/humidity', ... (4 bytes))
+1794560412: Sending PUBACK to humidity_sensor_01 (m24, rc16)
+1794560414: Received DISCONNECT from temp_sensor_01
+1794560414: Client temp_sensor_01 [127.0.0.1:62139] disconnected.
+1794560414: Client smart_plug_01 [127.0.0.1:49750] disconnected: connection closed by client.
+1794560414: Client motion_sensor_01 [127.0.0.1:49709] disconnected: connection closed by client.
+1794560414: Client humidity_sensor_01 [127.0.0.1:49715] disconnected: connection closed by client.
