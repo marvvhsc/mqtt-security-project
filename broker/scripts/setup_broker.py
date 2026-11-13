@@ -12,8 +12,21 @@ import subprocess
 import threading
 import uuid
 
-SENSORS = [('test_sensor', 'temperature_publisher', 'home/livingroom/temp'),
-           ('humidity_sensor', 'humidity_publisher', 'home/livingroom/humidity')]
+def acl(kind, topic):
+    return dict(acltype=kind, topic=topic, allow=True)
+
+
+COMMAND_TOPIC = 'home/livingroom/plug/set'
+STATE_TOPIC = 'home/livingroom/plug/state'
+ACCOUNTS = [
+    ('test_sensor', 'temperature_publisher', [acl('publishClientSend', 'home/livingroom/temp')]),
+    ('humidity_sensor', 'humidity_publisher', [acl('publishClientSend', 'home/livingroom/humidity')]),
+    ('motion_sensor', 'motion_publisher', [acl('publishClientSend', 'home/hallway/motion')]),
+    ('smart_plug', 'smart_plug_actuator', [acl('publishClientSend', STATE_TOPIC),
+        acl('subscribeLiteral', COMMAND_TOPIC), acl('publishClientReceive', COMMAND_TOPIC)]),
+    ('home_controller', 'plug_controller', [acl('publishClientSend', COMMAND_TOPIC),
+        acl('subscribeLiteral', STATE_TOPIC), acl('publishClientReceive', STATE_TOPIC)]),
+]
 
 
 def config_text(root, installation, port):
@@ -137,15 +150,18 @@ class AdminAPI:
         self.client.loop_stop()
 
 
-def plan_sensor(user, role, topic, client_data, role_data):
+def plan_account(user, role, expected_acls, client_data, role_data):
     commands = []
     if role_data is None:
-        commands += [('createRole', dict(rolename=role)),
-                     ('addRoleACL', dict(rolename=role, acltype='publishClientSend', topic=topic, allow=True))]
+        commands.append(('createRole', dict(rolename=role)))
+        commands.extend(('addRoleACL', dict(rolename=role, **entry)) for entry in expected_acls)
     else:
         acls = role_data['role'].get('acls', [])
-        if len(acls) != 1 or any(a.get('acltype') != 'publishClientSend' or
-                                 a.get('topic') != topic or a.get('allow') is not True for a in acls):
+        def signature(entry):
+            return entry.get('acltype'), entry.get('topic'), entry.get('allow')
+        if (len(acls) != len(expected_acls)
+                or any(a.get('allow') is not True for a in acls)
+                or {signature(a) for a in acls} != {signature(a) for a in expected_acls}):
             raise RuntimeError(f'Conflicting ACLs in {role}; review manually. No provisioning applied.')
     if client_data is None:
         commands += [('createClient', dict(username=user)),
@@ -162,9 +178,23 @@ def plan_sensor(user, role, topic, client_data, role_data):
     return commands
 
 
+def provisioning_plan(api):
+    defaults = api.request('getDefaultACLAccess').get('acls', [])
+    for kind in ('publishClientSend', 'subscribe'):
+        if not any(a.get('acltype') == kind and a.get('allow') is False for a in defaults):
+            raise RuntimeError(f'Default {kind} is not explicitly deny; review broker policy manually.')
+    commands = []
+    for user, role, expected in ACCOUNTS:
+        client = api.request('getClient', missing_ok=True, username=user)
+        role_data = api.request('getRole', missing_ok=True, rolename=role)
+        commands.extend(plan_account(user, role, expected, client, role_data))
+        print(f'{user}: ' + ('will create' if client is None else 'preserve existing account/password'))
+    return commands
+
+
 def provision(args):
     if args.dry_run:
-        print('DRY RUN: would inspect admin defaults, two accounts and their roles; add missing objects only.')
+        print('DRY RUN: would inspect deny defaults, four device accounts, home_controller and their roles.')
         print('No connection or account changes. Passwords for existing accounts are never reset.')
         return
     password = getpass.getpass('Existing Dynamic Security admin password: ')
@@ -173,15 +203,7 @@ def provision(args):
     api = AdminAPI(args.port, password)
     try:
         # Preflight all accounts/roles before any mutation; fail closed on conflicts.
-        defaults = api.request('getDefaultACLAccess').get('acls', [])
-        if not any(a.get('acltype') == 'publishClientSend' and a.get('allow') is False for a in defaults):
-            raise RuntimeError('Default publishClientSend is not explicitly deny; review broker policy manually.')
-        commands = []
-        for user, role, topic in SENSORS:
-            client = api.request('getClient', missing_ok=True, username=user)
-            role_data = api.request('getRole', missing_ok=True, rolename=role)
-            commands.extend(plan_sensor(user, role, topic, client, role_data))
-            print(f'{user}: ' + ('will create' if client is None else 'preserve existing account/password'))
+        commands = provisioning_plan(api)
         for command, fields in commands:
             if command == 'createClient':
                 first = getpass.getpass(f"New password for {fields['username']}: ")
@@ -192,15 +214,15 @@ def provision(args):
             api.request(command, **fields)
             print(f'Completed: {command}')
         # Inspect resulting roles/accounts instead of relying on command submission.
-        for user, role, topic in SENSORS:
-            remaining = plan_sensor(user, role, topic,
+        for user, role, expected in ACCOUNTS:
+            remaining = plan_account(user, role, expected,
                                     api.request('getClient', username=user),
                                     api.request('getRole', rolename=role))
             if remaining:
                 raise RuntimeError(f'Post-setup check incomplete for {user}')
-        print('Setup verified: both accounts and expected roles exist. Existing passwords unchanged.')
-        print('Next: python .\\broker\\scripts\\test_device_isolation.py')
-        print('This verifies policy structure; run the isolation test to verify actual behavior.')
+        print('Setup verified: four devices and home_controller have expected roles. Existing passwords unchanged.')
+        print('Next: python .\\broker\\scripts\\verify_permissions.py')
+        print('This verifies policy structure; the permission check verifies actual MQTT behavior.')
     finally:
         api.close()
 
