@@ -4,6 +4,8 @@ import time
 
 import paho.mqtt.client as mqtt
 
+from shutdown import shutdown_event
+
 
 class SmartPlugState:
     def __init__(self, initial_state="OFF"):
@@ -90,7 +92,7 @@ def main():
     parser.add_argument("--command-topic", default="home/livingroom/plug/set", help="Topic to receive commands")
     parser.add_argument("--state-topic", default="home/livingroom/plug/state", help="Topic to publish state")
     parser.add_argument("--heartbeat", type=float, default=45.0, help="Heartbeat interval to re-report state (s)")
-    args = parser.parse_args()
+    args, stopping = shutdown_event(parser)
 
     plug = SmartPlugState(initial_state="OFF")
     connected = threading.Event()
@@ -127,13 +129,13 @@ def main():
         if not connected.wait(timeout=10):
             parser.exit(1, "No successful connection within 10 seconds; check credentials and broker.\n")
 
-        while True:
+        while not stopping.is_set():
             # Sleep for heartbeat duration while checking connection
             deadline = time.monotonic() + args.heartbeat
-            while time.monotonic() < deadline and connected.is_set():
-                time.sleep(min(1.0, deadline - time.monotonic()))
+            while time.monotonic() < deadline and connected.is_set() and not stopping.is_set():
+                stopping.wait(max(0, min(1.0, deadline - time.monotonic())))
 
-            if not connected.is_set():
+            if stopping.is_set() or not connected.is_set():
                 continue
 
             # Heartbeat: confirm current state to broker
