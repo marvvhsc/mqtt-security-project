@@ -1,0 +1,9 @@
+name: mqtt-security-project
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - scikit-learn=1.7.2
+  - pip
+  - pip:
+      - paho-mqtt==2.1.0
