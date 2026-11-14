@@ -1,0 +1,94 @@
+{
+  "recording_id": "normal-steady-20261114T165321618355Z-01",
+  "condition": "normal",
+  "start_utc": "2026-11-14T16:53:24.093132+00:00",
+  "end_utc": "2026-11-14T16:55:24.093624+00:00",
+  "devices": [
+    "temp_sensor_01",
+    "humidity_sensor_01",
+    "motion_sensor_01",
+    "smart_plug_01"
+  ],
+  "plan_seed": 7,
+  "session_number": 1,
+  "session_kind": "steady",
+  "actions": [
+    {
+      "at": 6,
+      "action": "start",
+      "device": "normal_controller",
+      "value": null,
+      "timestamp_utc": "2026-11-14T16:53:30.096531+00:00"
+    },
+    {
+      "at": 6,
+      "action": "start",
+      "device": "temp_sensor",
+      "value": 5,
+      "timestamp_utc": "2026-11-14T16:53:30.111650+00:00"
+    },
+    {
+      "at": 6,
+      "action": "start",
+      "device": "smart_plug",
+      "value": null,
+      "timestamp_utc": "2026-11-14T16:53:30.136664+00:00"
+    },
+    {
+      "at": 10,
+      "action": "start",
+      "device": "motion_sensor",
+      "value": [
+        24,
+        40
+      ],
+      "timestamp_utc": "2026-11-14T16:53:34.093572+00:00"
+    },
+    {
+      "at": 10,
+      "action": "start",
+      "device": "humidity_sensor",
+      "value": 6,
+      "timestamp_utc": "2026-11-14T16:53:34.108281+00:00"
+    },
+    {
+      "at": 120,
+      "action": "finish",
+      "device": null,
+      "value": null,
+      "timestamp_utc": "2026-11-14T16:55:24.093624+00:00"
+    },
+    {
+      "action": "cleanup",
+      "device": "temp_sensor",
+      "value": null,
+      "shutdown": "graceful",
+      "shutdown_observed": "graceful",
+      "timestamp_utc": "2026-11-14T16:55:24.170561+00:00"
+    },
+    {
+      "action": "cleanup",
+      "device": "smart_plug",
+      "value": null,
+      "shutdown": "graceful",
+      "shutdown_observed": "graceful",
+      "timestamp_utc": "2026-11-14T16:55:24.236922+00:00"
+    },
+    {
+      "action": "cleanup",
+      "device": "motion_sensor",
+      "value": null,
+      "shutdown": "graceful",
+      "shutdown_observed": "graceful",
+      "timestamp_utc": "2026-11-14T16:55:24.300844+00:00"
+    },
+    {
+      "action": "cleanup",
+      "device": "humidity_sensor",
+      "value": null,
+      "shutdown": "graceful",
+      "shutdown_observed": "graceful",
+      "timestamp_utc": "2026-11-14T16:55:24.367864+00:00"
+    }
+  ]
+}

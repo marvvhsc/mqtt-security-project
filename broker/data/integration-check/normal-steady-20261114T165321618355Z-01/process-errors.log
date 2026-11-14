@@ -1,0 +1,9 @@
+The client 'admin' has been created in the file 'C:\Users\claine\AppData\Local\Temp\mqtt-normal-031wv9bw\dynamic-security.json'.
+This client is configured to allow you to administer the dynamic security plugin only.
+It does not have access to publish messages to normal topics.
+You should create your application clients to do that, for example:
+   mosquitto_ctrl <connect options> dynsec createClient <username>
+   mosquitto_ctrl <connect options> dynsec createRole <rolename>
+   mosquitto_ctrl <connect options> dynsec addRoleACL <rolename> publishClientSend my/topic [priority]
+   mosquitto_ctrl <connect options> dynsec addClientRole <username> <rolename> [priority]
+See https://mosquitto.org/documentation/dynamic-security/ for details of all commands.

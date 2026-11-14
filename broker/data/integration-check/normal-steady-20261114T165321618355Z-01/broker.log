@@ -1,0 +1,279 @@
+1794675202: mosquitto version 2.1.2 starting
+1794675202: Config loaded from C:\Users\claine\AppData\Local\Temp\mqtt-normal-031wv9bw\mosquitto.conf.
+1794675202: Bridge support available.
+1794675202: Persistence support available.
+1794675202: TLS support available.
+1794675202: TLS-PSK support available.
+1794675202: Websockets support available.
+1794675202: Loading plugin: C:/Program Files/Mosquitto/mosquitto_dynamic_security.dll
+1794675202: Plugin dynamic-security has registered to receive 'control' events on topic $CONTROL/dynamic-security/v1.
+1794675202: Plugin dynamic-security has registered to receive 'basic-auth' events.
+1794675202: Plugin dynamic-security has registered to receive 'acl-check' events.
+1794675202: Plugin dynamic-security has registered to receive 'tick' events.
+1794675202: Plugin dynamic-security loaded.
+1794675202: Opening ipv4 listen socket on port 53916.
+1794675202: mosquitto version 2.1.2 running
+1794675203: New connection from 127.0.0.1:53917 on port 53916.
+1794675203: New client connected from 127.0.0.1:53917 as setup-5c85d4e2bd61 (p5, c1, k30, u'admin').
+1794675203: No will message specified.
+1794675203: Sending CONNACK to setup-5c85d4e2bd61 (0, 0)
+1794675203: Received SUBSCRIBE from setup-5c85d4e2bd61
+1794675203: 	$CONTROL/dynamic-security/v1/response (QoS 1)
+1794675203: setup-5c85d4e2bd61 1 $CONTROL/dynamic-security/v1/response
+1794675203: Sending SUBACK to setup-5c85d4e2bd61
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m2, '$CONTROL/dynamic-security/v1', ... (123 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createRole | rolename=test_sensor
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m2, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m3, '$CONTROL/dynamic-security/v1', ... (203 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=test_sensor | acltype=publishClientSend | topic=home/livingroom/temp | priority=0 | allow=true
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m3, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m4, '$CONTROL/dynamic-security/v1', ... (203 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createClient | username=test_sensor | password=*****
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m4, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (95 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m5, '$CONTROL/dynamic-security/v1', ... (153 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addClientRole | username=test_sensor | rolename=test_sensor | priority=-1
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m5, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (96 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m6, '$CONTROL/dynamic-security/v1', ... (127 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createRole | rolename=humidity_sensor
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m6, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m7, '$CONTROL/dynamic-security/v1', ... (211 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=humidity_sensor | acltype=publishClientSend | topic=home/livingroom/humidity | priority=0 | allow=true
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m7, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m8, '$CONTROL/dynamic-security/v1', ... (211 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createClient | username=humidity_sensor | password=*****
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m8, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (95 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m9, '$CONTROL/dynamic-security/v1', ... (161 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addClientRole | username=humidity_sensor | rolename=humidity_sensor | priority=-1
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m9, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (96 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m10, '$CONTROL/dynamic-security/v1', ... (125 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createRole | rolename=motion_sensor
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m10, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m11, '$CONTROL/dynamic-security/v1', ... (204 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=motion_sensor | acltype=publishClientSend | topic=home/hallway/motion | priority=0 | allow=true
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m11, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m12, '$CONTROL/dynamic-security/v1', ... (207 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createClient | username=motion_sensor | password=*****
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m12, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (95 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m13, '$CONTROL/dynamic-security/v1', ... (157 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addClientRole | username=motion_sensor | rolename=motion_sensor | priority=-1
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m13, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (96 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m14, '$CONTROL/dynamic-security/v1', ... (122 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createRole | rolename=smart_plug
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m14, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m15, '$CONTROL/dynamic-security/v1', ... (208 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=smart_plug | acltype=publishClientSend | topic=home/livingroom/plug/state | priority=0 | allow=true
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m15, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m16, '$CONTROL/dynamic-security/v1', ... (205 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=smart_plug | acltype=subscribeLiteral | topic=home/livingroom/plug/set | priority=0 | allow=true
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m16, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m17, '$CONTROL/dynamic-security/v1', ... (209 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=smart_plug | acltype=publishClientReceive | topic=home/livingroom/plug/set | priority=0 | allow=true
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m17, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m18, '$CONTROL/dynamic-security/v1', ... (201 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createClient | username=smart_plug | password=*****
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m18, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (95 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m19, '$CONTROL/dynamic-security/v1', ... (151 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | addClientRole | username=smart_plug | rolename=smart_plug | priority=-1
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m19, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (96 bytes))
+1794675203: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m20, '$CONTROL/dynamic-security/v1', ... (129 bytes))
+1794675203: dynsec: setup-5c85d4e2bd61/admin | createRole | rolename=normal_controller
+1794675203: Sending PUBACK to setup-5c85d4e2bd61 (m20, rc0)
+1794675203: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675204: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m21, '$CONTROL/dynamic-security/v1', ... (213 bytes))
+1794675204: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=normal_controller | acltype=publishClientSend | topic=home/livingroom/plug/set | priority=0 | allow=true
+1794675204: Sending PUBACK to setup-5c85d4e2bd61 (m21, rc0)
+1794675204: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675204: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m22, '$CONTROL/dynamic-security/v1', ... (214 bytes))
+1794675204: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=normal_controller | acltype=subscribeLiteral | topic=home/livingroom/plug/state | priority=0 | allow=true
+1794675204: Sending PUBACK to setup-5c85d4e2bd61 (m22, rc0)
+1794675204: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675204: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m23, '$CONTROL/dynamic-security/v1', ... (218 bytes))
+1794675204: dynsec: setup-5c85d4e2bd61/admin | addRoleACL | rolename=normal_controller | acltype=publishClientReceive | topic=home/livingroom/plug/state | priority=0 | allow=true
+1794675204: Sending PUBACK to setup-5c85d4e2bd61 (m23, rc0)
+1794675204: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (93 bytes))
+1794675204: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m24, '$CONTROL/dynamic-security/v1', ... (215 bytes))
+1794675204: dynsec: setup-5c85d4e2bd61/admin | createClient | username=normal_controller | password=*****
+1794675204: Sending PUBACK to setup-5c85d4e2bd61 (m24, rc0)
+1794675204: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (95 bytes))
+1794675204: Received PUBLISH from setup-5c85d4e2bd61 (d0, q1, r0, m25, '$CONTROL/dynamic-security/v1', ... (165 bytes))
+1794675204: dynsec: setup-5c85d4e2bd61/admin | addClientRole | username=normal_controller | rolename=normal_controller | priority=-1
+1794675204: Sending PUBACK to setup-5c85d4e2bd61 (m25, rc0)
+1794675204: Sending PUBLISH to setup-5c85d4e2bd61 (d0, q0, r0, m0, '$CONTROL/dynamic-security/v1/response', ... (96 bytes))
+1794675204: Received DISCONNECT from setup-5c85d4e2bd61
+1794675204: Client setup-5c85d4e2bd61 [127.0.0.1:53917] disconnected.
+1794675210: New connection from 127.0.0.1:53971 on port 53916.
+1794675210: New client connected from 127.0.0.1:53971 as normal_controller_01 (p5, c1, k30, u'normal_controller').
+1794675210: No will message specified.
+1794675210: Sending CONNACK to normal_controller_01 (0, 0)
+1794675210: Received SUBSCRIBE from normal_controller_01
+1794675210: 	home/livingroom/plug/state (QoS 1)
+1794675210: normal_controller_01 1 home/livingroom/plug/state
+1794675210: Sending SUBACK to normal_controller_01
+1794675211: New connection from 127.0.0.1:53975 on port 53916.
+1794675211: New client connected from 127.0.0.1:53975 as temp_sensor_01 (p5, c1, k60, u'test_sensor').
+1794675211: No will message specified.
+1794675211: Sending CONNACK to temp_sensor_01 (0, 0)
+1794675211: New connection from 127.0.0.1:53976 on port 53916.
+1794675211: New client connected from 127.0.0.1:53976 as smart_plug_01 (p5, c1, k60, u'smart_plug').
+1794675211: No will message specified.
+1794675211: Sending CONNACK to smart_plug_01 (0, 0)
+1794675211: Received SUBSCRIBE from smart_plug_01
+1794675211: 	home/livingroom/plug/set (QoS 1)
+1794675211: smart_plug_01 1 home/livingroom/plug/set
+1794675211: Sending SUBACK to smart_plug_01
+1794675211: Received PUBLISH from smart_plug_01 (d0, q1, r0, m2, 'home/livingroom/plug/state', ... (3 bytes))
+1794675211: Sending PUBLISH to normal_controller_01 (d0, q1, r0, m1, 'home/livingroom/plug/state', ... (3 bytes))
+1794675211: Sending PUBACK to smart_plug_01 (m2, rc0)
+1794675211: Received PUBACK from normal_controller_01 (Mid: 1, RC:0)
+1794675211: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m1, 'home/livingroom/temp', ... (4 bytes))
+1794675211: Sending PUBACK to temp_sensor_01 (m1, rc16)
+1794675215: New connection from 127.0.0.1:53982 on port 53916.
+1794675215: New client connected from 127.0.0.1:53982 as motion_sensor_01 (p5, c1, k60, u'motion_sensor').
+1794675215: No will message specified.
+1794675215: Sending CONNACK to motion_sensor_01 (0, 0)
+1794675216: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m2, 'home/livingroom/temp', ... (4 bytes))
+1794675216: Sending PUBACK to temp_sensor_01 (m2, rc16)
+1794675216: New connection from 127.0.0.1:53986 on port 53916.
+1794675216: New client connected from 127.0.0.1:53986 as humidity_sensor_01 (p5, c1, k60, u'humidity_sensor').
+1794675216: No will message specified.
+1794675216: Sending CONNACK to humidity_sensor_01 (0, 0)
+1794675216: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m1, 'home/livingroom/humidity', ... (4 bytes))
+1794675216: Sending PUBACK to humidity_sensor_01 (m1, rc16)
+1794675221: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m3, 'home/livingroom/temp', ... (4 bytes))
+1794675221: Sending PUBACK to temp_sensor_01 (m3, rc16)
+1794675222: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m2, 'home/livingroom/humidity', ... (4 bytes))
+1794675222: Sending PUBACK to humidity_sensor_01 (m2, rc16)
+1794675226: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m4, 'home/livingroom/temp', ... (4 bytes))
+1794675226: Sending PUBACK to temp_sensor_01 (m4, rc16)
+1794675228: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m3, 'home/livingroom/humidity', ... (4 bytes))
+1794675228: Sending PUBACK to humidity_sensor_01 (m3, rc16)
+1794675231: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m5, 'home/livingroom/temp', ... (4 bytes))
+1794675231: Sending PUBACK to temp_sensor_01 (m5, rc16)
+1794675234: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m4, 'home/livingroom/humidity', ... (4 bytes))
+1794675234: Sending PUBACK to humidity_sensor_01 (m4, rc16)
+1794675236: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m6, 'home/livingroom/temp', ... (4 bytes))
+1794675236: Sending PUBACK to temp_sensor_01 (m6, rc16)
+1794675240: Received PINGREQ from normal_controller_01
+1794675240: Sending PINGRESP to normal_controller_01
+1794675240: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m5, 'home/livingroom/humidity', ... (4 bytes))
+1794675240: Sending PUBACK to humidity_sensor_01 (m5, rc16)
+1794675241: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m7, 'home/livingroom/temp', ... (4 bytes))
+1794675241: Sending PUBACK to temp_sensor_01 (m7, rc16)
+1794675246: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m8, 'home/livingroom/temp', ... (4 bytes))
+1794675246: Sending PUBACK to temp_sensor_01 (m8, rc16)
+1794675246: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m6, 'home/livingroom/humidity', ... (4 bytes))
+1794675246: Sending PUBACK to humidity_sensor_01 (m6, rc16)
+1794675250: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m1, 'home/hallway/motion', ... (8 bytes))
+1794675250: Sending PUBACK to motion_sensor_01 (m1, rc16)
+1794675251: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m9, 'home/livingroom/temp', ... (4 bytes))
+1794675251: Sending PUBACK to temp_sensor_01 (m9, rc16)
+1794675252: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m7, 'home/livingroom/humidity', ... (4 bytes))
+1794675252: Sending PUBACK to humidity_sensor_01 (m7, rc16)
+1794675254: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m2, 'home/hallway/motion', ... (5 bytes))
+1794675254: Sending PUBACK to motion_sensor_01 (m2, rc16)
+1794675256: Received PUBLISH from smart_plug_01 (d0, q1, r0, m3, 'home/livingroom/plug/state', ... (3 bytes))
+1794675256: Sending PUBLISH to normal_controller_01 (d0, q1, r0, m2, 'home/livingroom/plug/state', ... (3 bytes))
+1794675256: Sending PUBACK to smart_plug_01 (m3, rc0)
+1794675256: Received PUBACK from normal_controller_01 (Mid: 2, RC:0)
+1794675256: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m10, 'home/livingroom/temp', ... (4 bytes))
+1794675256: Sending PUBACK to temp_sensor_01 (m10, rc16)
+1794675258: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m8, 'home/livingroom/humidity', ... (4 bytes))
+1794675258: Sending PUBACK to humidity_sensor_01 (m8, rc16)
+1794675261: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m11, 'home/livingroom/temp', ... (4 bytes))
+1794675261: Sending PUBACK to temp_sensor_01 (m11, rc16)
+1794675264: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m9, 'home/livingroom/humidity', ... (4 bytes))
+1794675264: Sending PUBACK to humidity_sensor_01 (m9, rc16)
+1794675266: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m12, 'home/livingroom/temp', ... (4 bytes))
+1794675266: Sending PUBACK to temp_sensor_01 (m12, rc16)
+1794675270: Received PINGREQ from normal_controller_01
+1794675270: Sending PINGRESP to normal_controller_01
+1794675270: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m10, 'home/livingroom/humidity', ... (4 bytes))
+1794675270: Sending PUBACK to humidity_sensor_01 (m10, rc16)
+1794675271: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m13, 'home/livingroom/temp', ... (4 bytes))
+1794675271: Sending PUBACK to temp_sensor_01 (m13, rc16)
+1794675271: Received PINGREQ from temp_sensor_01
+1794675271: Sending PINGRESP to temp_sensor_01
+1794675271: Received PINGREQ from smart_plug_01
+1794675271: Sending PINGRESP to smart_plug_01
+1794675275: Received PINGREQ from motion_sensor_01
+1794675275: Sending PINGRESP to motion_sensor_01
+1794675276: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m14, 'home/livingroom/temp', ... (4 bytes))
+1794675276: Sending PUBACK to temp_sensor_01 (m14, rc16)
+1794675276: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m11, 'home/livingroom/humidity', ... (4 bytes))
+1794675276: Sending PUBACK to humidity_sensor_01 (m11, rc16)
+1794675276: Received PINGREQ from humidity_sensor_01
+1794675276: Sending PINGRESP to humidity_sensor_01
+1794675280: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m3, 'home/hallway/motion', ... (8 bytes))
+1794675280: Sending PUBACK to motion_sensor_01 (m3, rc16)
+1794675281: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m15, 'home/livingroom/temp', ... (4 bytes))
+1794675281: Sending PUBACK to temp_sensor_01 (m15, rc16)
+1794675282: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m12, 'home/livingroom/humidity', ... (4 bytes))
+1794675282: Sending PUBACK to humidity_sensor_01 (m12, rc16)
+1794675285: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m4, 'home/hallway/motion', ... (5 bytes))
+1794675285: Sending PUBACK to motion_sensor_01 (m4, rc16)
+1794675286: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m16, 'home/livingroom/temp', ... (4 bytes))
+1794675286: Sending PUBACK to temp_sensor_01 (m16, rc16)
+1794675288: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m13, 'home/livingroom/humidity', ... (4 bytes))
+1794675288: Sending PUBACK to humidity_sensor_01 (m13, rc16)
+1794675291: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m17, 'home/livingroom/temp', ... (4 bytes))
+1794675291: Sending PUBACK to temp_sensor_01 (m17, rc16)
+1794675294: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m14, 'home/livingroom/humidity', ... (4 bytes))
+1794675294: Sending PUBACK to humidity_sensor_01 (m14, rc16)
+1794675296: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m18, 'home/livingroom/temp', ... (4 bytes))
+1794675296: Sending PUBACK to temp_sensor_01 (m18, rc16)
+1794675300: Received PINGREQ from normal_controller_01
+1794675300: Sending PINGRESP to normal_controller_01
+1794675300: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m15, 'home/livingroom/humidity', ... (4 bytes))
+1794675300: Sending PUBACK to humidity_sensor_01 (m15, rc16)
+1794675301: Received PUBLISH from smart_plug_01 (d0, q1, r0, m4, 'home/livingroom/plug/state', ... (3 bytes))
+1794675301: Sending PUBLISH to normal_controller_01 (d0, q1, r0, m3, 'home/livingroom/plug/state', ... (3 bytes))
+1794675301: Sending PUBACK to smart_plug_01 (m4, rc0)
+1794675301: Received PUBACK from normal_controller_01 (Mid: 3, RC:0)
+1794675301: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m19, 'home/livingroom/temp', ... (4 bytes))
+1794675301: Sending PUBACK to temp_sensor_01 (m19, rc16)
+1794675306: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m20, 'home/livingroom/temp', ... (4 bytes))
+1794675306: Sending PUBACK to temp_sensor_01 (m20, rc16)
+1794675307: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m16, 'home/livingroom/humidity', ... (4 bytes))
+1794675307: Sending PUBACK to humidity_sensor_01 (m16, rc16)
+1794675311: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m21, 'home/livingroom/temp', ... (4 bytes))
+1794675311: Sending PUBACK to temp_sensor_01 (m21, rc16)
+1794675313: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m17, 'home/livingroom/humidity', ... (4 bytes))
+1794675313: Sending PUBACK to humidity_sensor_01 (m17, rc16)
+1794675316: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m5, 'home/hallway/motion', ... (8 bytes))
+1794675316: Sending PUBACK to motion_sensor_01 (m5, rc16)
+1794675316: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m22, 'home/livingroom/temp', ... (4 bytes))
+1794675316: Sending PUBACK to temp_sensor_01 (m22, rc16)
+1794675319: Received PUBLISH from humidity_sensor_01 (d0, q1, r0, m18, 'home/livingroom/humidity', ... (4 bytes))
+1794675319: Sending PUBACK to humidity_sensor_01 (m18, rc16)
+1794675321: Received PUBLISH from motion_sensor_01 (d0, q1, r0, m6, 'home/hallway/motion', ... (5 bytes))
+1794675321: Sending PUBACK to motion_sensor_01 (m6, rc16)
+1794675321: Received PUBLISH from temp_sensor_01 (d0, q1, r0, m23, 'home/livingroom/temp', ... (4 bytes))
+1794675321: Sending PUBACK to temp_sensor_01 (m23, rc16)
+1794675324: Received DISCONNECT from normal_controller_01
+1794675324: Client normal_controller_01 [127.0.0.1:53971] disconnected.
+1794675324: Received DISCONNECT from temp_sensor_01
+1794675324: Client temp_sensor_01 [127.0.0.1:53975] disconnected.
+1794675324: Received DISCONNECT from smart_plug_01
+1794675324: Client smart_plug_01 [127.0.0.1:53976] disconnected.
+1794675324: Received DISCONNECT from motion_sensor_01
+1794675324: Client motion_sensor_01 [127.0.0.1:53982] disconnected.
+1794675324: Received DISCONNECT from humidity_sensor_01
+1794675324: Client humidity_sensor_01 [127.0.0.1:53986] disconnected.
