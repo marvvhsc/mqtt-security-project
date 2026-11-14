@@ -6,6 +6,8 @@ import time
 
 import paho.mqtt.client as mqtt
 
+from shutdown import shutdown_event
+
 
 def on_connect(client, userdata, flags, reason_code, properties=None):
     if reason_code == 0:
@@ -40,7 +42,7 @@ def main():
     parser.add_argument("--topic", default="home/hallway/motion", help="Publish topic")
     parser.add_argument("--min-quiet", type=float, default=15.0, help="Minimum quiet interval (seconds)")
     parser.add_argument("--max-quiet", type=float, default=30.0, help="Maximum quiet interval (seconds)")
-    args = parser.parse_args()
+    args, stopping = shutdown_event(parser)
 
     if args.min_quiet <= 0 or args.max_quiet < args.min_quiet:
         parser.error("Quiet intervals must be positive, and max-quiet must be >= min-quiet")
@@ -75,17 +77,17 @@ def main():
             parser.exit(1, "No successful connection within 10 seconds; check credentials and broker.\n")
 
         print("[STATUS] Motion sensor online. Entering idle monitoring state...", flush=True)
-        while True:
+        while not stopping.is_set():
             # Random quiet period where device stays connected but produces zero messages
             quiet_duration = random.uniform(args.min_quiet, args.max_quiet)
             print(f"[IDLE] Hallway quiet. Sleeping for {quiet_duration:.1f}s...", flush=True)
             
             # Sleep for the quiet duration while monitoring connection
             deadline = time.monotonic() + quiet_duration
-            while time.monotonic() < deadline and connected.is_set():
-                time.sleep(min(1.0, deadline - time.monotonic()))
+            while time.monotonic() < deadline and connected.is_set() and not stopping.is_set():
+                stopping.wait(max(0, min(1.0, deadline - time.monotonic())))
 
-            if not connected.is_set():
+            if stopping.is_set() or not connected.is_set():
                 continue
 
             # Motion event triggered
@@ -95,9 +97,9 @@ def main():
                 print(f"[QUEUED] 'detected' to {args.topic} (mid {res1.mid})", flush=True)
 
             # Hold active state for 3-5 seconds (person walking past)
-            time.sleep(random.uniform(3.0, 5.0))
+            stopping.wait(random.uniform(3.0, 5.0))
 
-            if not connected.is_set():
+            if stopping.is_set() or not connected.is_set():
                 continue
 
             # Motion cleared

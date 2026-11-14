@@ -14,6 +14,23 @@ Run PowerShell commands from the repository root. Use the local Dynamic Security
 
 Accounts and topic permissions must already exist on this broker. Run the temperature simulator OR the scenario runner, never both with their default client ID: duplicate client IDs displace existing connections. Both use plain decimal payloads, MQTT v5, QoS 1 and non-retained publishes.
 
+## Collect varied normal sessions automatically
+
+On Windows, use the same Python installation that runs the devices (Paho MQTT 2.x required):
+
+```powershell
+python .\broker\scripts\collect_normal.py --sessions 2 --steady-seconds 120 --seed 7 --dry-run
+python .\broker\scripts\collect_normal.py --sessions 4 --seed 7
+```
+
+The runner starts a separate Mosquitto broker on loopback for each session, with its own log and temporary accounts. Use `--mosquitto-dir` if Mosquitto is installed outside `C:\Program Files\mosquitto`, and `--output` to choose another recording directory.
+
+The runner alternates steady sessions (10 minutes by default, with zero or two plug commands) and varied sessions (3–4 minutes). Each varied session restarts one to three sensors at new reporting or motion intervals, using clean disconnects and, where scheduled, abrupt stops. The runner checks that devices continue to publish at their expected cadence and confirms plug commands by reading the state topic. For a short live check, run two sessions with `--steady-seconds 120` and omit `--dry-run`. The seed repeats the schedule, while simulator randomness and network timing can differ.
+
+Each successful session gets a new `normal-steady-*` or `normal-varied-*` folder under `broker/data/normal/` with the broker log, an action timeline in `metadata.json`, capture coverage, events, and five-second device and broker feature CSVs. Keep the machine awake while collecting. The runner stops on a detected interruption, device failure, or rejected traffic and reports the incomplete folder. Only use sessions with a completed export.
+
+Assign whole recordings to normal training and validation, so both contain varied behavior without sharing windows from the same recording. Keep the attack test recordings separate. This runner exports individual recordings and leaves the existing splits unchanged. The split command below still takes a single normal recording.
+
 ## Reproduce the bounded scenario
 
 1. Start the broker and leave it running:
