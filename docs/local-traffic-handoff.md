@@ -14,22 +14,13 @@ Run PowerShell commands from the repository root. Use the local Dynamic Security
 
 Accounts and topic permissions must already exist on this broker. Run the temperature simulator OR the scenario runner, never both with their default client ID: duplicate client IDs displace existing connections. Both use plain decimal payloads, MQTT v5, QoS 1 and non-retained publishes.
 
-## Collect varied normal sessions automatically
+## Collect normal sessions
 
-On Windows, use the same Python installation that runs the devices (Paho MQTT 2.x required):
-
-```powershell
-python .\broker\scripts\collect_normal.py --sessions 2 --steady-seconds 120 --seed 7 --dry-run
-python .\broker\scripts\collect_normal.py --sessions 4 --seed 7
-```
-
-The runner starts a separate Mosquitto broker on loopback for each session, with its own log and temporary accounts. Use `--mosquitto-dir` if Mosquitto is installed outside `C:\Program Files\mosquitto`, and `--output` to choose another recording directory.
-
-The runner alternates steady sessions (10 minutes by default, with zero or two plug commands) and varied sessions (3–4 minutes). Each varied session restarts one to three sensors at new reporting or motion intervals, using clean disconnects and, where scheduled, abrupt stops. The runner checks that devices continue to publish at their expected cadence and confirms plug commands by reading the state topic. For a short live check, run two sessions with `--steady-seconds 120` and omit `--dry-run`. The seed repeats the schedule, while simulator randomness and network timing can differ.
-
-Each successful session gets a new `normal-steady-*` or `normal-varied-*` folder under `broker/data/normal/` with the broker log, an action timeline in `metadata.json`, capture coverage, events, and five-second device and broker feature CSVs. Keep the machine awake while collecting. The runner stops on a detected interruption, device failure, or rejected traffic and reports the incomplete folder. Only use sessions with a completed export.
-
-Assign whole recordings to normal training and validation, so both contain varied behavior without sharing windows from the same recording. Keep the attack test recordings separate. This runner exports individual recordings and leaves the existing splits unchanged. The split command below still takes a single normal recording.
+Use the [normal-session collection guide](normal-collection.md) for the four-device
+collector, activity verification, plug-state confirmation and whole-recording
+splits. It starts isolated loopback brokers and preserves the persistent broker.
+Generated recordings and results can be kept under the ignored `.local/` folder.
+The collector does not change existing dataset splits.
 
 ## Reproduce the bounded scenario
 
@@ -127,22 +118,33 @@ Both tables include every full window inside the run. A window entirely covered 
 
 The archived normal CSVs used a 30-second inactivity filter. Rebuilding that recording with the current builder can produce different row counts.
 
-## Prepare the normal split and novelty features
+## Prepared data and detector handoff
 
-The split script reads the saved tables in each run's `window-features/` folder. It applies the same chronological 70/15/15 split to the device and broker rows and assigns the separate publish-rate trial to the test set.
+The current prepared dataset is in `broker/data/splits/`. Its 38 normal
+recordings are assigned chronologically by whole recording: 26 for training,
+6 for validation and 6 for normal testing. The ten separate attack trials target
+temperature flooding and forbidden-topic attempts. The trainer treats those
+already-inspected attack exports as development data.
 
-The prepared partitions are in `broker/data/splits/`. Use a new output folder to reproduce them.
+Use the [detector guide](detector-prototype.md) to train on these CSVs.
+The [comparison results](detector-results.md) record features, cutoff policies,
+detection counts, false alarms and the Isolation Forest investigation.
+The [feature and cause plan](feature-and-cause-plan.md) describes remaining cause
+attribution and response integration.
 
-```powershell
-python .\broker\scripts\prepare_training_split.py `
-  --normal .\broker\data\normal\run-01 `
-  --evaluation .\broker\data\attack\publish-rate-01 `
-  --output .\broker\data\splits-rebuilt
-```
+`prepare_training_split.py` can prepare new splits from at least three normal
+recording folders and one or more evaluation folders. Follow the
+[collection guide](normal-collection.md#prepare-training-data).
+It saves each recording's bounds/counts/hashes and the frozen topic/client
+reference learned from normal training only. Device `new_topic_count` counts
+observed publish topics outside that learned list. Broker `new_client_count`
+counts successfully connecting client IDs outside the training list.
 
-Each partition contains per-device CSVs and a broker CSV. `novelty-reference.json` records the split boundaries, source hashes and the topic and client ID lists learned from normal training windows. Device `new_topic_count` counts distinct observed publish topics absent from that account's list. Broker `new_client_count` counts distinct successfully connecting client IDs absent from the training list. Validation and test rows use the same lists.
-
-The archived normal source predates verified capture coverage and supplies all three normal partitions. Treat this split as development data. Use a separate verified normal recording for an independent evaluation.
+The latest normal raw recording directories and their exact preparation recipe
+are absent from the repository, so the current export cannot be rebuilt from
+this checkout alone. The old `normal/run-01` and `attack/publish-rate-01` paths
+were removed upstream and must not be used as current reproduction instructions.
+Use a new output directory when preparing data; never overwrite the shared splits.
 
 ## Evidence collected locally
 

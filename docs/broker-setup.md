@@ -1,11 +1,16 @@
 # Repeatable broker setup
 
-Run from the repository root on Windows. Install Mosquitto and Python first.
-Provisioning requires Paho 2.x:
+Run from the repository root on Windows. Install Mosquitto and Conda first.
+Create the dedicated environment once, then activate it in each Python terminal:
 
 ```powershell
-python -m pip install "paho-mqtt>=2,<3"
+conda env create -f environment.yml
+conda activate mqtt-security-project
+python --version
 ```
+
+The environment uses Python 3.12, Paho MQTT 2.1.0 and scikit-learn 1.7.2. Keep it activated for
+the commands below; no separate virtual environment is needed.
 
 ## 1. Prepare files with the broker stopped
 
