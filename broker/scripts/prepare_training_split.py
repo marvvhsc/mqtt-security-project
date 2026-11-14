@@ -1,4 +1,4 @@
-"""Split saved feature windows chronologically and add frozen novelty counts."""
+"""Split normal recordings in time order and add novelty counts fitted on training only."""
 
 import argparse
 from collections import defaultdict
@@ -107,65 +107,116 @@ def write_partition(folder, device_rows, broker_rows, split):
 
 
 def prepare(normal_run, evaluation_run, output):
-    metadata_path = normal_run / "metadata.json"
-    metadata = json.loads(metadata_path.read_text(encoding="utf-8-sig"))
-    begin, finish, _ = recording_scope(metadata)
-    devices, broker, observations, width = read_recording(normal_run, begin, finish)
-    if metadata.get("recording_id") != broker[0]["run_id"]:
-        raise ValueError("Normal windows must match the recording ID in metadata")
-    if metadata.get("condition") != "normal" or any(row["label"] != "normal" for row in devices + broker):
-        raise ValueError("The normal source must contain only confirmed normal labels")
+    if output.exists():
+        raise FileExistsError(f"Output already exists: {output}")
+    normal_paths = [normal_run] if isinstance(normal_run, Path) else list(normal_run)
+    evaluation_paths = [evaluation_run] if isinstance(evaluation_run, Path) else list(evaluation_run)
+    if not normal_paths or not evaluation_paths or len(normal_paths) == 2:
+        raise ValueError("Use one legacy normal recording or at least three whole normal recordings, plus evaluation data")
+    sources = []
+    for path in normal_paths:
+        metadata = json.loads((path / "metadata.json").read_text(encoding="utf-8-sig"))
+        begin, finish, _ = recording_scope(metadata)
+        devices, broker, observations, width = read_recording(path, begin, finish)
+        if not metadata.get("recording_id") or metadata["recording_id"] != broker[0]["run_id"]:
+            raise ValueError("Normal windows must match the recording ID in metadata")
+        if metadata.get("condition") != "normal" or any(row["label"] != "normal" for row in devices + broker):
+            raise ValueError("The normal source must contain only confirmed normal labels")
+        profiles = {(r["username"], r["client_id"]) for r in devices}
+        starts = {window_start(r) for r in broker}
+        if not profiles or any({window_start(r) for r in devices if (r["username"], r["client_id"]) == profile}
+                               != starts for profile in profiles):
+            raise ValueError("Each normal device needs a complete window for every broker window")
+        sources.append(dict(path=path, devices=devices, broker=broker, observations=observations,
+                            width=width, profiles=profiles))
+    sources.sort(key=lambda source: window_start(source["broker"][0]))
+    width = sources[0]["width"]
+    normal_ids = {s["broker"][0]["run_id"] for s in sources}
+    if len(normal_ids) != len(sources) or any(s["width"] != width or s["profiles"] != sources[0]["profiles"] for s in sources):
+        raise ValueError("Normal recordings must have distinct IDs, matching devices and window sizes")
+    if any(stamp(a["broker"][-1]["window_end_utc"]) > stamp(b["broker"][0]["window_start_utc"])
+           for a, b in zip(sources, sources[1:])):
+        raise ValueError("Normal recordings must not overlap in time")
     percentages = {"train": 70, "validation": 15, "test": 15}
-    train_end = len(broker) * percentages["train"] // 100
-    validation_end = len(broker) * (percentages["train"] + percentages["validation"]) // 100
-    if not 0 < train_end < validation_end < len(broker):
-        raise ValueError("Too few normal windows to create nonempty train, validation and test splits")
-    reference = fit_reference(observations, {window_start(row) for row in broker[:train_end]})
-    devices, broker = add_novelty(devices, broker, observations, reference)
-    partitions = [
-        ("train", broker[:train_end]),
-        ("validation", broker[train_end:validation_end]),
-        ("test", broker[validation_end:]),
-    ]
+    whole_sessions = len(sources) > 1
+    if whole_sessions:
+        count = len(sources)
+        train_end = min(count - 2, max(1, count * 70 // 100))
+        validation_end = min(count - 1, train_end + max(1, count * 15 // 100))
+    else:
+        source = sources[0]
+        count = len(source["broker"])
+        train_end, validation_end = count * 70 // 100, count * 85 // 100
+        if not 0 < train_end < validation_end < count:
+            raise ValueError("Too few normal windows to create nonempty train, validation and test splits")
+        sources = []
+        for rows in (source["broker"][:train_end], source["broker"][train_end:validation_end], source["broker"][validation_end:]):
+            starts = {window_start(row) for row in rows}
+            sources.append({**source, "broker": rows,
+                            "devices": [r for r in source["devices"] if window_start(r) in starts]})
+        train_end, validation_end = 1, 2
+    partitions = [("train", sources[:train_end]), ("validation", sources[train_end:validation_end]),
+                  ("test", sources[validation_end:])]
+    known_topics, known_clients = defaultdict(set), set()
+    for source in partitions[0][1]:
+        fitted = fit_reference(source["observations"], {window_start(r) for r in source["broker"]})
+        for user, topics in fitted["known_topics"].items():
+            known_topics[user].update(topics)
+        known_clients.update(fitted["known_client_ids"])
+    reference = dict(known_topics={user: sorted(topics) for user, topics in sorted(known_topics.items())},
+                     known_client_ids=sorted(known_clients))
+    for source in sources:
+        source["devices"], source["broker"] = add_novelty(
+            source["devices"], source["broker"], source["observations"], reference)
 
-    truth_path = evaluation_run / "ground-truth.jsonl"
-    records = [json.loads(line) for line in truth_path.read_text(encoding="utf-8-sig").splitlines() if line.strip()]
-    scenario, begin, finish, _, _ = scenario_scope(records)
-    evaluation_devices, evaluation_broker, evaluation_observations, evaluation_width = read_recording(
-        evaluation_run, begin, finish)
-    if evaluation_width != width or evaluation_broker[0]["run_id"] != scenario["run_id"]:
-        raise ValueError("Evaluation windows must match the scenario ID and training window size")
-    if scenario["run_id"] == broker[0]["run_id"]:
-        raise ValueError("Training and evaluation must use separate recordings")
-    evaluation_devices, evaluation_broker = add_novelty(
-        evaluation_devices, evaluation_broker, evaluation_observations, reference)
+    evaluation_devices, evaluation_broker, evaluations = [], [], []
+    seen = set(normal_ids)
+    for path in evaluation_paths:
+        records = [json.loads(line) for line in (path / "ground-truth.jsonl").read_text(encoding="utf-8-sig").splitlines() if line.strip()]
+        scenario, begin, finish, _, _ = scenario_scope(records)
+        devices, broker, observations, evaluation_width = read_recording(path, begin, finish)
+        run_id = scenario["run_id"]
+        if evaluation_width != width or broker[0]["run_id"] != run_id or run_id in seen:
+            raise ValueError("Evaluation runs must have distinct IDs separate from normal data, and matching window sizes")
+        seen.add(run_id)
+        devices, broker = add_novelty(devices, broker, observations, reference)
+        evaluation_devices.extend(devices)
+        evaluation_broker.extend(broker)
+        evaluations.append(dict(run_id=run_id, scenario_type=broker[0]["scenario_type"],
+                                window_count=len(broker), source=path.as_posix()))
 
-    manifest = {
-        **reference,
-        "normal_run_id": broker[0]["run_id"],
-        "evaluation_run_id": scenario["run_id"],
-        "window_seconds": width,
-        "normal_split_percentages": percentages,
-        "normal_partitions": {
-            split: {"first_window_utc": rows[0]["window_start_utc"],
-                    "end_utc": rows[-1]["window_end_utc"], "window_count": len(rows)}
-            for split, rows in partitions
-        },
-        "normal_capture_status_available": "capture_status" in broker[0],
-        "normal_source_sha256": {
-            name: digest(normal_run / name)
-            for name in ("metadata.json", "events.csv",
-                         f"{FEATURE_FOLDER}/features.csv", f"{FEATURE_FOLDER}/broker-features.csv")
-        },
-    }
+    def describe(source):
+        rows = source["broker"]
+        return dict(run_id=rows[0]["run_id"], first_window_utc=rows[0]["window_start_utc"],
+                    end_utc=rows[-1]["window_end_utc"], window_count=len(rows), source=source["path"].as_posix(),
+                    source_sha256={name: digest(source["path"] / name) for name in
+                        ("metadata.json", "events.csv", f"{FEATURE_FOLDER}/features.csv", f"{FEATURE_FOLDER}/broker-features.csv")})
 
+    manifest = {**reference, "window_seconds": width, "evaluation_runs": evaluations,
+                "normal_split_unit": "recording" if whole_sessions else "window",
+                "normal_split_target_percentages" if whole_sessions else "normal_split_percentages": percentages,
+                "normal_partitions": {}}
+    if len(evaluations) == 1:
+        manifest["evaluation_run_id"] = evaluations[0]["run_id"]
+    if not whole_sessions:
+        manifest["normal_run_id"] = next(iter(normal_ids))
+    for split, selected in partitions:
+        manifest["normal_partitions"][split] = dict(
+            first_window_utc=selected[0]["broker"][0]["window_start_utc"],
+            end_utc=selected[-1]["broker"][-1]["window_end_utc"],
+            window_count=sum(len(s["broker"]) for s in selected))
+        if whole_sessions:
+            manifest["normal_partitions"][split]["runs"] = [describe(s) for s in selected]
+    if not whole_sessions:
+        manifest["normal_source_sha256"] = describe(sources[0])["source_sha256"]
+    manifest["normal_capture_status_available"] = all("capture_status" in s["broker"][0] for s in sources)
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output.parent) as temporary:
         staged = Path(temporary) / "dataset"
-        for split, rows in partitions:
-            starts = {window_start(row) for row in rows}
+        for split, selected in partitions:
             folder = staged / ("test-normal" if split == "test" else split)
-            write_partition(folder, [row for row in devices if window_start(row) in starts], rows, split)
+            write_partition(folder, [r for s in selected for r in s["devices"]],
+                            [r for s in selected for r in s["broker"]], split)
         write_partition(staged / "test-attack", evaluation_devices, evaluation_broker, "test")
         (staged / "novelty-reference.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         staged.rename(output)
@@ -174,8 +225,8 @@ def prepare(normal_run, evaluation_run, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--normal", type=Path, required=True, help="Normal recording folder with saved window features")
-    parser.add_argument("--evaluation", type=Path, required=True, help="Held-out scenario folder with window features")
+    parser.add_argument("--normal", type=Path, nargs="+", required=True, help="One legacy recording or at least three whole normal recording folders")
+    parser.add_argument("--evaluation", type=Path, nargs="+", required=True, help="Development scenario folders with window features")
     parser.add_argument("--output", type=Path, required=True, help="New folder for split files and frozen reference")
     args = parser.parse_args()
     try:
