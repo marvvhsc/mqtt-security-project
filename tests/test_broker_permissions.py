@@ -4,12 +4,14 @@ Live test: py -B -m unittest discover -s tests -p test_broker_permissions.py -v
 Set MQTT_RUN_INTEGRATION=1 to include the temporary-broker test.
 """
 import os
+from contextlib import ExitStack
 from pathlib import Path
 import secrets
 import socket
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import unittest
 from unittest.mock import patch
@@ -99,6 +101,74 @@ class LivePermissionsTests(unittest.TestCase):
                             controller.publish(setup.COMMAND_TOPIC, state_value, allowed=True)
                             controller.receive(setup.STATE_TOPIC, state_value)
                         self.assertIsNone(actuator.poll())
+
+                        # Restrict temperature through the actual enforcement CLI,
+                        # retaining the same innocent connections throughout.
+                        with ExitStack() as stack:
+                            peers = {}
+                            for user in ('test_sensor', 'humidity_sensor', 'motion_sensor'):
+                                peer = Probe(user, passwords[user], port)
+                                stack.callback(peer.close)
+                                peers[user] = peer
+                            disconnected = threading.Event()
+                            peers['test_sensor'].client.on_disconnect = (
+                                lambda c, u, flags, reason, props: disconnected.set())
+                            innocent_disconnects = []
+                            for user in ('humidity_sensor', 'motion_sensor'):
+                                peers[user].client.on_disconnect = (
+                                    lambda c, u, flags, reason, props, name=user:
+                                    innocent_disconnects.append(name))
+                            controller.client.on_disconnect = (
+                                lambda c, u, flags, reason, props:
+                                innocent_disconnects.append('home_controller'))
+                            peers['test_sensor'].publish('home/livingroom/temp', '25.0', allowed=True)
+
+                            def enforce(action):
+                                environment = os.environ.copy()
+                                environment['MOSQUITTO_ADMIN_PASSWORD'] = admin_password
+                                result = subprocess.run([
+                                    sys.executable, '-B', str(SCRIPTS/'enforce.py'),
+                                    '--port', str(port), '--action', action,
+                                    '--username', 'test_sensor', '--audit', str(root/'enforcement.jsonl')],
+                                    env=environment, capture_output=True, text=True, timeout=20)
+                                self.assertEqual(result.returncode, 0,
+                                                 'Enforcement command failed; inspect test environment')
+
+                            try:
+                                enforce('disable')
+                                self.assertTrue(disconnected.wait(5), 'Temperature was not disconnected')
+                                rejected = subprocess.run([
+                                    str(installation/'mosquitto_pub.exe'), '-h', '127.0.0.1',
+                                    '-p', str(port), '-V', 'mqttv5', '-u', 'test_sensor',
+                                    '-P', passwords['test_sensor'], '-t', 'home/livingroom/temp',
+                                    '-m', 'blocked-test', '-q', '1', '-d'],
+                                    capture_output=True, text=True, timeout=10)
+                                self.assertNotEqual(rejected.returncode, 0)
+                                self.assertIn('CONNACK (135)', rejected.stdout + rejected.stderr)
+                                for state_value in ('ON', 'OFF', 'ON'):
+                                    peers['humidity_sensor'].publish('home/livingroom/humidity', '55.0', allowed=True)
+                                    peers['motion_sensor'].publish('home/hallway/motion', 'motion', allowed=True)
+                                    controller.publish(setup.COMMAND_TOPIC, state_value, allowed=True)
+                                    controller.receive(setup.STATE_TOPIC, state_value)
+                                    self.assertIsNone(actuator.poll(), 'Smart plug stopped during restriction')
+                                    time.sleep(.3)
+                                self.assertEqual(innocent_disconnects, [],
+                                                 'An innocent connection disconnected')
+                                print('PASS: Temperature disconnected/reconnect denied; humidity, motion and real plug continued')
+                            finally:
+                                # Restore even if an assertion fails; all state is temporary.
+                                enforce('enable')
+                            recovered = Probe('test_sensor', passwords['test_sensor'], port)
+                            stack.callback(recovered.close)
+                            recovered.publish('home/livingroom/temp', '25.5', allowed=True)
+                            peers['humidity_sensor'].publish('home/livingroom/humidity', '55.5', allowed=True)
+                            peers['motion_sensor'].publish('home/hallway/motion', 'clear', allowed=True)
+                            controller.publish(setup.COMMAND_TOPIC, 'OFF', allowed=True)
+                            controller.receive(setup.STATE_TOPIC, 'OFF')
+                            self.assertEqual(innocent_disconnects, [])
+                            print('PASS: Temperature recovered; all other devices still work')
+                            # Remove this observer before normal cleanup disconnects.
+                            controller.client.on_disconnect = None
                     finally:
                         controller.close()
                         if actuator is not None:
