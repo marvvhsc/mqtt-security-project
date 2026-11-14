@@ -1,8 +1,9 @@
 import argparse
 import random
 import threading
-import time
 import paho.mqtt.client as mqtt
+
+from shutdown import shutdown_event
 
 
 def on_connect(client, userdata, flags, rc, properties=None):
@@ -40,7 +41,7 @@ def main():
     parser.add_argument("--topic", default="home/livingroom/temp", help="Topic to publish to")
     parser.add_argument("--interval", type=int, default=5, help="Publish interval in seconds")
 
-    args = parser.parse_args()
+    args, stopping = shutdown_event(parser)
     if args.interval <= 0:
         parser.error("--interval must be greater than zero")
 
@@ -80,7 +81,7 @@ def main():
     try:
         if not connected.wait(timeout=10):
             parser.exit(1, "No successful connection within 10 seconds; check credentials and broker.\n")
-        while True:
+        while not stopping.is_set():
             # Do not generate readings while offline; loop_start handles reconnects.
             if not connected.wait(timeout=1):
                 continue
@@ -96,7 +97,7 @@ def main():
             else:
                 print(f"[ERROR] Publish returned: {mqtt.error_string(result.rc)}", flush=True)
 
-            time.sleep(args.interval)
+            stopping.wait(args.interval)
 
     except KeyboardInterrupt:
         print("\nStopping temperature sensor...")

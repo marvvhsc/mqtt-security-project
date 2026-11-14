@@ -14,47 +14,747 @@
     ]
   },
   "known_client_ids": [
-    "auto-3C1DF5A8-64F3-DB24-DD30-48C9EFC96D5B",
-    "auto-7534C1BD-145B-667B-1965-DAF356697ECA",
-    "auto-A8A74A05-BB27-A955-6948-1DEE7B46059C",
-    "auto-ED2BB014-1D1E-85AB-D30A-BFE9A2A2DCE8",
     "humidity_sensor_01",
     "motion_sensor_01",
     "normal_controller_01",
     "smart_plug_01",
     "temp_sensor_01"
   ],
-  "normal_run_id": "normal-20261112T173152368Z",
   "window_seconds": 5,
   "normal_split_percentages": {
     "train": 70,
     "validation": 15,
     "test": 15
   },
+  "normal_split_method": "chronological_whole_recording",
   "normal_partitions": {
     "train": {
-      "first_window_utc": "2026-11-12T17:32:20+00:00",
-      "end_utc": "2026-11-13T02:32:55+00:00",
-      "window_count": 6274
+      "first_window_utc": "2026-11-13T17:52:00+00:00",
+      "end_utc": "2026-11-14T06:52:20+00:00",
+      "window_count": 9332,
+      "recording_count": 26,
+      "session_counts": {
+        "steady": 13,
+        "varied": 13
+      },
+      "run_ids": [
+        "normal-steady-20261113T175156808911Z-01",
+        "normal-varied-20261113T175156808911Z-02",
+        "normal-steady-20261113T175156808911Z-03",
+        "normal-varied-20261113T175156808911Z-04",
+        "normal-steady-20261113T175156808911Z-05",
+        "normal-varied-20261113T175156808911Z-06",
+        "normal-steady-20261113T175156808911Z-07",
+        "normal-varied-20261113T175156808911Z-08",
+        "normal-steady-20261113T175156808911Z-09",
+        "normal-varied-20261113T175156808911Z-10",
+        "normal-steady-20261113T175156808911Z-11",
+        "normal-varied-20261113T175156808911Z-12",
+        "normal-steady-20261113T175156808911Z-13",
+        "normal-varied-20261113T175156808911Z-14",
+        "normal-steady-20261113T175156808911Z-15",
+        "normal-varied-20261113T175156808911Z-16",
+        "normal-steady-20261113T175156808911Z-17",
+        "normal-varied-20261113T175156808911Z-18",
+        "normal-steady-20261113T175156808911Z-19",
+        "normal-varied-20261113T175156808911Z-20",
+        "normal-steady-20261113T175156808911Z-21",
+        "normal-varied-20261113T175156808911Z-22",
+        "normal-steady-20261113T175156808911Z-23",
+        "normal-varied-20261113T175156808911Z-24",
+        "normal-steady-20261113T175156808911Z-25",
+        "normal-varied-20261113T175156808911Z-26"
+      ]
     },
     "validation": {
-      "first_window_utc": "2026-11-13T02:32:55+00:00",
-      "end_utc": "2026-11-13T05:40:15+00:00",
-      "window_count": 1345
+      "first_window_utc": "2026-11-14T06:52:25+00:00",
+      "end_utc": "2026-11-14T09:51:55+00:00",
+      "window_count": 2147,
+      "recording_count": 6,
+      "session_counts": {
+        "steady": 3,
+        "varied": 3
+      },
+      "run_ids": [
+        "normal-steady-20261113T175156808911Z-27",
+        "normal-varied-20261113T175156808911Z-28",
+        "normal-steady-20261113T175156808911Z-29",
+        "normal-varied-20261113T175156808911Z-30",
+        "normal-steady-20261113T175156808911Z-31",
+        "normal-varied-20261113T175156808911Z-32"
+      ]
     },
     "test": {
-      "first_window_utc": "2026-11-13T05:40:15+00:00",
-      "end_utc": "2026-11-13T07:32:20+00:00",
-      "window_count": 1345
+      "first_window_utc": "2026-11-14T09:52:00+00:00",
+      "end_utc": "2026-11-14T12:52:25+00:00",
+      "window_count": 2159,
+      "recording_count": 6,
+      "session_counts": {
+        "steady": 3,
+        "varied": 3
+      },
+      "run_ids": [
+        "normal-steady-20261113T175156808911Z-33",
+        "normal-varied-20261113T175156808911Z-34",
+        "normal-steady-20261113T175156808911Z-35",
+        "normal-varied-20261113T175156808911Z-36",
+        "normal-steady-20261113T175156808911Z-37",
+        "normal-varied-20261113T175156808911Z-38"
+      ]
     }
   },
   "normal_capture_status_available": true,
-  "normal_source_sha256": {
-    "metadata.json": "80c5784117292024697f82a8eb0602cf166284b107fe223edca6c6d09765ff44",
-    "events.csv": "8cbddd5fb53ab2388b26842e00fc6ff0f7e0930435dbcf3b0f73bb9ad483c417",
-    "window-features/features.csv": "94c8cf7b1b2cb241648cc64a765430c48980f53c68cdfdd51ce3dbd479d88a0a",
-    "window-features/broker-features.csv": "bf16e5e454b8de20f0f04087a638d0b6ac31532c2cf1d6d1122930eaeaa2bae6"
-  },
+  "normal_runs": [
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-01",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-01",
+      "session_kind": "steady",
+      "session_number": 1,
+      "start_utc": "2026-11-13T17:51:57.269541+00:00",
+      "end_utc": "2026-11-13T18:48:27.267737+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "ee9ca5dfcb700f3532c01b70d25b4e1e3cd27a4110c489688735eab920eeea0a",
+        "capture-coverage.json": "7361157ab26b8e2047f48c681e95a480b0e5482cdd13673fbd47bfab8452e97c",
+        "events.csv": "a4a6acffd5ba19a6faadf32982356be9b18ca642c2391a309bb708ba6447a614",
+        "window-features/features.csv": "b354301581a592e2f39b23c37bc7d7d00726bb1c7e21da23a9c86dfaa84397ce",
+        "window-features/broker-features.csv": "19d1e463a1a7f2930398bc5f6f976e4f8c99d1695e489a9986243b6cd972afff"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-02",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-02",
+      "session_kind": "varied",
+      "session_number": 2,
+      "start_utc": "2026-11-13T18:48:29.304113+00:00",
+      "end_utc": "2026-11-13T18:52:20.304301+00:00",
+      "window_count": 46,
+      "source_sha256": {
+        "metadata.json": "1bf21346023099dcd984f6be37269f7a2d39e1bd304920b9a6ccda6b74d30215",
+        "capture-coverage.json": "84eb3f3ac0a060ed27a595c75cc5bd01f0d7a4c438ab61b1efca40ea3f670494",
+        "events.csv": "54fb2a135edd07957dcbbafcf21d0f1e07e75b9e79129e2319f75b5c2ea9b760",
+        "window-features/features.csv": "3a0959ee2bc35eb685a7d2d5ca3892100410fa94b9c62e5bc5d831a70eb9f8d6",
+        "window-features/broker-features.csv": "a2a895e919608fbdc34f33801eb14fe27f515315aec9b86e966f2b253ecaf31d"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-03",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-03",
+      "session_kind": "steady",
+      "session_number": 3,
+      "start_utc": "2026-11-13T18:52:21.517519+00:00",
+      "end_utc": "2026-11-13T19:48:51.517291+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "169fba284ae9b3d6adfb8c574c1c5549e18ad0d1d0d4b1491e8059366b4a643a",
+        "capture-coverage.json": "416a7669b90a9a91e55a41e6e7347dad0df18a49b071cbb3e78794e63b3e68b5",
+        "events.csv": "1983c00e8a4678ba587171c2bdd5813498c44c980f9547d4a13c30835e879df0",
+        "window-features/features.csv": "bab564331a96357990b602c412ec8032d2dfbd0f25b23f03ba73973eb60dfc16",
+        "window-features/broker-features.csv": "dbe7e2eed388643ce7cbda7cd7154b0219875f1568d051f5a1ae55af14557ec7"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-04",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-04",
+      "session_kind": "varied",
+      "session_number": 4,
+      "start_utc": "2026-11-13T19:48:53.527150+00:00",
+      "end_utc": "2026-11-13T19:52:25.527424+00:00",
+      "window_count": 42,
+      "source_sha256": {
+        "metadata.json": "53fce6422e7fc2a882907d7a02bd30f14c7a6779b0fb39af39961c817d5831bc",
+        "capture-coverage.json": "7e1202002b28402683719ddbaf689d18adfd7fcd2ad3629adaaa1c7903b5a56a",
+        "events.csv": "f11f5ad7a699c7796d9d7e33c7c7d692f01204a1fd4a1f5fab536dde90744216",
+        "window-features/features.csv": "1d882fa58baef71ba59d6fd1d39a7bca1b0d09b01118220a807b59470f3c8ae5",
+        "window-features/broker-features.csv": "cffa8fbe3b577949e562d447b7b0842398226b342e68c4b2bf833b57f59ded1e"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-05",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-05",
+      "session_kind": "steady",
+      "session_number": 5,
+      "start_utc": "2026-11-13T19:52:26.777506+00:00",
+      "end_utc": "2026-11-13T20:48:56.777584+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "a8803db49db748e0ca01cb0a9d35100cb3bc0cbea951010c9a4d41e2e67842b8",
+        "capture-coverage.json": "7a4835c30ffe2f2be2c448793e35ef7db74c6b6163b3d15244dc868bcd0c8655",
+        "events.csv": "4c11bfe1f9b4c1aa4fb88a1164d176bb681755915504a0c6aa72f981eca4fc9a",
+        "window-features/features.csv": "817f6e0ab4c0263e8661f5154b8aea802503f9bf24dcad5dbd8e5e5778e5867f",
+        "window-features/broker-features.csv": "6dac794c02d58a26c52f71787dd313a4b3ead8954ee83a50e2046a659768f10b"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-06",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-06",
+      "session_kind": "varied",
+      "session_number": 6,
+      "start_utc": "2026-11-13T20:48:59.010284+00:00",
+      "end_utc": "2026-11-13T20:52:54.010779+00:00",
+      "window_count": 46,
+      "source_sha256": {
+        "metadata.json": "506c1ca1eafc5f89e8ceeeb6b55a44baa9388663dc577f124b5e3705801652a8",
+        "capture-coverage.json": "f3d13f611628873c3361a92670b7c79502a54ab1a4b3af1cdf82f6da4e180a1b",
+        "events.csv": "e759c639e37556dd91dc2993afa2846a32844d6897123e70ef040aa5b10e1027",
+        "window-features/features.csv": "e8c1bd999ad2602b5c16237e3e8ba3cc83fd88318a4cb5d1d2e594ab210b9390",
+        "window-features/broker-features.csv": "d7dc6601730b84af43f779462a707d5bbad353c78444f17cfa8dc4d6cdaed6b6"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-07",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-07",
+      "session_kind": "steady",
+      "session_number": 7,
+      "start_utc": "2026-11-13T20:52:55.285273+00:00",
+      "end_utc": "2026-11-13T21:49:25.285862+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "169876d1d8adae74a0b0c621387ef11eed0d7dde30ec9d7be1593e57d3e2c042",
+        "capture-coverage.json": "d06c63b577ed68e1d1995f3297b1386fa4b19e3fa9f8f655a690de90c6720a36",
+        "events.csv": "1018b250cad2862138c8757828f2bdc33d3f750f4db947e4fc0c7a72ca5eb509",
+        "window-features/features.csv": "4801238647a9e33774111c1681f470b496a751847351e4392601298f9031348d",
+        "window-features/broker-features.csv": "d0c7cd634ac39deb50874091c3b2b6d5b1d5a4df0d16d3346633fe72036cee60"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-08",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-08",
+      "session_kind": "varied",
+      "session_number": 8,
+      "start_utc": "2026-11-13T21:49:27.139156+00:00",
+      "end_utc": "2026-11-13T21:52:36.139725+00:00",
+      "window_count": 37,
+      "source_sha256": {
+        "metadata.json": "f25671f54347cec34b2e25b61a912262be1f3b97470abca1e318e0ce37a1c81b",
+        "capture-coverage.json": "8e0c3f31955cf64bafcc7b241e50745fcf313de6512486dcf89a7e0602013a62",
+        "events.csv": "8b62605b942e1de5a5fddf6ad8dc610109734208a93d022421efada7f5c58435",
+        "window-features/features.csv": "d6dc8c1d3a1f9ada369c7e6b2f693fe5f99716aa6ed43a67c95844ef41d0bbce",
+        "window-features/broker-features.csv": "bae02f359de2df11d3f2689306519847bf2c507818700e23653fa6aecfb3b56e"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-09",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-09",
+      "session_kind": "steady",
+      "session_number": 9,
+      "start_utc": "2026-11-13T21:52:37.352098+00:00",
+      "end_utc": "2026-11-13T22:49:07.352335+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "6f896b116918c6b53a6b4ae9fb7f60ba472db64e7745c66c13f1ae13589636a5",
+        "capture-coverage.json": "e5a02785fc0a4a096b1b485445fbe67902f2936269e18b5411d899abf95bf8a5",
+        "events.csv": "bd190082c2fab626fd85fdd4e46038f68a899376f6908fec2a3449d38f3adf0e",
+        "window-features/features.csv": "b9f5cdd1c0fca0ce06beca8f63379021b9ad7dc7547fdcc4df4575b441cdcae7",
+        "window-features/broker-features.csv": "ce627a66479caaa99d3ea31d619dc6ca1f415b3463c68c8b92c387063a744165"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-10",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-10",
+      "session_kind": "varied",
+      "session_number": 10,
+      "start_utc": "2026-11-13T22:49:09.099104+00:00",
+      "end_utc": "2026-11-13T22:52:58.099509+00:00",
+      "window_count": 45,
+      "source_sha256": {
+        "metadata.json": "d9b0930077eb6b57cf3d2fc0e78686dfc0f18c94b3cfe08b192ae2bc0c47dec0",
+        "capture-coverage.json": "5531e03a6d63fce9c0d471c663368ccac3a3a51f935d4bf04dc4f414fb1740c7",
+        "events.csv": "fba3251ab9c2f96da6d45f64956f614ffa0f7ddc11a578a3aad58c8640fa463b",
+        "window-features/features.csv": "646ed9e6beba44dae751d75182d3c8bc6429bafacf5b67cce4350dea38876d8a",
+        "window-features/broker-features.csv": "f42899dce22bbd652b2561105a5bebb49ce2f9dde5009892a4a925e250cb3bd4"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-11",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-11",
+      "session_kind": "steady",
+      "session_number": 11,
+      "start_utc": "2026-11-13T22:52:59.411359+00:00",
+      "end_utc": "2026-11-13T23:49:29.411815+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "1894c8f4e023819af70865a72c5054a42449c4bd26db890b5dbb522b5b2ea3dc",
+        "capture-coverage.json": "cad1564a51ade499672a2c2d46b8b94ddeb44d2dc7377510a0f9a023c10cf33a",
+        "events.csv": "178be0927fb4a8d292e826ceb78ff6422e898af9932685d1b69ab7bffc9aa75e",
+        "window-features/features.csv": "37653263575c14c1ea321ac2ca6f3b88e0d4568fe53e126cdf11675eb14f56f2",
+        "window-features/broker-features.csv": "7c4f86adc7b468243980a1288d8001525cd5d92960416c21483b9f36229a6327"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-12",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-12",
+      "session_kind": "varied",
+      "session_number": 12,
+      "start_utc": "2026-11-13T23:49:31.659613+00:00",
+      "end_utc": "2026-11-13T23:53:07.660497+00:00",
+      "window_count": 42,
+      "source_sha256": {
+        "metadata.json": "91a3b5c0941729124613ed93f8c200c43c157d63a17bdb7c1cfb2802f6dbc984",
+        "capture-coverage.json": "552bf8d07140cfbf13c490592b5130de5988da24a23e734313365563021dd83b",
+        "events.csv": "370a0f12ef7c0b967a4d96675c93c7665d4ddf7d7d94591515ae7e2f3af9a28a",
+        "window-features/features.csv": "de5838ef3639dbaf81edd85405b5635fbc1bb8923ed49ea20a839e188bf298c7",
+        "window-features/broker-features.csv": "768c0dbe750e1c6a1c62a9cc6edc77891e48ef6cddc9faed210b9eb30a412c29"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-13",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-13",
+      "session_kind": "steady",
+      "session_number": 13,
+      "start_utc": "2026-11-13T23:53:08.878284+00:00",
+      "end_utc": "2026-11-14T00:49:38.894930+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "8a30286c59903533532e28e048667a296e80ec17e9e1d139ee9a6f283faf9697",
+        "capture-coverage.json": "dd5f6390915de18efb3c53b779895b9faab9d30db395db71920183d3a2c29b10",
+        "events.csv": "718ec4709caddb3ede2feb43d8178449598322fd8540127d3763ad98431f1ec7",
+        "window-features/features.csv": "f1ddaa8bebe2c13a9a55b2f3e09436914dbfcc43af7b1012e1823d1a6bfd04ca",
+        "window-features/broker-features.csv": "b19bc95420a534dba54fcfb751396f2d369b0df714c3cafac98513e85314cceb"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-14",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-14",
+      "session_kind": "varied",
+      "session_number": 14,
+      "start_utc": "2026-11-14T00:49:40.558552+00:00",
+      "end_utc": "2026-11-14T00:52:55.559793+00:00",
+      "window_count": 38,
+      "source_sha256": {
+        "metadata.json": "6712e286dbeabba1be128475c65c00b7f1168ed70d4701192563e87cd85c13a0",
+        "capture-coverage.json": "e0dabf1862036be3c3617031ed7604cdf3048a4daed54dd11eeae0888bc1b7da",
+        "events.csv": "7f6a12296776523105ebd3d2f7fd8d234e67e7f73e8db36a0d063075755f6f30",
+        "window-features/features.csv": "ff657d0979d1e53d1bf607a3b8c80d8bf919fead5fc424b14677b1846fdae7b2",
+        "window-features/broker-features.csv": "8799c3e9fd048c5cfdb50b8dc54d542a2d68e5f6e2464a590990d0cb45d9bcda"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-15",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-15",
+      "session_kind": "steady",
+      "session_number": 15,
+      "start_utc": "2026-11-14T00:52:56.702083+00:00",
+      "end_utc": "2026-11-14T01:49:26.709548+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "503125ceae9ff474e21aeb87ac7152b6d89fe48f98119a73ca969a19eb71c640",
+        "capture-coverage.json": "1604613c483b8ce3decb7657c1e3cf1115e1299b14659930c240c0e1ffdda370",
+        "events.csv": "ac677a6de1fdef47286cdd50b2ce1ea5645b5c4aa18e03b20e2bd1da086189da",
+        "window-features/features.csv": "662a319e972441441f9ded8294792149307bad4d54b7b980348a87f4c753407a",
+        "window-features/broker-features.csv": "d88223ef04ebeb00986cf7d40204bf610edb771d2183d23284ad93b1ab5b9a04"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-16",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-16",
+      "session_kind": "varied",
+      "session_number": 16,
+      "start_utc": "2026-11-14T01:49:28.673883+00:00",
+      "end_utc": "2026-11-14T01:52:40.674504+00:00",
+      "window_count": 38,
+      "source_sha256": {
+        "metadata.json": "216b593b2a744a6d0ee98af568d24f93521a63e02184925d6f252c96d0732c2f",
+        "capture-coverage.json": "3f035109f4d04dc88574f086c9d42b9122c6b33588b99549f0240f4b4effe980",
+        "events.csv": "7290aa651d61af89f0b8cb059b7d15c67130dca5152b7c606687cbf2fa1c2c07",
+        "window-features/features.csv": "9f655d77b7f97c325122b0e6924faaa4a86d42ee696237c28c593af572eb7dec",
+        "window-features/broker-features.csv": "4f1a2d9a13d96f085127d4e5068d406ab4071cb5f50dc9d82ff994f3e2d09807"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-17",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-17",
+      "session_kind": "steady",
+      "session_number": 17,
+      "start_utc": "2026-11-14T01:52:41.887669+00:00",
+      "end_utc": "2026-11-14T02:49:11.890808+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "18c9c91f0fb281411e2ebfb42317dcac317e4e590863e3eda3e908eefe399c61",
+        "capture-coverage.json": "dd43ebbee97df11119af12968fb7d6943658b36e581231a88a0640bb8bd81e9c",
+        "events.csv": "ff85b9885a01a1c1542de2ff5bc05bcab9d6586571b5b83d0b7fd370e5f50514",
+        "window-features/features.csv": "61445285c835db7b705d14581caa587a58b42dfb988fc981757d28b9b88aecee",
+        "window-features/broker-features.csv": "bb05bfa57bc183e6133aa96d0dd6108b11df544c2346450b95f27e67fdd37afe"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-18",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-18",
+      "session_kind": "varied",
+      "session_number": 18,
+      "start_utc": "2026-11-14T02:49:14.019962+00:00",
+      "end_utc": "2026-11-14T02:52:38.020711+00:00",
+      "window_count": 40,
+      "source_sha256": {
+        "metadata.json": "1ce4606beaa5d10de68ba60b480ca447a6a05498c11c514fd45aeb92e0f2ca74",
+        "capture-coverage.json": "5b3928316fbef2c04d417acfa53cad5ea6bec35f44e49ed7bbbad42b929877d7",
+        "events.csv": "9103e4f3ac0df5e35716e032a8f6c26890d4d64b4f92a1468f80457dacad47c1",
+        "window-features/features.csv": "b9c947e7a6557eca2cfd6819472539ea268ed4908dfbe44b3872f185c8cb489e",
+        "window-features/broker-features.csv": "2feea9103474c786e7c670f99f4806f7369324a97a3b5cd3aed4954f6457a8e8"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-19",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-19",
+      "session_kind": "steady",
+      "session_number": 19,
+      "start_utc": "2026-11-14T02:52:39.413410+00:00",
+      "end_utc": "2026-11-14T03:49:09.415297+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "c7a2b0d44d597e660b4a22d0728130065ad2b1c04f0209d00ddce02c3fcfe13b",
+        "capture-coverage.json": "03410e519a6a74ba1505a442bcebe6b2a8f8908598d605127326c584f6d3784d",
+        "events.csv": "1bef8f2873d494c59fb51e0594595fa2e4f3c0f0623185df910a91614e4bbb4b",
+        "window-features/features.csv": "823ef2d19b528ae3b94d4f8f9c1e7bf8e036d1be4789d98b7cb201b9ee9464e2",
+        "window-features/broker-features.csv": "1e44ed4f2315327054883d66a8bc8edffaba6774a4cb16e3dc99be5a15c0712c"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-20",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-20",
+      "session_kind": "varied",
+      "session_number": 20,
+      "start_utc": "2026-11-14T03:49:11.305137+00:00",
+      "end_utc": "2026-11-14T03:52:19.305801+00:00",
+      "window_count": 36,
+      "source_sha256": {
+        "metadata.json": "eea5367f54ec3249b838e0a987ddd92afedf94824fae87bdbc68a2698c8975b2",
+        "capture-coverage.json": "ff6b600f5200067102e0cf8f1e6b9a2779535512fe6f31d388a3f261ed93fe45",
+        "events.csv": "02deeece106b0c01cb4785af9606e5a68c76e2da3043fe62315e608358656c7b",
+        "window-features/features.csv": "56b5372d8834b260f73fc5a816eb820a0120508a041c7b15981dc61caa775aee",
+        "window-features/broker-features.csv": "78a0573b487160fbd63a4ef4020aa879d454ad28bb74d79032c93fe13a29a3f1"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-21",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-21",
+      "session_kind": "steady",
+      "session_number": 21,
+      "start_utc": "2026-11-14T03:52:20.594103+00:00",
+      "end_utc": "2026-11-14T04:48:50.595749+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "6c39dd60b6733bd95d45b81d875d70d440dab074f5b5b80218ccec90eefe8eef",
+        "capture-coverage.json": "709edaa4bf7b13c3a92de4826f15d65dcfb1729ea567aaf3bcbb11e2eff1323a",
+        "events.csv": "6ccbd0364cf0687f5d4f08f58cdb0380b989fc9d4d7f72cad4ad3f0dc23b8d5a",
+        "window-features/features.csv": "119e5e8ffed9d8e052054f0b293d0f3418b8cef018414eb9ae8b9d96e5a0afe2",
+        "window-features/broker-features.csv": "304ff2b394bb7ef3ace8206602f709d8d60d6e1a0f7124bb1a8db15d4052d45e"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-22",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-22",
+      "session_kind": "varied",
+      "session_number": 22,
+      "start_utc": "2026-11-14T04:48:52.793943+00:00",
+      "end_utc": "2026-11-14T04:51:59.794561+00:00",
+      "window_count": 36,
+      "source_sha256": {
+        "metadata.json": "226f9e7ba2b6f3f5da73e6454790ea9af13863d5eeb08490469c438e6732b24a",
+        "capture-coverage.json": "4b825c36d782231d8047e069cf020ac29ac6b092a78514eca086860730ed6db5",
+        "events.csv": "81a81fc1bf94dcbb112c622c795e111793c0125d6bc223a662f4b4ef9abd7849",
+        "window-features/features.csv": "176d7ab72fe5cbf3546e5f83249583ed139e44f236b19a80ec3943318fdbd9db",
+        "window-features/broker-features.csv": "9ed469ee27c4a3b3b5fe00a3d7454853c0a2460a6d60bb1eb552137ca42975d1"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-23",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-23",
+      "session_kind": "steady",
+      "session_number": 23,
+      "start_utc": "2026-11-14T04:52:01.075854+00:00",
+      "end_utc": "2026-11-14T05:48:31.077633+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "837297427601ac9327c80d300f4242f0d33d6b51eb9d67631843752e36d28193",
+        "capture-coverage.json": "12c3aa63ec800ec80cfbf58a03a43678e253dfc1b0834bb998992a43eca98f5c",
+        "events.csv": "5bb6210beba270b688b5cffa465b4eb28880f875a300017866939dea9ca671e4",
+        "window-features/features.csv": "8e9de6bb17147e9d58f7a018df0e25fde14632b2f927d43f6545b616edd42005",
+        "window-features/broker-features.csv": "b52810bc16e1ef0f246f6d8fe32a1618889d4e8c8a167b61cd62aa4b25dd8792"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-24",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-24",
+      "session_kind": "varied",
+      "session_number": 24,
+      "start_utc": "2026-11-14T05:48:32.971776+00:00",
+      "end_utc": "2026-11-14T05:52:29.972156+00:00",
+      "window_count": 46,
+      "source_sha256": {
+        "metadata.json": "3e99d174b529e387d7a93421403eaf10e3ff72f7880be92bf612e67169194882",
+        "capture-coverage.json": "7fbfaf8545b618382017e8d86eb7ec4d06feac0860309e043ec345df8c9ded94",
+        "events.csv": "bf41f313aa950d4455a469933ce1a2e1cc04be8403ea2e38187fbbe00b458f98",
+        "window-features/features.csv": "b66e1abde9e0d138db03a3e5e6403f066819fe57d86b3b6a6689f0a8cf1b4854",
+        "window-features/broker-features.csv": "b2b87cff0494d3da31c9b73ee66a7074ff7137ee6befaf14cb9d4f5f4f9a294a"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-25",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-25",
+      "session_kind": "steady",
+      "session_number": 25,
+      "start_utc": "2026-11-14T05:52:31.331218+00:00",
+      "end_utc": "2026-11-14T06:49:01.333151+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "76aa20df60823431299e8139dd4e6d8f2ce265c435aa11b7bb8267d2b8cdf565",
+        "capture-coverage.json": "af4ad13b7bcb481db621040238176bc26bac9a8eed8e6a123e702bbb3b421802",
+        "events.csv": "7049bb924d1ed2642c4462d1664ec171b74749581f8fc60764bff2225f7a1f4a",
+        "window-features/features.csv": "0a69c410e046eb53259fbe079a769f8ce95dcf79586a072bba498c44e2f99887",
+        "window-features/broker-features.csv": "bbace2f0a89ae04f07fbe1177527d96f9e96b1e12d2a8816d42dc1d3d03db2b0"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-26",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-26",
+      "session_kind": "varied",
+      "session_number": 26,
+      "start_utc": "2026-11-14T06:49:03.275297+00:00",
+      "end_utc": "2026-11-14T06:52:22.275687+00:00",
+      "window_count": 39,
+      "source_sha256": {
+        "metadata.json": "be4f2d0110ec99efdce2b0d7fe4a647bc7813d91b14bbe8eff4ac77cd114d029",
+        "capture-coverage.json": "856e2ab0b073234068a44c09650a2ef6dacf22544d198976d659bc55c32cafd3",
+        "events.csv": "1f5308b252cdefd541be3cc3421998c905525ab15d1ddb3766203bb8a54719bf",
+        "window-features/features.csv": "964dd3956e3ff4fdd134c9c0dc9b88e2897fdcf1d293d9697ce6e93ccb522a8c",
+        "window-features/broker-features.csv": "3a086d9be3700d573b32fa1713cd61db97af794f384e8bf13e22dbc656c9b94c"
+      },
+      "split": "train"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-27",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-27",
+      "session_kind": "steady",
+      "session_number": 27,
+      "start_utc": "2026-11-14T06:52:23.599980+00:00",
+      "end_utc": "2026-11-14T07:48:53.601705+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "f3936dfe65e089c52c333218303769a44dbf9c9f9b880b705b1a1cf2158ed667",
+        "capture-coverage.json": "eb8a461af67e12b29b4ddb87a69a558f5cd256cc30a955b6e5d44b397bc3e718",
+        "events.csv": "6868564022576c1ee4cd264d8acc19cd0579c2c27fbac141de1a883952cfd59a",
+        "window-features/features.csv": "2f54327f246352e591f23a4027c1236c45015f733d22ec5384886b6274cace8f",
+        "window-features/broker-features.csv": "9531cc35a0048842569314a1ff50ec66aff961df6b7851c13a805c8242f5ddd6"
+      },
+      "split": "validation"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-28",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-28",
+      "session_kind": "varied",
+      "session_number": 28,
+      "start_utc": "2026-11-14T07:48:55.522104+00:00",
+      "end_utc": "2026-11-14T07:52:35.522470+00:00",
+      "window_count": 43,
+      "source_sha256": {
+        "metadata.json": "5063027b13a131f5d8b21ac61085339655a0c7854d2b17773a8cc6b7d4cff267",
+        "capture-coverage.json": "98d283e6e7af13ae6afc6cfb7a1bcee6212862432b2ffde9aa5c324803c96293",
+        "events.csv": "197ac08c88cd1d095316af99fb8ebdd88a48c8b9e2eb6f755cc242fd50dee4f1",
+        "window-features/features.csv": "ac2f63bc30a50c763a3a0ba38d3b4cb286585f28cc6cdbb237ce217d8ec4dc53",
+        "window-features/broker-features.csv": "8efabdafd4cf18f5c441b77d11a8f7455090133173c48fe5c101216a5c98ec2c"
+      },
+      "split": "validation"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-29",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-29",
+      "session_kind": "steady",
+      "session_number": 29,
+      "start_utc": "2026-11-14T07:52:36.703214+00:00",
+      "end_utc": "2026-11-14T08:49:06.704972+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "a7c7412f6da4c90694c7ef793e8b4eb83124d58f8d74f9eb006061665ba141b6",
+        "capture-coverage.json": "f25745c33e49503bffda378e96ccebd69a4f33d3410266dedb04646ff279045b",
+        "events.csv": "ee9d3cc4222f5349198055121b6704b049db94ba9b418ec44a1e99d8707edd4e",
+        "window-features/features.csv": "b2e474ff23ef4338daa73723c1fd8fe5cf0cd58558de5855f67c2faca57bd511",
+        "window-features/broker-features.csv": "300348e2126cec1315cfe7dd50efe929fc725734d1091e8e88332ecc370b2558"
+      },
+      "split": "validation"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-30",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-30",
+      "session_kind": "varied",
+      "session_number": 30,
+      "start_utc": "2026-11-14T08:49:08.658170+00:00",
+      "end_utc": "2026-11-14T08:52:18.658713+00:00",
+      "window_count": 37,
+      "source_sha256": {
+        "metadata.json": "19f5015bcfd1b6380b7617f70723966ac4c1dc601eb41c2ab1c11007225bb9dd",
+        "capture-coverage.json": "24ce9b3c035106d9824aa25a584ec598cacaee05d23edb69f8c28e2609c28444",
+        "events.csv": "a9641db625b2523013542dd7baf2f8d6f130178fd4cc2999ba6004e073606796",
+        "window-features/features.csv": "ba55979a46402048891fe0504ff49ad9899cab4b8428af98a3591122eb43bb87",
+        "window-features/broker-features.csv": "1f4b3fe6f53ba9d35962dec23bce7cbed77509a683dc91b09171c5ed682793f5"
+      },
+      "split": "validation"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-31",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-31",
+      "session_kind": "steady",
+      "session_number": 31,
+      "start_utc": "2026-11-14T08:52:19.852652+00:00",
+      "end_utc": "2026-11-14T09:48:48.624533+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "ba86097be2a81203f9000d4207188f0b5f9aaf3f4c60f682dabf687d9bd388b3",
+        "capture-coverage.json": "30a5b6203fae464fa7eccf0d86790c6581ac035c85f06c4b6d96ebbdbfde4c7e",
+        "events.csv": "2bbeb3a3faa3113c1c14908ec6c51e89ffbc42e48c039a20707e1540c3464219",
+        "window-features/features.csv": "87ab1801ae0353f077a74da274e7922e3105b9c2e3f89a7932f6a0e564d389c4",
+        "window-features/broker-features.csv": "713f76aa285e912c2dc4248db464e78b1c30919a3c081d084d6fcf0b1f20a3a4"
+      },
+      "split": "validation"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-32",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-32",
+      "session_kind": "varied",
+      "session_number": 32,
+      "start_utc": "2026-11-14T09:48:50.649537+00:00",
+      "end_utc": "2026-11-14T09:51:58.650246+00:00",
+      "window_count": 36,
+      "source_sha256": {
+        "metadata.json": "d300f86b5e03b5695db68c103ce37e76c5bca2e671de2e113e49cff956c3d8c4",
+        "capture-coverage.json": "f6c39c4dd4582d77e9c5b4a6ca0171d2789d395e31c94475651b99f8fd35439e",
+        "events.csv": "e5689b367c4fbdda30fa5a16e8c200778e6569871a5703692f8487a01d840c45",
+        "window-features/features.csv": "7fa036dccfc5341ecf34264893d175ed3854942885405b9de27496262984688d",
+        "window-features/broker-features.csv": "d0ec24a049d5c2fd455d9ddb8940816e658ecaf21580c8065196d507f446d53c"
+      },
+      "split": "validation"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-33",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-33",
+      "session_kind": "steady",
+      "session_number": 33,
+      "start_utc": "2026-11-14T09:51:59.886621+00:00",
+      "end_utc": "2026-11-14T10:48:29.887165+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "09b4e6c913f2de6f48b69ca482b212dc2201a31372f9c7e3c75bf3756822f3f2",
+        "capture-coverage.json": "27a5925340d0183058b1aace8019488294fdb240d64fc1fcf2cae5b5672630c9",
+        "events.csv": "af114dc0d9211734ef88ffcec4982678c2e0b24b9c61592f00dafc08a2cbab39",
+        "window-features/features.csv": "41cbdfaeddafde20fabdd1feacfe896e40ad21abb01c0fde210f4d8c2d15c13f",
+        "window-features/broker-features.csv": "e2821b898b8a423b5aa4832a2380214ce444e4e4e4f303fcffd69c549e33dd29"
+      },
+      "split": "test"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-34",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-34",
+      "session_kind": "varied",
+      "session_number": 34,
+      "start_utc": "2026-11-14T10:48:31.996777+00:00",
+      "end_utc": "2026-11-14T10:52:10.996906+00:00",
+      "window_count": 43,
+      "source_sha256": {
+        "metadata.json": "e11df9a03703565cf4e6aad90f2a7df4d7ad67d57f376ab09d09315bc5cda569",
+        "capture-coverage.json": "87964125b768eacafb28851120faace66d2614c75d40a4df76d5df49f1353eb5",
+        "events.csv": "c4b627cadee945e7d0feda57c169786d535beef60656b11d86833efde0417202",
+        "window-features/features.csv": "13923b0a0d986e8ef593dc7e4c700a07a7912acf97c40a4c579126e8f1bdaf19",
+        "window-features/broker-features.csv": "36c91b2c786e857bc9473cdc2cfcc781f6f08debf4ed4d119bb97bda692bed8b"
+      },
+      "split": "test"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-35",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-35",
+      "session_kind": "steady",
+      "session_number": 35,
+      "start_utc": "2026-11-14T10:52:12.131760+00:00",
+      "end_utc": "2026-11-14T11:48:42.132186+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "8cd868543a2ad69da3d68abd630cbc4c74c5d8624e8e9af932728f265897a450",
+        "capture-coverage.json": "052c80681d0932b922aff86ea6a12b067ba5d607648e593ca0eed472966faf3b",
+        "events.csv": "92d8be84a527b162c2531f485786ac1a0981f6ebf655215f81d45cba6b9bd146",
+        "window-features/features.csv": "7f5458b8a8bbafb93430e417f1ce0bb7858f91b6320b4f8b171191cf296d5cc1",
+        "window-features/broker-features.csv": "00e88ebdcceb404bc65b892c5e0d6a621dfc086825668ec76063bdd85b6109ae"
+      },
+      "split": "test"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-36",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-36",
+      "session_kind": "varied",
+      "session_number": 36,
+      "start_utc": "2026-11-14T11:48:43.970910+00:00",
+      "end_utc": "2026-11-14T11:51:55.971403+00:00",
+      "window_count": 38,
+      "source_sha256": {
+        "metadata.json": "2d94fd0eca6d5604cc11665151b3bff0557e1409c05a9eb292836bd2a618afeb",
+        "capture-coverage.json": "24bcfef512b3c4d25e30e625cbe3df1e4fe6072e63f550b37308294b9ec61ad6",
+        "events.csv": "7afab4131317fa41876583d56451d95b13b220ad9a682045d195181ad64106f1",
+        "window-features/features.csv": "d1d10706ff6437632393c5b73c89e12e5f0cc930d3c930f37bab53e0cab582ed",
+        "window-features/broker-features.csv": "fb2f0b457493644097586e89fe8270a5bcb95a62b7d48c3c8671dba8eeee6170"
+      },
+      "split": "test"
+    },
+    {
+      "run_id": "normal-steady-20261113T175156808911Z-37",
+      "source": "normal/recordings/normal-steady-20261113T175156808911Z-37",
+      "session_kind": "steady",
+      "session_number": 37,
+      "start_utc": "2026-11-14T11:51:57.210157+00:00",
+      "end_utc": "2026-11-14T12:48:27.210401+00:00",
+      "window_count": 677,
+      "source_sha256": {
+        "metadata.json": "b8000ee19b986ce94829f4bd48b2f6af3836f414bd286b0fffeef62594e63fcf",
+        "capture-coverage.json": "4854c70e59d5f581fd21669697ebd42372322078d11ef26f4051914238163352",
+        "events.csv": "a66505d32a0741dc3de3af80d7491d2ad4498ddd63815ed420b582f1469bf55f",
+        "window-features/features.csv": "afdd61cc9c2b71d373d7774cd03987cd8d7875ead492136eef2040b1b9f6017a",
+        "window-features/broker-features.csv": "5d5c9a2e35e05a1a17987434377baffbaee53a022532d6c8d3a87000edbaa838"
+      },
+      "split": "test"
+    },
+    {
+      "run_id": "normal-varied-20261113T175156808911Z-38",
+      "source": "normal/recordings/normal-varied-20261113T175156808911Z-38",
+      "session_kind": "varied",
+      "session_number": 38,
+      "start_utc": "2026-11-14T12:48:28.907735+00:00",
+      "end_utc": "2026-11-14T12:52:26.908245+00:00",
+      "window_count": 47,
+      "source_sha256": {
+        "metadata.json": "5d3b184fa76a6e71841c3922ef205002addd078dd2c64d72b14f9d8102eb1ca3",
+        "capture-coverage.json": "b381c05c293a4f89affa7c8f7dd07e227417e41b1038a70d80e5f2c82d8977b5",
+        "events.csv": "a37f528f8b71c3f86e63a5be0edd1992b6d08a76946ef87ef19aa2dd54530b18",
+        "window-features/features.csv": "cf215742cbdf5766260a857750f6fc59d5f4d32f4add13cb49d55496106fb712",
+        "window-features/broker-features.csv": "1a31dd4e8e444ceb0250c316d89374b6448f46f7036fb98a04e81cc140419ba4"
+      },
+      "split": "test"
+    }
+  ],
+  "excluded_incomplete_normal_sources": [
+    "normal/recordings/normal-steady-20261113T175156808911Z-39"
+  ],
   "evaluation_runs": [
     {
       "run_id": "20261113T082226Z-3dd45e4f",
