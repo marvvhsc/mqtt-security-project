@@ -1,126 +1,101 @@
-# Repeatable broker setup
+# Set up the local broker
 
-Run from the repository root on Windows. Install Mosquitto and Python first.
-Provisioning requires Paho 2.x:
+Install Mosquitto and create the Conda environment using the
+[README setup steps](../README.md#setup). Run commands from the repository root
+with `mqtt-security-project` activated.
 
-```powershell
-python -m pip install "paho-mqtt>=2,<3"
-```
+The default Mosquitto folder is `C:/Program Files/mosquitto`.
+The default broker address is `127.0.0.1:1885`.
 
-## 1. Prepare files with the broker stopped
+## 1. Prepare the files
 
-```powershell
-python .\broker\scripts\setup_broker.py prepare
-```
-
-Creates the configuration with absolute paths derived from this checkout, creates
-the log directory and uses `mosquitto_ctrl dynsec init` to prompt for a new admin
-password only if the account database does not exist. Does not replace existing
-configuration or credentials. An existing configuration with different effective
-settings causes an error: inspect/update it manually rather than deleting it.
-
-On another installation path, use `--mosquitto-dir 'D:/path/to/mosquitto'`.
-The port defaults to 1885; supply `--port` to both setup stages if using another.
-Do not prepare files while a broker is creating/modifying that same database.
-
-## 2. Start the broker in Terminal 1
+Stop the broker before running:
 
 ```powershell
-& "C:\Program Files\mosquitto\mosquitto.exe" -c ".\broker\config\mosquitto-dynsec.conf" -v
+python broker/scripts/setup_broker.py prepare
 ```
 
-Leave running. Listener is loopback only; this is a local unencrypted setup.
+This creates the broker configuration and, on first setup, asks for an admin
+password. Existing accounts and passwords are kept. Conflicting settings stop
+setup so they can be reviewed.
 
-## 3. Provision accounts in Terminal 2
+For another installation folder, add `--mosquitto-dir 'D:/path/to/mosquitto'`.
+For another port, use the same `--port` with prepare, provision and permission checks.
+
+## 2. Start the broker
+
+In Terminal 1:
 
 ```powershell
-python .\broker\scripts\setup_broker.py provision
+& "C:/Program Files/mosquitto/mosquitto.exe" -c broker/config/mosquitto-dynsec.conf -v
 ```
 
-Enter the existing admin password. New device accounts prompt for passwords
-twice. Existing device passwords are preserved and are not checked by setup.
+Use the executable in your installation folder if it differs. Leave this terminal
+running. This broker accepts local connections and uses unencrypted MQTT.
 
-| Account | Role | Allowed publish | Allowed subscription and delivery |
-|---|---|---|---|
-| `test_sensor` | `temperature_publisher` | `home/livingroom/temp` | None |
-| `humidity_sensor` | `humidity_publisher` | `home/livingroom/humidity` | None |
-| `motion_sensor` | `motion_publisher` | `home/hallway/motion` | None |
-| `smart_plug` | `smart_plug_actuator` | `home/livingroom/plug/state` | `home/livingroom/plug/set` |
-| `home_controller` | `plug_controller` | `home/livingroom/plug/set` | `home/livingroom/plug/state` |
+## 3. Create the device accounts
 
-The controller is a separate non-admin account for plug commands and state updates.
-It is not started by `devices/run_home.py`. Choose its password when first provisioned.
-The device registry is descriptive; provisioning applies the broker permissions.
-
-Setup inspects all targeted roles/accounts before making changes. It adds missing
-roles, ACLs, accounts and assignments. A role with conflicting permissions, extra
-client roles/groups, client-ID binding, disabled account, or permissive default
-publish or subscribe policy stops provisioning for manual review. It does not silently enable
-accounts, reset passwords, remove roles or alter default policy. Unrelated accounts
-are left alone. It checks the resulting objects after provisioning.
-
-If interrupted or a command fails, setup can be partially complete. Rerun to inspect
-and continue; do not delete the account database. Existing matching objects are
-skipped. This uses the same Dynamic Security API as the administrative tool,
-with structured JSON replies rather than parsing terminal wording.
-
-## 4. Verify actual behavior
-
-Stop other sensor/scenario experiments, keep the broker running and use:
+In Terminal 2:
 
 ```powershell
-python .\broker\scripts\verify_permissions.py
+python broker/scripts/setup_broker.py provision
 ```
 
-Enter the passwords for all four devices and `home_controller`. The check uses
-unique client IDs and does not change accounts, roles or passwords. It publishes
-test telemetry and ON/OFF commands, so run it separately from experiments.
-It checks successful logins, allowed publishes, rejected sensor commands and
-subscriptions, unrelated-topic rejection, command delivery to a plug test client,
-and state delivery to the controller. It uses test clients, not the device simulators.
-It does not test account disabling or recovery. The previously referenced
-`test_device_isolation.py` is absent from this checkout.
+Enter the admin password. New accounts prompt for their passwords twice.
+Existing passwords stay unchanged.
 
-To exercise the actual smart-plug simulator, start it in a separate terminal:
+| Account | Can publish to | Can subscribe to and receive |
+|---|---|---|
+| `test_sensor` | `home/livingroom/temp` | None |
+| `humidity_sensor` | `home/livingroom/humidity` | None |
+| `motion_sensor` | `home/hallway/motion` | None |
+| `smart_plug` | `home/livingroom/plug/state` | `home/livingroom/plug/set` |
+| `home_controller` | `home/livingroom/plug/set` | `home/livingroom/plug/state` |
+
+The controller is a separate account for sending plug commands and reading its
+state. It is not started by `devices/run_home.py`.
+
+Setup checks all five accounts before making changes. It creates missing roles
+and accounts, but stops for conflicting permissions or disabled accounts.
+If interrupted, rerun it to continue. Do not delete the account database.
+
+## 4. Check permissions
+
+Stop other experiments, keep the broker running, then run:
 
 ```powershell
-python .\devices\smart_plug.py --password 'YOUR_PLUG_PASSWORD'
+python broker/scripts/verify_permissions.py
 ```
 
-Publish commands as `home_controller` and observe the plug's `COMMAND RECEIVED`
-and `RELAY SWITCHED` output. To check state delivery, subscribe as `home_controller`
-to `home/livingroom/plug/state` before sending commands. Keep passwords local.
-The automated integration test below also exercises actual simulator ON/OFF delivery.
+Enter all five account passwords. The check sends test messages and ON/OFF
+commands. It verifies logins, allowed topics, rejected topics, and command/state
+delivery using test clients. It does not disable accounts or run the simulators.
 
-## Automated regression checks
+## Automated checks
 
-Policy and controller validation tests do not require a running broker:
+Policy checks run without a broker:
 
 ```powershell
-py -B -m unittest discover -s tests -v
+python -B -m unittest discover -s tests -v
 ```
 
-Include a temporary broker with generated credentials to check fresh provisioning,
-repeat provisioning/password preservation, all permission checks and actual
-smart-plug ON/OFF responses:
+To also test a temporary broker, the real plug simulator, account blocking and
+recovery:
 
 ```powershell
 $env:MQTT_RUN_INTEGRATION = '1'
-py -B -m unittest discover -s tests -v
+python -B -m unittest discover -s tests -v
 Remove-Item Env:MQTT_RUN_INTEGRATION
 ```
 
-This uses a temporary directory and an available loopback port. It does not use
-or change the project's saved account database or its broker on 1885. Mosquitto
-defaults to `C:/Program Files/mosquitto`; set `MOSQUITTO_DIR` for another location.
+The live test creates temporary accounts on a separate local port. It leaves the
+saved broker database alone. `MOSQUITTO_DIR` selects another installation folder,
+but the account-blocking step currently still looks for `mosquitto_ctrl.exe`
+under `C:/Program Files/mosquitto`.
 
-## Preview only
+To preview setup without creating files or changing accounts:
 
 ```powershell
-python .\broker\scripts\setup_broker.py prepare --dry-run
-python .\broker\scripts\setup_broker.py provision --dry-run
+python broker/scripts/setup_broker.py prepare --dry-run
+python broker/scripts/setup_broker.py provision --dry-run
 ```
-
-Prepare preview checks local installation/configuration; provision preview prints
-the plan without connecting. Neither preview creates files or changes accounts.
-Do not commit generated credential state or embed passwords in source code.

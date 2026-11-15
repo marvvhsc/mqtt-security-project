@@ -1,32 +1,41 @@
-# mqtt-security-project
+# MQTT security project
 
-`NOTE: This README is still in the works and changes are to be made.`
+A local MQTT security prototype with four simulated devices: temperature,
+humidity, motion and a smart plug. Broker logs become five-second traffic
+summaries for rule-based and model-based detection.
 
-**Current development uses Dynamic Security on port 1885.** The 1884 setup below is historical. See [the team plan](intial_team_plan.md) for main-broker setup and [the local traffic handoff](docs/local-traffic-handoff.md) for devices, scenarios and proposed ground-truth format.
+## Project members
 
-Project Members:
+- Claine Flevia Gunawan (12412462)
+- Marvel Ang (12410132)
+- Dhana Kresnawijaya (12312032)
+- Vincent Ma (12310504)
 
-1. Claine Flevia Gunawan (12412462)
-2. Marvel Ang (12410132)
-3. Dhana Kresnawijaya (TODO)
-4. Vincent Ma (TODO)
+## Setup
 
-Project and Environment Setup:
+Install Mosquitto and Conda. Run these commands from the repository root:
 
-1. To set up this project correctly, download Mosquitto from the official page mosquitto.org/download and install it.
-2. Python is also required, check that Python is installed with `python --version` in PowerShell. Additionally, install the MQTT library with `pip install paho-mqtt`. 
-3. Before getting started with the project, go to the folder `config` and configure `mosquitto.conf` to change the file paths according to the project's directory in your own computer. 
-4. Because password files are encrypted and machine-specific, you should generate your local test passwords. In the project's terminal, run the following commands in order: `& "C:\Program Files\mosquitto\mosquitto_passwd.exe" -c ".\broker\config\passwords" temp_sensor`. Then, it will ask you to set a password for temp_sensor. `& "C:\Program Files\mosquitto\mosquitto_passwd.exe" ".\broker\config\passwords" home_controller`. Then, it will ask you to set a password for home_controller.
-5. Come back to Powershell and run the following command under your project's directory to ensure the Mosquitto broker has been setup accordingly: `& "C:\Program Files\mosquitto\mosquitto.exe" -c ".\broker\config\mosquitto.conf" -v`. If the following outputs `Opening ipv4 listen socket on port 1884.` and `mosquitto version 2.1.2 running` are shown, the broker has been set up correctly.
+```powershell
+conda env create -f environment.yml
+conda activate mqtt-security-project
+python --version
+```
 
-## Repeatable broker setup
+The environment uses Python 3.12, Paho MQTT 2.1.0 and scikit-learn 1.7.2.
+Activate it in every terminal used for Python commands.
 
-Use `broker/scripts/setup_broker.py` instead of manually recreating sensor accounts
-and roles on each machine. See [setup instructions](docs/broker-setup.md).
+Follow the [broker setup guide](docs/broker-setup.md) to create accounts and
+check permissions. The broker listens on this computer at `127.0.0.1:1885`.
 
-1. With the broker stopped: `python .\broker\scripts\setup_broker.py prepare`
-2. Start the Dynamic Security broker in another terminal.
-3. Run `python .\broker\scripts\setup_broker.py provision` and enter local passwords.
-4. Run the device-isolation test to check behavior.
+## Guides
 
-Existing passwords are preserved. Conflicting settings stop setup for manual review.
+- [Set up the broker](docs/broker-setup.md)
+- [Record a traffic scenario and build features](docs/local-traffic-handoff.md)
+- [Collect normal traffic and prepare training data](docs/normal-collection.md)
+- [Train device and broker detectors](docs/detector-prototype.md)
+- [Compare detection results and false alarms](docs/detector-results.md)
+- [Add alert explanations and automatic response](docs/feature-and-cause-plan.md)
+
+Detection currently runs on saved CSVs. Live detection and automatic response
+are not connected. Keep generated recordings, models and results in `.local/`,
+which Git ignores. Keep account passwords local.

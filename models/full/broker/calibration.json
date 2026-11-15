@@ -1,0 +1,168 @@
+{
+  "zero": {
+    "broker": {
+      "features": [
+        "publish_rate",
+        "publish_peak_1s",
+        "connect_count",
+        "disconnect_count",
+        "publish_denied_count",
+        "connection_rejected_count"
+      ],
+      "training_windows": 9332,
+      "validation_windows": 2147,
+      "training_feature_ranges": {
+        "publish_rate": [
+          0.0,
+          1.2
+        ],
+        "publish_peak_1s": [
+          0.0,
+          4.0
+        ],
+        "connect_count": [
+          0.0,
+          5.0
+        ],
+        "disconnect_count": [
+          0.0,
+          2.0
+        ],
+        "publish_denied_count": [
+          0.0,
+          0.0
+        ],
+        "connection_rejected_count": [
+          0.0,
+          0.0
+        ]
+      },
+      "rule_upper_limits": {
+        "publish_rate": 1.2,
+        "publish_peak_1s": 4.0,
+        "connect_count": 5.0,
+        "disconnect_count": 2.0,
+        "publish_denied_count": 0.0,
+        "connection_rejected_count": 0.0
+      },
+      "models": {
+        "isolation_forest": {
+          "threshold_score": 0.7963046465842875,
+          "validation_score_range": [
+            0.3840137641449496,
+            0.7963046465842875
+          ],
+          "fit_and_calibration_seconds": 0.09854340000310913,
+          "warnings": [],
+          "allowed_validation_false_positive_fraction": 0.0,
+          "observed_validation_false_positive_windows": 0
+        },
+        "local_outlier_factor": {
+          "threshold_score": 15463374742.274776,
+          "validation_score_range": [
+            0.9823472552966838,
+            15463374742.274776
+          ],
+          "fit_and_calibration_seconds": 0.35470010000062757,
+          "warnings": [],
+          "allowed_validation_false_positive_fraction": 0.0,
+          "observed_validation_false_positive_windows": 0
+        },
+        "one_class_svm": {
+          "threshold_score": -0.5122066221988968,
+          "validation_score_range": [
+            -6.765401781807962,
+            -0.5122066221988968
+          ],
+          "fit_and_calibration_seconds": 0.056842399997549364,
+          "warnings": [],
+          "allowed_validation_false_positive_fraction": 0.0,
+          "observed_validation_false_positive_windows": 0
+        }
+      }
+    }
+  },
+  "small": {
+    "broker": {
+      "features": [
+        "publish_rate",
+        "publish_peak_1s",
+        "connect_count",
+        "disconnect_count",
+        "publish_denied_count",
+        "connection_rejected_count"
+      ],
+      "training_windows": 9332,
+      "validation_windows": 2147,
+      "training_feature_ranges": {
+        "publish_rate": [
+          0.0,
+          1.2
+        ],
+        "publish_peak_1s": [
+          0.0,
+          4.0
+        ],
+        "connect_count": [
+          0.0,
+          5.0
+        ],
+        "disconnect_count": [
+          0.0,
+          2.0
+        ],
+        "publish_denied_count": [
+          0.0,
+          0.0
+        ],
+        "connection_rejected_count": [
+          0.0,
+          0.0
+        ]
+      },
+      "rule_upper_limits": {
+        "publish_rate": 1.2,
+        "publish_peak_1s": 4.0,
+        "connect_count": 5.0,
+        "disconnect_count": 2.0,
+        "publish_denied_count": 0.0,
+        "connection_rejected_count": 0.0
+      },
+      "models": {
+        "isolation_forest": {
+          "threshold_score": 0.7731835483593114,
+          "validation_score_range": [
+            0.3840137641449496,
+            0.7963046465842875
+          ],
+          "fit_and_calibration_seconds": 0.09854340000310913,
+          "warnings": [],
+          "allowed_validation_false_positive_fraction": 0.001,
+          "observed_validation_false_positive_windows": 2
+        },
+        "local_outlier_factor": {
+          "threshold_score": 8703522165.034319,
+          "validation_score_range": [
+            0.9823472552966838,
+            15463374742.274776
+          ],
+          "fit_and_calibration_seconds": 0.35470010000062757,
+          "warnings": [],
+          "allowed_validation_false_positive_fraction": 0.001,
+          "observed_validation_false_positive_windows": 2
+        },
+        "one_class_svm": {
+          "threshold_score": -3.0686129482382487,
+          "validation_score_range": [
+            -6.765401781807962,
+            -0.5122066221988968
+          ],
+          "fit_and_calibration_seconds": 0.056842399997549364,
+          "warnings": [],
+          "allowed_validation_false_positive_fraction": 0.001,
+          "observed_validation_false_positive_windows": 2
+        }
+      }
+    }
+  }
+}
