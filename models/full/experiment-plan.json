@@ -1,0 +1,120 @@
+{
+  "exploratory": true,
+  "budgets": {
+    "zero": 0.0,
+    "small": 0.001
+  },
+  "comparison": "score > cutoff",
+  "cutoff_source": "Normal validation only; ties kept together",
+  "rule_baseline": "Full-input rules, fixed across all cases",
+  "policy_features": {
+    "device": [
+      "publish_denied_count",
+      "unexpected_topic_count"
+    ],
+    "broker": [
+      "publish_denied_count",
+      "connection_rejected_count"
+    ]
+  },
+  "policy_combination": "Flag if model flags OR any policy counter is positive",
+  "parameters": {
+    "isolation_forest": {
+      "n_estimators": 100,
+      "max_samples": "auto",
+      "contamination": "auto",
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "local_outlier_factor": {
+      "n_neighbors": 20,
+      "novelty": true,
+      "contamination": "auto",
+      "n_jobs": 1
+    },
+    "one_class_svm": {
+      "kernel": "rbf",
+      "gamma": "scale",
+      "nu": 0.01,
+      "max_iter": 100000
+    }
+  },
+  "python_version": "3.12.16",
+  "packages": {
+    "scikit-learn": "1.7.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "source_sha256_lf": {
+    "compare_feature_sets.py": "87325674c28701d9ca4de98cd583fa2ac5867cbad11303f409e7a3ceb8a12919",
+    "train_prototype.py": "cedc22a6300f5161189df50902bf8c2b54a6a180998f97246ca20276b1aba17a",
+    "prepared_training.py": "eb0122aa47decc9d6d31c0949f2cfc0f50385ad33b5ed8a40dcf85a9ee6b0d08",
+    "rule_baseline.py": "14b161d3c586fca0a53e6acc801b282ec4d21a9ac65a135599e0428016dc77e4"
+  },
+  "features": {
+    "device": {
+      "full": {
+        "humidity_sensor": [
+          "publish_rate",
+          "connect_count",
+          "disconnect_count",
+          "publish_denied_count",
+          "unexpected_topic_count"
+        ],
+        "motion_sensor": [
+          "publish_rate",
+          "connect_count",
+          "disconnect_count",
+          "publish_denied_count",
+          "unexpected_topic_count",
+          "payload_size_mean"
+        ],
+        "smart_plug": [
+          "publish_rate",
+          "connect_count",
+          "disconnect_count",
+          "publish_denied_count",
+          "unexpected_topic_count",
+          "payload_size_mean"
+        ],
+        "test_sensor": [
+          "publish_rate",
+          "connect_count",
+          "disconnect_count",
+          "publish_denied_count",
+          "unexpected_topic_count"
+        ]
+      },
+      "traffic": {
+        "humidity_sensor": [
+          "publish_rate"
+        ],
+        "motion_sensor": [
+          "publish_rate",
+          "payload_size_mean"
+        ],
+        "smart_plug": [
+          "publish_rate",
+          "payload_size_mean"
+        ],
+        "test_sensor": [
+          "publish_rate"
+        ]
+      }
+    },
+    "broker": {
+      "full": [
+        "publish_rate",
+        "publish_peak_1s",
+        "connect_count",
+        "disconnect_count",
+        "publish_denied_count",
+        "connection_rejected_count"
+      ],
+      "traffic": [
+        "publish_rate",
+        "publish_peak_1s"
+      ]
+    }
+  }
+}
