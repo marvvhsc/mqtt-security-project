@@ -4,9 +4,7 @@ The traffic scenario runs temperature messages at a normal rate, raises the
 rate briefly, then returns to normal. Humidity can run alongside it as background
 traffic.
 
-For four-device normal recordings, use the [collection guide](normal-collection.md).
 For saved training data, use the [detector guide](detector-prototype.md).
-
 ## Run the scenario
 
 Start the broker using the [setup guide](broker-setup.md). Activate the project
@@ -40,19 +38,48 @@ or timeout aborts the run. Check that the final status is `completed`.
 An interrupted or aborted run must not be treated as a completed recording.
 Stop humidity after the scenario ends.
 
-## Export events and features
+## Reproduce the event CSV
 
-The scenario's JSONL file records what happened and when. The broker log records
-what the broker observed. Keep both with the exported CSVs.
+`collect_events.py` converts the Mosquitto log into `events.csv`. After the
+scenario finishes, run this from the repository root. If your broker writes to
+a different file, use the path from its `log_dest file` setting.
 
 ```powershell
-python broker/scripts/collect_events.py --input broker/logs/dynsec.log --output .local/runs/scenario-check/events.csv
-python broker/scripts/build_feature.py --events .local/runs/scenario-check/events.csv --ground-truth .local/runs/scenario-check/ground-truth.jsonl --device-registry broker/config/device-registry.json --output .local/runs/scenario-check/window-features/features.csv
+$run = '.local/runs/scenario-check'
+Copy-Item -LiteralPath 'broker/logs/dynsec.log' -Destination "$run/broker.log"
+python broker/scripts/collect_events.py --input "$run/broker.log" --output "$run/events.csv"
+Import-Csv "$run/events.csv" | Group-Object event_type | Select-Object Name, Count
 ```
 
-The event exporter overwrites its output, so use a fresh folder. It reads the
-whole log. Do not trim away earlier connections: the feature builder needs them
-to identify device sessions.
+For a saved normal or attack recording, set `$run` to its folder and skip
+`Copy-Item` if it already contains `broker.log`. Use a different `--output`
+path to keep an existing CSV. The collector reports how many events it wrote
+from the whole log, including activity outside the scenario. Keep earlier
+connection lines so it can associate later publishes with the right account and
+session.
+
+To collect while the broker is running, use the active log as `--input` and add
+`--follow`. It reads existing lines first, then appends new events until you
+press Ctrl+C. Restart it with a fresh output path if the broker log is replaced
+or truncated.
+
+To reproduce the dataset:
+
+```powershell
+& "$env:USERPROFILE\miniconda3\python.exe" -B .\broker\scripts\collect_normal.py --sessions 48 --steady-seconds 3390 --seed 14
+```
+
+Let it run for about **one day**. This schedule alternates 24 steady sessions
+of 56 minutes and 30 seconds each with 24 varied sessions of 3–4 minutes each.
+
+## Build features
+
+The scenario's `ground-truth.jsonl` marks the phase times. Keep it alongside
+the broker log and CSVs so the feature builder can label the recorded traffic.
+
+```powershell
+python broker/scripts/build_feature.py --events "$run/events.csv" --ground-truth "$run/ground-truth.jsonl" --device-registry broker/config/device-registry.json --output "$run/window-features/features.csv"
+```
 
 The builder produces five-second device rows and a broker-wide CSV.
 Labels follow the recorded scenario phases. A window crossing a phase boundary
@@ -108,6 +135,7 @@ Keep whole normal recordings together when assigning training, validation and
 normal test sets. Keep attack recordings separate. See
 [prepare training data](normal-collection.md#prepare-training-data) for the commands.
 
-The current prepared CSVs are in `broker/data/splits/`. Their original normal
-recordings are missing from this checkout, so a full rebuild needs those source
-files. Existing [detection results](detector-results.md) use these prepared CSVs.
+The current prepared CSVs are in `broker/data/splits/`. To reproduce them
+exactly, you need the original normal recordings listed in
+`broker/data/splits/novelty-reference.json`. Those recordings are kept locally
+outside Git. Existing [detection results](detector-results.md) use the prepared CSVs.
