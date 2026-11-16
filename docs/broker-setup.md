@@ -7,6 +7,11 @@ with `mqtt-security-project` activated.
 The default Mosquitto folder is `C:/Program Files/mosquitto`.
 The default broker address is `127.0.0.1:1885`.
 
+Use `broker/config/mosquitto-dynsec.conf`. Accounts, password hashes and role
+permissions are stored in `dynamic-security.json` and managed through Dynamic
+Security. The original port-1884 configuration and its separate `acl` and
+`passwords` files have been removed; they remain available in Git history.
+
 ## 1. Prepare the files
 
 Stop the broker before running:

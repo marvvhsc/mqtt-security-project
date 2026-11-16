@@ -1,5 +1,10 @@
 # MQTT security project — getting started together
 
+> Historical team plan: some progress notes and examples below describe the
+> original setup. For current setup instructions, use [the broker setup guide](docs/broker-setup.md).
+> The legacy port-1884 configuration, static ACL and password file have been
+> removed. Historical log excerpts remain as records of the early tests.
+
 ## Who is doing what right now?
 
 Names: Member 1 — Claine; Member 2 — Marvel; Member 3 & 4 Ko Dhana/Ko Vincent.
@@ -168,9 +173,9 @@ Use `mosquitto-dynsec.conf` for ongoing development and the planned final system
 | Configuration | Port | Status |
 |---|---|---|
 | `broker/config/mosquitto-dynsec.conf` | 1885 | Main setup: Dynamic Security accounts/roles, event collection and enforcement |
-| `broker/config/mosquitto.conf` | 1884 | Original setup, kept as a backup/reference; no need to start it |
 
-These are two configurations of the same Mosquitto software. Starting both creates separate broker processes. Accounts and permissions do not transfer automatically between them.
+The original port-1884 static-security configuration has been removed. Use the
+Dynamic Security configuration above; the old setup remains available in Git history.
 
 ### Current main-broker accounts
 
@@ -192,9 +197,6 @@ broker/
   config/
     mosquitto-dynsec.conf
     dynamic-security.json       # generated local accounts/roles; do not commit
-    mosquitto.conf              # original backup configuration
-    acl                        # original permissions, not used by the new config
-    passwords                  # original credential file, not used by the new config
   scripts/
     collect_events.py
     enforce.py
