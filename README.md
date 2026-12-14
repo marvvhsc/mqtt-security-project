@@ -34,8 +34,15 @@ check permissions. The broker listens on this computer at `127.0.0.1:1885`.
 - [Collect normal traffic and prepare training data](docs/normal-collection.md)
 - [Train device and broker detectors](docs/detector-prototype.md)
 - [Compare detection results and false alarms](docs/detector-results.md)
+- [Compare command-only restriction with account blocking](docs/capability-response.md)
 - [Add alert explanations and automatic response](docs/feature-and-cause-plan.md)
 
 Detection currently runs on saved CSVs. Live detection and automatic response
 are not connected. Keep generated recordings, models and results in `.local/`,
 which Git ignores. Keep account passwords local.
+
+An explicit response experiment now compares blocking the controller account
+with restricting only its plug commands while preserving status access after
+reconnection. Run `python broker/scripts/compare_restrictions.py` for a separate
+temporary-broker comparison. This does not invoke a detector or change the usual
+broker's accounts.
