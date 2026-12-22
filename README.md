@@ -35,6 +35,7 @@ check permissions. The broker listens on this computer at `127.0.0.1:1885`.
 - [Train device and broker detectors](docs/detector-prototype.md)
 - [Compare detection results and false alarms](docs/detector-results.md)
 - [Compare command-only restriction with account blocking](docs/capability-response.md)
+- [260-trial capability-restriction experiments and observations](experiments/README.md)
 - [Add alert explanations and automatic response](docs/feature-and-cause-plan.md)
 
 Detection currently runs on saved CSVs. Live detection and automatic response

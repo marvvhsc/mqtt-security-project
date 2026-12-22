@@ -1,0 +1,25 @@
+relative_s,event,value
+-0.000894,reference,OFF
+-0.000713,original,OFF
+-0.000375,command,ON
+-0.00011,reference,ON
+-3.5e-05,original,ON
+0.0,requested,
+0.235994,disconnected,
+0.24922,admin_done,
+1.011292,reference,ON
+2.022999,reference,ON
+3.029239,reference,ON
+4.0295,reference,ON
+5.044262,reference,ON
+5.236312,reconnect_start,
+5.237578,connected,
+5.237846,suback,
+6.055934,reference,ON
+6.056461,restored_read,ON
+6.059142,OFF_denied,PUBACK 135
+6.209229,end_restriction,
+6.476494,command,OFF
+6.476882,reference,OFF
+6.476979,recovery,OFF
+6.477038,recovery_pass,

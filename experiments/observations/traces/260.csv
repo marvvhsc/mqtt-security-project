@@ -1,0 +1,29 @@
+relative_s,event,value
+-0.008054,reference,OFF
+-0.007732,original,OFF
+-0.006284,command,ON
+-0.005038,reference,ON
+-0.004874,original,ON
+-0.00437,command,OFF
+-0.00326,reference,OFF
+-0.003034,original,OFF
+-0.001772,command,ON
+-0.000748,reference,ON
+-0.000323,original,ON
+0.0,requested,
+0.199605,reference,ON
+0.199954,original,ON
+0.280546,disconnected,
+0.304578,admin_done,
+0.349051,OFF_denied,CONNACK 135
+0.387841,ON_denied,CONNACK 135
+0.40265,reference,ON
+0.431368,read_denied,CONNACK 135
+0.619403,reference,ON
+0.834502,reference,ON
+0.93183,end_restriction,
+1.050296,reference,ON
+1.221862,command,OFF
+1.222918,reference,OFF
+1.223246,recovery,OFF
+1.223455,recovery_pass,

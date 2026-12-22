@@ -1,0 +1,16 @@
+relative_s,event,value
+-42.305076,reference,OFF
+-42.30474,original,OFF
+-42.303624,command,ON
+-42.302426,reference,ON
+-42.302138,original,ON
+0.0,requested,
+0.260953,disconnected,
+0.302945,admin_done,
+0.337609,OFF_denied,CONNACK 135
+2.706504,reference,ON
+2.859007,end_restriction,
+3.124338,command,OFF
+3.125479,reference,OFF
+3.125627,recovery,OFF
+3.125665,recovery_pass,
