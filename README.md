@@ -29,6 +29,7 @@ check permissions. The broker listens on this computer at `127.0.0.1:1885`.
 
 ## Guides
 
+- [Final project report (PDF)](docs/CS315-Final-Project-Report.pdf)
 - [Set up the broker](docs/broker-setup.md)
 - [Record a traffic scenario and build features](docs/local-traffic-handoff.md)
 - [Collect normal traffic and prepare training data](docs/normal-collection.md)
